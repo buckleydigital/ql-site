@@ -776,6 +776,10 @@ select.field option,select.field optgroup{color:#111;background:#fff}
     if (!$('fTerms').checked) { msg.textContent = 'Please tick that you agree to the terms.'; return; }
 
     var btn = $('btnPay'), label = btn.textContent;
+    // Checkout started, for Google Analytics and Meta (the purchase itself is sent from payment-success).
+    var bv = TIERS[tier].build;
+    if (window.gtag) gtag('event', 'begin_checkout', {currency: 'AUD', value: bv, items: [{item_name: TIERS[tier].name + ' build', price: bv, quantity: 1}], payment_type: pay});
+    if (window.fbq) fbq('track', 'InitiateCheckout', {currency: 'AUD', value: bv});
     btn.disabled = true; btn.textContent = 'Opening secure checkout…';
     fetch(SUPABASE_URL + '/functions/v1/create-checkout', {
       method: 'POST',

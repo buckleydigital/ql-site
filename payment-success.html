@@ -30,7 +30,7 @@
     var q = new URLSearchParams(location.search), sid = q.get('session_id');
     if (!sid || !/^cs_/.test(sid)) return Promise.resolve();
     var list = q.get('plan') === 'growth' ? 5000 : 2500, sent = false;
-    function send(v){ if (sent) return; sent = true; fbq('track', 'Purchase', {currency: 'AUD', value: v}, {eventID: sid}); }
+    function send(v){ if (sent) return; sent = true; fbq('track', 'Purchase', {currency: 'AUD', value: v}, {eventID: sid}); if (window.gtag) gtag('event', 'purchase', {transaction_id: sid, currency: 'AUD', value: v, items: [{item_name: q.get('plan') === 'growth' ? 'Growth build' : 'Standard build', price: v, quantity: 1}]}); }
     return new Promise(function(done){
       var t = setTimeout(function(){ send(list); done(); }, 1500);
       fetch('https://wjadekgptkstfdootuol.supabase.co/functions/v1/create-checkout?session_id=' + encodeURIComponent(sid))
