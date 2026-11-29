@@ -53,53 +53,61 @@
     }
     </script>
 <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What do battery retrofit leads cost through the system?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "What you pay us is the one-off build fee - your ad spend goes direct to Meta and Google, never through us, and there is no per-lead charge. A single converted retrofit typically covers the cost of the system many times over."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Are the battery retrofit leads exclusive to my business?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Every lead is delivered exclusively to your business. We never resell or share leads with any other battery storage company."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What data is included in each battery retrofit lead?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Each lead includes full name, verified mobile, verified email, postcode, whether they already have a battery, average quarterly power bill, purchase timeline and home ownership. All verified in real time before delivery."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do you ensure leads are compatible with my install capabilities?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Our survey captures whether the homeowner already has a battery, their quarterly bill, home ownership and timeline before they submit. You decide what the job suits - the point is that you have the detail in hand before you pick up the phone, rather than discovering it on a site visit."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What states does QuoteLeads cover for battery retrofit leads?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Battery retrofit leads are generated across NSW, VIC, QLD, WA, SA, TAS, ACT and NT. You set your service area when you sign up."
-          }
-        }
-      ]
+      "@type": "Question",
+      "name": "What do battery retrofit leads cost through the system?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "What you pay us is the one-off build fee - your ad spend goes direct to Meta and Google, never through us, and there is no per-lead charge. A single converted retrofit typically covers the cost of the system many times over."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a guarantee?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Once your ads go live, we guarantee at least 10 quote-ready leads in your first 30 days: homeowners in your area who’ve confirmed by SMS or phone that they want a quote. If you get fewer, we waive Month 2’s management fee and keep working for free until you’ve had 10. Your ad spend still goes to Meta as normal. It applies when your ads run every day for 30 days at $50 a day or more, the AI SMS stays on, you approve ad changes and log your calls within 1 business day, and every payment is made on time. The full conditions are in the terms."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are the battery retrofit leads exclusive to my business?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Every lead is delivered exclusively to your business. We never resell or share leads with any other battery storage company."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What data is included in each battery retrofit lead?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Each lead includes full name, verified mobile, verified email, postcode, whether they already have a battery, average quarterly power bill, purchase timeline and home ownership. All verified in real time before delivery."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you ensure leads are compatible with my install capabilities?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our survey captures whether the homeowner already has a battery, their quarterly bill, home ownership and timeline before they submit. You decide what the job suits - the point is that you have the detail in hand before you pick up the phone, rather than discovering it on a site visit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What states does QuoteLeads cover for battery retrofit leads?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Battery retrofit leads are generated across NSW, VIC, QLD, WA, SA, TAS, ACT and NT. You set your service area when you sign up."
+      }
     }
-    </script>
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
@@ -508,7 +516,7 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
       <li><a href="/#how-it-works">How It Works</a></li>
       <li><a href="/pricing">Plans</a></li>
       <li><a href="https://quoteleadshq.com/dashboard">Login</a></li>
-      <li><a href="/get-started" class="nav-cta-dark">Get Started</a></li>
+      <li><a href="/pricing" class="nav-cta-dark">Get Started</a></li>
     </ul>
     <button class="mob-btn" id="mobBtn" aria-label="Menu">
       <span></span><span></span><span></span>
@@ -518,7 +526,7 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
     <a href="/#how-it-works">How It Works</a>
     <a href="/pricing">Plans</a>
     <a href="https://quoteleadshq.com/dashboard">Login</a>
-    <a href="/get-started" class="mob-cta-dark">Get Started</a>
+    <a href="/pricing" class="mob-cta-dark">Get Started</a>
   </nav>
 </header>
 
@@ -913,6 +921,7 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
                 <button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">What do battery retrofit leads cost through the system?</span><span class="faq-qi">+</span></button>
                 <div class="faq-a">What you pay us is the one-off build fee - your ad spend goes direct to Meta and Google, never through us, and there is no per-lead charge. A single converted retrofit typically covers the cost of the system many times over.</div>
             </div>
+            <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">Is there a guarantee?</span><span class="faq-qi">+</span></button><div class="faq-a">Yes. Once your ads go live, we guarantee at least 10 quote-ready leads in your first 30 days: homeowners in your area who&rsquo;ve confirmed by SMS or phone that they want a quote. If you get fewer, we waive Month 2&rsquo;s management fee and keep working for free until you&rsquo;ve had 10. Your ad spend still goes to Meta as normal. It applies when your ads run every day for 30 days at $50 a day or more, the AI SMS stays on, you approve ad changes and log your calls within 1 business day, and every payment is made on time. The <a href="/quoteleads-terms#s5">full conditions are in the terms</a>.</div></div>
             <div class="faq-item">
                 <button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">Are the battery retrofit leads exclusive to my business?</span><span class="faq-qi">+</span></button>
                 <div class="faq-a">Yes. Every lead is delivered exclusively to your business. We never resell or share leads with any other battery storage company.</div>
