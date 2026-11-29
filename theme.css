@@ -181,10 +181,10 @@ html,body{overflow-x:clip!important;max-width:100%}
  background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.015))!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 10px 26px -14px #000!important}
 .eyebrow::before,.eyebrow::after,.hero-eyebrow::before,.hero-eyebrow::after,.kicker::before,.kicker::after,.db-eyebrow::before,.mc-eyebrow::before{display:none!important;content:none!important}
 .nav-links a.nav-cta,a.nav-cta{background:linear-gradient(180deg,#5ea6ff,#3a87f0)!important;color:#fff!important;-webkit-text-fill-color:#fff!important;border:none!important;border-radius:999px!important;opacity:1!important}
-.slbl,.group-lbl{display:inline-flex!important;align-items:center;width:auto!important;font-family:var(--body)!important;font-size:14px!important;font-weight:400!important;
+.slbl,.group-lbl,.category-label{display:inline-flex!important;align-items:center;width:auto!important;font-family:var(--body)!important;font-size:14px!important;font-weight:400!important;
  letter-spacing:0!important;text-transform:none!important;color:#cdcdcd!important;padding:8px 16px!important;border-radius:999px!important;border:1px solid rgba(255,255,255,.12)!important;
  background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.015))!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 10px 26px -14px #000!important;margin-bottom:16px}
-.slbl::before,.slbl::after,.group-lbl::before,.group-lbl::after{display:none!important;content:none!important}
+.slbl::before,.slbl::after,.group-lbl::before,.group-lbl::after,.category-label::before,.category-label::after{display:none!important;content:none!important}
 h1{font-weight:300!important;letter-spacing:-.035em!important}
 
 /* even headline weights: no bold or serif words inside headlines */
