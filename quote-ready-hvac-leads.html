@@ -601,7 +601,31 @@ footer{border-top:1px solid var(--border);padding:38px 0;text-align:center}
 <link rel="stylesheet" href="/footer.css">
 <link rel="stylesheet" href="/survey-tiles.css">
 <link rel="stylesheet" href="/funnel-demo.css">
-</head>
+<style id="fb-real">
+/* Example ad in a plain Facebook post frame (same as the homepage) */
+.fb-post.fb-real{max-width:400px;margin:0 auto}
+.fb-post.fb-real .ad-img-wrap{line-height:0}
+.fb-post.fb-real{background:#fff!important;border:none!important;border-radius:8px!important;box-shadow:0 1px 2px rgba(0,0,0,.2),0 18px 40px -18px rgba(0,0,0,.55)!important;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif!important;overflow:hidden}
+.fb-post.fb-real .mk-bar{display:none!important}
+.fb-post.fb-real .fb-head{padding:12px 12px 6px!important}
+.fb-post.fb-real .fb-av{width:36px!important;height:36px!important}
+.fb-post.fb-real .fb-name{font-size:14px!important;font-weight:600!important;color:#050505!important;letter-spacing:0!important}
+.fb-post.fb-real .fb-meta{font-size:12px!important;color:#65676B!important}
+.fb-post.fb-real .fb-more{color:#65676B!important;font-size:16px!important;letter-spacing:1px;display:flex;align-items:center;gap:14px}
+.fb-post.fb-real .fb-x{font-size:14px;letter-spacing:0}
+.fb-post.fb-real .fb-copy{font-size:14px!important;line-height:1.34!important;color:#050505!important;padding:0 12px!important;margin:0 0 10px!important;-webkit-mask-image:none!important;mask-image:none!important;max-height:none!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;max-height:calc(1.34em*3)!important}
+.fb-post.fb-real .fb-see{display:none!important}
+.fb-post.fb-real .fb-link{background:#F0F2F5!important;border-top:none!important;padding:10px 12px!important}
+.fb-post.fb-real .fb-dom{font-size:12px!important;color:#65676B!important;letter-spacing:0!important;text-transform:uppercase}
+.fb-post.fb-real .fb-hl{font-size:15px!important;font-weight:600!important;color:#050505!important;line-height:1.25!important}
+.fb-post.fb-real .fb-cta{background:#E4E6EB!important;color:#050505!important;border-radius:6px!important;font-size:14px!important;font-weight:600!important;padding:8px 12px!important;white-space:nowrap}
+.fb-post.fb-real .fb-rx{display:flex;align-items:center;gap:6px;padding:8px 12px;font-size:13px;color:#65676B}
+.fb-post.fb-real .fb-rx-ic{display:inline-flex}.fb-post.fb-real .fb-rx-ic i{font-style:normal;font-size:11px;width:18px;height:18px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:2px solid #fff}
+.fb-post.fb-real .fb-rx-ic .lk{background:#1877F2}.fb-post.fb-real .fb-rx-ic .hr{background:#F33E58;margin-left:-5px}
+.fb-post.fb-real .fb-rx-c{margin-left:auto}
+.fb-post.fb-real .fb-acts{border-top:1px solid #CED0D4!important;margin:0 12px!important;padding:4px 0 6px!important;color:#65676B!important;font-size:14px!important;font-weight:600!important}
+.fb-post.fb-real .fb-acts svg{stroke:#65676B!important}
+</style><style>.fb-post.fb-real .fb-av{background:#0E7FC0!important}.fb-post.fb-real .fb-av .nm-ico svg{stroke:#fff!important}</style></head>
 <body>
 <div class="sprog" id="sprog"></div>
 <div class="glow"></div>
@@ -831,13 +855,11 @@ footer{border-top:1px solid var(--border);padding:38px 0;text-align:center}
       <div class="show-h">The ads that run</div>
       <p class="show-p">Real paid placements in your name, targeting your trade and your postcodes. Not a scraped list, not a directory listing.</p>
       <div class="ad-hold">
-        <div class="ad-platform">Meta &amp; Google Ads</div>
-        <div class="fb-post ml-theme" data-niche="hvac">
-          <div class="mk-bar"><span class="mk-dot r"></span><span class="mk-dot y"></span><span class="mk-dot g"></span><div class="mk-url mock-app">Facebook · Sponsored post</div></div>
+        <div class="fb-post ml-theme fb-real" data-niche="hvac">
           <div class="fb-head">
             <div class="fb-av"><span class="nm-ico"><svg viewBox="0 0 24 24"><path d="M12 3v18M4.5 7.5l15 9M19.5 7.5l-15 9"/></svg></span></div>
             <div><div class="fb-name">Sydney Air Co.</div><div class="fb-meta">Sponsored · <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c2 2.2 2 10.8 0 13M8 1.5c-2 2.2-2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></div></div>
-            <div class="fb-more">···</div>
+            <div class="fb-more">···<span class="fb-x">✕</span></div>
           </div>
           <p class="fb-copy">Beat the heat this summer.<br><br>Ducted and split systems from Daikin, designed for your home and installed by licensed local technicians. Tell us about your home and get a fixed quote within 24 hours.</p>
             <div class="fb-see">See more</div>
@@ -846,6 +868,7 @@ footer{border-top:1px solid var(--border);padding:38px 0;text-align:center}
             <div><div class="fb-dom">EXAMPLE.ONLINE</div><div class="fb-hl">Get your free air conditioning quote</div></div>
             <span class="fb-cta">Get quote</span>
           </div>
+          <div class="fb-rx"><span class="fb-rx-ic"><i class="lk"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M2 7h2.5v7H2zM5.5 14V7.2L8.3 2.3c.3-.5 1-.6 1.4-.2.3.3.4.7.3 1.1L9.4 6H13c.9 0 1.5.8 1.3 1.7l-1.1 5c-.1.7-.8 1.3-1.5 1.3z"/></svg></i><i class="hr"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M8 14s-5.5-3.3-5.5-7.2C2.5 4.7 4 3.2 5.8 3.2c1 0 1.7.5 2.2 1.2.5-.7 1.2-1.2 2.2-1.2 1.8 0 3.3 1.5 3.3 3.6C13.5 10.7 8 14 8 14z"/></svg></i></span>32<span class="fb-rx-c">7 comments</span></div>
           <div class="fb-acts"><span><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0l4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8a2 2 0 0 1-2 1.7H7"/></svg>Like</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.4A8.5 8.5 0 1 1 21 12z"/></svg>Comment</span><span><svg viewBox="0 0 24 24"><path d="M14 4l7 7-7 7M21 11H10a7 7 0 0 0-7 7v2"/></svg>Share</span></div>
         </div>
       </div>
