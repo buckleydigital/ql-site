@@ -499,6 +499,7 @@ select.field option,select.field optgroup{color:#111;background:#fff}
 .payopt-h{font-weight:600;font-size:.95rem}
 .payopt-a{font-size:.82rem;color:var(--muted);line-height:1.5}
 @media(max-width:520px){.payopts{grid-template-columns:1fr}}
+.gq-note{margin:14px 0 4px;padding:12px 14px;border-radius:12px;border:1px solid rgba(34,197,94,.3);background:rgba(34,197,94,.07);font-size:.82rem;line-height:1.6;color:var(--muted)}.gq-note b{color:#4ADE80;font-weight:600}
 </style>
 <link rel="stylesheet" href="/footer.css">
 </head>
@@ -614,9 +615,10 @@ select.field option,select.field optgroup{color:#111;background:#fff}
             <span class="payopt-a" id="payWeekly"></span>
           </button>
         </div>
+        <div class="gq-note"><b>Your guarantee:</b> 10 quote-ready leads in your first 30 days, or we waive Month 2&rsquo;s management fee and keep working for free until you&rsquo;ve had 10. It applies when your ads run every day at $50 a day or more, the AI SMS stays on, you approve ad changes and log your calls in QuoteLeadsHQ within 1 business day, and your payments are up to date.</div>
         <label class="consent">
         <input type="checkbox" id="fTerms">
-        <span>I agree to the <a href="/quoteleads-terms" target="_blank" style="color:var(--blue)">terms</a>.<span id="weeklyTerms" hidden> The 4 weekly payments are the build fee and are owed in full; the monthly management is what you can cancel anytime.</span></span>
+        <span>I agree to the <a href="/quoteleads-terms" target="_blank" style="color:var(--blue)">terms</a>, including the <a href="/quoteleads-terms#s5" target="_blank" style="color:var(--blue)">guarantee conditions</a>.<span id="weeklyTerms" hidden> The 4 weekly payments are the build fee and are owed in full; the monthly management is what you can cancel anytime.</span></span>
       </label>
       <div class="paybox" id="paybox"></div>
       <div class="cta-pair one" style="margin-top:16px">
@@ -700,6 +702,8 @@ select.field option,select.field optgroup{color:#111;background:#fff}
   // Paid in full, or the build in 4 weekly payments (create-checkout owns the real amounts).
   var pay = 'full';
   var WEEKS = 4;
+  // The terms version the buyer agrees to, saved on the sale (quoteleads-terms page header).
+  var TERMS_VERSION = '2026-11-29';
   // The trade dropdown's value is niche|sub_niche.
   var trade = function(){ var v = ($('fTrade').value || '').split('|'); return { niche: v[0] || '', sub: v[1] || '' }; };
   var $ = function(id){ return document.getElementById(id); };
@@ -779,6 +783,7 @@ select.field option,select.field optgroup{color:#111;background:#fff}
       body: JSON.stringify({
         plan: tier,
         payment: pay,
+        terms_version: TERMS_VERSION,
         first_name: f.first, last_name: f.last, name: (f.first + ' ' + f.last).trim(),
         company: f.company, email: f.email, phone: f.phone,
         niche: tr.niche, sub_niche: tr.sub, service_location: f.area,

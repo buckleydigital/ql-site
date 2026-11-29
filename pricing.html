@@ -508,6 +508,14 @@ footer{background:var(--void);border-top:1px solid var(--border);padding:48px 5%
 .nf-x{flex-shrink:0;width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:rgba(248,113,113,.1);border:1px solid rgba(248,113,113,.28)}
 .nf-x svg{width:10px;height:10px;stroke:#F87171;stroke-width:2.2;fill:none;stroke-linecap:round}
 @media(max-width:900px){.nf-rows{grid-template-columns:1fr}}
+.gq{display:flex;gap:18px;align-items:flex-start;margin:34px 0 26px;padding:24px 26px;border-radius:18px;border:1px solid rgba(34,197,94,.32);background:linear-gradient(180deg,rgba(34,197,94,.08),rgba(34,197,94,.03))}
+.gq-ico{flex-shrink:0;width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:rgba(34,197,94,.14);border:1px solid rgba(34,197,94,.3)}
+.gq-ico svg{width:22px;height:22px;fill:none;stroke:#4ADE80;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.gq-h{font-family:var(--display);font-size:1.15rem;font-weight:600;color:var(--white);margin-bottom:8px;line-height:1.35}
+.gq p{color:var(--off,#c9ccd4);font-size:.92rem;line-height:1.7;margin:0 0 8px}
+.gq p.gq-c{color:var(--muted);font-size:.84rem;margin:0}
+.gq a{color:var(--white);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.gq{flex-direction:column;padding:20px}}
 </style>
 <link rel="stylesheet" href="/footer.css">
 </head>
@@ -663,7 +671,16 @@ footer{background:var(--void);border-top:1px solid var(--border);padding:48px 5%
 
       </div>
 
-      <p class="pc-expect rv"><b>* What to expect:</b> these are typical ranges from our campaigns, not a promise or guarantee. Results depend on your trade, how many homeowners are in your area, your offer and the time of year: ad costs rise in November and December, so enquiry numbers are usually lower then. Your first 30-day report shows exactly what you spent, how many enquiries it brought and your cost per enquiry.</p>
+      <div class="gq rv" id="guarantee">
+        <div class="gq-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.6-7 10-4-1.4-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <div class="gq-body">
+          <div class="gq-h">10 quote-ready leads in your first 30 days, or we work for free</div>
+          <p>Once your ads go live, we guarantee at least 10 quote-ready leads in your first 30 days: homeowners in your area who&rsquo;ve confirmed by SMS or phone that they want a quote. If you get fewer, we waive Month 2&rsquo;s management fee and keep working for free until you&rsquo;ve had 10. Your ad spend goes to Meta as normal.</p>
+          <p class="gq-c">It applies when your ads run every day for 30 days at $50 a day or more, the AI SMS stays on, you approve ad changes and log your calls in QuoteLeadsHQ within 1 business day, and your payments are up to date. <a href="/quoteleads-terms#s5">Full conditions</a></p>
+        </div>
+      </div>
+
+      <p class="pc-expect rv"><b>* What to expect:</b> these are typical ranges from our campaigns, not a promise (the guarantee above is the promise). Results depend on your trade, how many homeowners are in your area, your offer and the time of year: ad costs rise in November and December, so enquiry numbers are usually lower then. Your first 30-day report shows exactly what you spent, how many enquiries it brought and your cost per enquiry.</p>
 
       <div class="pc-covers rv">
         <div class="pc-covers-head">
@@ -827,6 +844,10 @@ footer{background:var(--void);border-top:1px solid var(--border);padding:48px 5%
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">I've tried ads before and they didn't work. Why would this be any different?</span><span class="faq-qi">+</span></button>
         <div class="faq-a">Because most agencies throw up an ad with a basic form, send you whatever comes through and disappear. That's not a lead system, that's an ad.<br><br>The Branded Lead Gen System isn't just ads. It's the ads, a landing page under your brand, and a multi-step survey funnel with questions set to your criteria, so tyre-kickers are filtered out and only high-intent homeowners get through. Then the AI SMS agent texts each new enquiry within seconds, so the lead is still warm when you call.<br><br>If you have someone who can pick up the phone and dial, and a team you know does high-quality work, this is built for you. No lock-in, and the ad accounts, funnel and leads stay yours either way.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">Is there a guarantee?</span><span class="faq-qi">+</span></button>
+        <div class="faq-a">Yes. Once your ads go live, we guarantee at least 10 quote-ready leads in your first 30 days. A quote-ready lead is a homeowner in your area, with a verified phone number, who has confirmed they want a quote by replying to our SMS, or whose call you haven&rsquo;t logged as no answer or not interested. If you get fewer, we waive Month 2&rsquo;s management fee and keep working for free until you&rsquo;ve had 10. Your ad spend still goes to Meta as normal.<br><br>For it to apply, keep your ads running every day for the 30 days at $50 a day or more, keep the AI SMS on, approve any ad changes within 1 business day, keep your payments up to date, and log your calls in QuoteLeadsHQ within 1 business day. A lead only counts as &ldquo;no answer&rdquo; after 3 logged attempts on different days. The <a href="/quoteleads-terms#s5">full conditions are in the terms</a>.</div>
       </div>
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">What does the installation fee cover?</span><span class="faq-qi">+</span></button>
