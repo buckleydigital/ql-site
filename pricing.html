@@ -516,6 +516,15 @@ footer{background:var(--void);border-top:1px solid var(--border);padding:48px 5%
 .gq p.gq-c{color:var(--muted);font-size:.84rem;margin:0}
 .gq a{color:var(--white);text-decoration:underline;text-underline-offset:3px}
 @media(max-width:640px){.gq{flex-direction:column;padding:20px}}
+.pq{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 30px}
+.pq-c{margin:0;padding:22px 24px;border-radius:16px;border:1px solid var(--border);background:rgba(255,255,255,.025);display:flex;flex-direction:column;gap:12px}
+.pq-s{color:#FBBF24;letter-spacing:2px;font-size:.85rem}
+.pq-c blockquote{margin:0;color:var(--white);font-size:1rem;line-height:1.6}
+.pq-c figcaption{display:flex;align-items:center;gap:12px;margin-top:auto}
+.pq-lg{width:52px;height:52px;border-radius:12px;background:#11141c;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;overflow:hidden;flex-shrink:0}
+.pq-lg img{width:50px;height:50px;object-fit:contain}
+.pq-c b{display:block;color:var(--white);font-size:.9rem;font-weight:600}.pq-c i{font-style:normal;color:var(--muted);font-size:.8rem}
+@media(max-width:760px){.pq{grid-template-columns:1fr}}
 </style>
 <link rel="stylesheet" href="/footer.css">
 </head>
@@ -559,9 +568,9 @@ footer{background:var(--void);border-top:1px solid var(--border);padding:48px 5%
     <div class="hero-ambi ha3"></div>
     <div class="hc">
       <div class="hbadge"><div class="bpulse"></div>Stop chasing. Start quoting.</div>
-      <h1>Find The Right Growth Plan <span class="ga">For Your Business.</span></h1>
+      <h1>Your own lead system, <span class="ga">built in 48 hours.</span></h1>
       <div class="hrule"></div>
-      <p class="hero-sub">Have the complete Branded Lead Gen System built into your business on your own accounts, launched in 24-48 hours, and keep it.</p>
+      <p class="hero-sub"><b style="color:var(--white);font-weight:600">10 quote-ready leads in your first 30 days, or we work for free.</b> From $2,500 + GST, or 4 weekly payments of $625. Built on your own accounts, and yours to keep.</p>
       <div class="hbtns">
         <a href="#whats-included" class="btn-mag">
           Get started
@@ -680,6 +689,8 @@ footer{background:var(--void);border-top:1px solid var(--border);padding:48px 5%
         </div>
       </div>
 
+      <div class="pq rv"><figure class="pq-c"><div class="pq-s">★★★★★</div><blockquote>&ldquo;I&rsquo;ve had some good local leads coming in lately and filling up next year rather quickly and converting around 50%.&rdquo;</blockquote><figcaption><span class="pq-lg"><img src="/client-logo4.png" alt="AB Built"></span><span><b>AB Built</b><i>Contractor</i></span></figcaption></figure><figure class="pq-c"><div class="pq-s">★★★★★</div><blockquote>&ldquo;We get about 70% of leads turning into quality appointments.&rdquo;</blockquote><figcaption><span class="pq-lg"><img src="/client-logo2.png" alt="Lamm Solar"></span><span><b>Lamm Solar</b><i>Solar installations</i></span></figcaption></figure></div>
+
       <p class="pc-expect rv"><b>* What to expect:</b> these are typical ranges from our campaigns, not a promise (the guarantee above is the promise). Results depend on your trade, how many homeowners are in your area, your offer and the time of year: ad costs rise in November and December, so enquiry numbers are usually lower then. Your first 30-day report shows exactly what you spent, how many enquiries it brought and your cost per enquiry.</p>
 
       <div class="pc-covers rv">
@@ -770,13 +781,12 @@ footer{background:var(--void);border-top:1px solid var(--border);padding:48px 5%
         <div class="tc" data-i="1"><div class="tresult"><div class="trd"></div>AB Built</div><div class="tstars">★★★★★</div><p class="tbody">"I've had some good local leads coming in lately and filling up next year rather quickly and converting around 50%"</p><div class="tauth"><div class="tav"><img src="/client-logo4.png" alt="AB Built"></div><div><div class="tnm">AB Built</div><div class="tco">Contractor</div></div></div></div>
         <div class="tc" data-i="2"><div class="tresult"><div class="trd"></div>SolarHarvest</div><div class="tstars">★★★★★</div><p class="tbody">"Fast setup, great support and higher intent solar leads."</p><div class="tauth"><div class="tav"><img src="/client-logo7.png" alt="SolarHarvest"></div><div><div class="tnm">SolarHarvest</div><div class="tco">Solar Installations</div></div></div></div>
         <div class="tc" data-i="3"><div class="tresult"><div class="trd"></div>SunReady Solar</div><div class="tstars">★★★★★</div><p class="tbody">"Setup was quick, first leads came through the same day. A platform that actually delivers."</p><div class="tauth"><div class="tav"><img src="/client-logo9.png" alt="SunReady Solar"></div><div><div class="tnm">SunReady Solar</div><div class="tco">Solar Installations</div></div></div></div>
-        <div class="tc" data-i="4"><div class="tresult"><div class="trd"></div>Max &amp; Mitchell</div><div class="tstars">★★★★★</div><p class="tbody">"First sale $25k, next one $39k. Buzzing."</p><div class="tauth"><div class="tav"><img src="/client-logo1.png" alt="Max &amp; Mitchell"></div><div><div class="tnm">Max &amp; Mitchell</div><div class="tco">Contractor</div></div></div></div>
       </div>
     </div>
     <div class="car-nav rv">
       <button class="car-btn" id="carPrev" aria-label="Previous">←</button>
       <div class="car-dots">
-        <div class="car-dot a" data-d="0"></div><div class="car-dot" data-d="1"></div><div class="car-dot" data-d="2"></div><div class="car-dot" data-d="3"></div><div class="car-dot" data-d="4"></div>
+        <div class="car-dot a" data-d="0"></div><div class="car-dot" data-d="1"></div><div class="car-dot" data-d="2"></div><div class="car-dot" data-d="3"></div>
       </div>
       <button class="car-btn" id="carNext" aria-label="Next">→</button>
     </div>
