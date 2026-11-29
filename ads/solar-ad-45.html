@@ -19,10 +19,10 @@
   html, body { width: 1080px; height: 1350px; overflow: hidden; font-family: 'Inter', sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
   .ad { position: relative; width: 1080px; height: 1350px; overflow: hidden;
     background: radial-gradient(60% 40% at 50% 28%, rgba(91,140,255,.22), transparent 70%), linear-gradient(180deg, var(--base) 0%, var(--base2) 55%, #10284A 100%); }
-  .photo { position: absolute; left: 0; right: 0; bottom: 0; height: 520px; background: url('../solar-ad-img.webp') center 38% / cover no-repeat;
-    -webkit-mask: linear-gradient(180deg, transparent 0%, #000 50%); mask: linear-gradient(180deg, transparent 0%, #000 50%); filter: saturate(.8) brightness(.55); }
-  .tint { position: absolute; left: 0; right: 0; bottom: 0; height: 520px; background: linear-gradient(180deg, transparent, rgba(11,27,51,.5) 55%, rgba(11,27,51,.92)); }
-  .horizon { position: absolute; left: -15%; right: -15%; bottom: 250px; height: 320px; background: radial-gradient(50% 60% at 50% 100%, rgba(255,170,60,.8), rgba(245,165,36,.26) 45%, transparent 75%); filter: blur(8px); }
+  .photo { position: absolute; left: 0; right: 0; bottom: 0; height: 720px; background: url('../solar-ad-img.webp') 18% 62% / 165% auto no-repeat;
+    -webkit-mask: linear-gradient(180deg, transparent 0%, #000 22%); mask: linear-gradient(180deg, transparent 0%, #000 22%); filter: saturate(.9) brightness(.78) contrast(1.05); }
+  .tint { position: absolute; left: 0; right: 0; bottom: 0; height: 720px; background: linear-gradient(180deg, rgba(11,27,51,0) 0%, rgba(11,27,51,.35) 14%, rgba(11,27,51,.05) 34%, rgba(11,27,51,.3) 64%, rgba(11,27,51,.9)); }
+  .horizon { position: absolute; left: -15%; right: -15%; bottom: 560px; height: 300px; mix-blend-mode: screen; background: radial-gradient(50% 64% at 50% 100%, rgba(255,170,60,.6), rgba(245,165,36,.2) 42%, transparent 72%); filter: blur(12px); }
 
   .top { position: absolute; left: 60px; right: 60px; top: 64px; display: flex; justify-content: space-between; align-items: center; }
   .logo { display: flex; align-items: center; gap: 14px; font-weight: 600; font-size: 28px; letter-spacing: -.01em; }
