@@ -38,6 +38,7 @@
 .fx-fb-copy{font-size:.8rem;color:#050505;line-height:1.55;padding:6px 14px 10px;margin:0}
 .fx-ad{position:relative;width:100%;aspect-ratio:1/1;overflow:hidden;background:var(--b)}
 .fx-ad iframe{position:absolute;top:0;left:0;width:1080px;height:1080px;border:0;transform-origin:0 0;transform:scale(var(--fx-s,.35));pointer-events:none}
+.fx-ad.fx-ad-img{aspect-ratio:auto;background:none}.fx-ad-img img{display:block;width:100%;height:auto}
 .fx-fb-link{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 14px;background:#F0F2F5}
 .fx-fb-dom{font-size:.64rem;color:#65676B;letter-spacing:.04em}
 .fx-fb-hl{font-size:.82rem;font-weight:600;color:#050505}
