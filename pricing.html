@@ -253,6 +253,7 @@ section.hero-section{background:var(--void);border-top:none;padding:0}
 .pc-hot .pc-per,.pc-hot .pc-for,.pc-hot .pc-mo,.pc-hot .pc-list li{color:rgba(255,255,255,.86)}
 .pc-est{display:block;margin-top:3px;color:#6ee7b7;font-size:.82rem;font-weight:500}
 .pc-hot .pc-est{color:#fff}
+.pc-direct{display:block;font-size:.78rem;color:var(--muted)}.pc-hot .pc-direct{color:rgba(255,255,255,.8)}
 .pc-est-plain,.pc-hot .pc-est-plain{color:var(--muted);font-weight:400}
 .pc-expect{margin:18px auto 0;max-width:860px;text-align:center;font-size:.78rem;line-height:1.6;color:var(--faint)}
 .pc-expect b{color:var(--muted);font-weight:500}
@@ -494,6 +495,10 @@ footer{background:var(--void);border-top:1px solid var(--border);padding:48px 5%
 @media(max-width:768px){.tc.pos-right,.tc.pos-left{display:none}.car-scene{height:420px}}
 @media(max-width:480px){.car-scene{height:460px}.tc{width:290px}}
 @media(max-width:390px){.tc{width:270px;padding:24px 20px}.car-scene{height:480px}}
+.pc-split{display:inline-block;margin-top:10px;padding:5px 11px;border-radius:100px;font-size:.82rem;color:var(--off);background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09)}.pc-split b{color:var(--white);font-weight:600}.pc-hot .pc-split{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.22);color:rgba(255,255,255,.85)}.pc-hot .pc-split b{color:#fff}
+.proc-steps.proc-5{grid-template-columns:repeat(5,1fr)}@media (max-width:1100px){.proc-steps.proc-5{grid-template-columns:1fr 1fr}}@media (max-width:640px){.proc-steps.proc-5{grid-template-columns:1fr}}
+.faq-a a{color:var(--blue,#4797FF);text-decoration:underline;text-underline-offset:3px}
+.pc-talk{display:block;text-align:center;margin:10px 0 4px;font-size:.84rem;color:var(--muted);text-decoration:none}.pc-talk u{color:var(--white);text-underline-offset:3px}.pc-talk:hover u{color:var(--green,#22c55e)}.pc-hot .pc-talk{color:rgba(255,255,255,.78)}.pc-hot .pc-talk u{color:#fff}
 </style>
 <link rel="stylesheet" href="/footer.css">
 </head>
@@ -589,12 +594,14 @@ footer{background:var(--void);border-top:1px solid var(--border);padding:48px 5%
         <!-- STANDARD -->
         <div class="pc pc-std rv d1">
           <div class="pc-pill">Standard</div>
-          <div class="pc-price">1 campaign</div>
-          <div class="pc-per">build and management quoted on a call</div>
-          <div class="pc-spend"><b>+ ad spend from $50/day</b><span class="pc-est">Typically 25&ndash;50 enquiries a month*</span></div>
+          <div class="pc-price"><sup>$</sup>2,500</div>
+          <div class="pc-per">one-off build + GST</div>
+          <div class="pc-split">or <b>4 weekly payments of $625</b> + GST</div>
+          <div class="pc-spend"><b>+ ad spend from $50/day</b><span class="pc-direct">Paid by you, direct to Meta. Never through us.</span><span class="pc-est">Typically 25&ndash;50 enquiries a month*</span></div>
           <p class="pc-for">One service, one area (50km+), one offer.</p>
-          <a href="/get-started" class="btn-mag btn-green pc-btn">Get started <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0L6.6 1.4 12.2 7H0v2h12.2l-5.6 5.6L8 16l8-8z"/></svg></a>
-          <div class="pc-mo"><b>One-off build, then monthly management</b>First 30 days included. Cancel anytime.</div>
+          <a href="/buy-system?tier=standard" class="btn-mag btn-green pc-btn">Start My Build <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0L6.6 1.4 12.2 7H0v2h12.2l-5.6 5.6L8 16l8-8z"/></svg></a>
+          <a href="/book-a-call" class="pc-talk">Prefer to talk first? <u>Book a quick call</u></a>
+          <div class="pc-mo"><b>Then $600/mo + GST management</b>First 30 days included. Cancel anytime.</div>
           <ul class="pc-list">
             <li><svg class="pc-ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span><b>1 Meta campaign</b> built on <b>your</b> ad account, brand and creative</span></li>
             <li><svg class="pc-ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span><b>Unlimited budget scaling</b> as results come in</span></li>
@@ -610,12 +617,14 @@ footer{background:var(--void);border-top:1px solid var(--border);padding:48px 5%
         <!-- GROWTH -->
         <div class="pc pc-hot rv d2">
           <div class="pc-pill">Growth</div>
-          <div class="pc-price">2&ndash;4 campaigns</div>
-          <div class="pc-per">build and management quoted on a call</div>
-          <div class="pc-spend"><b>+ ad spend from $100/day</b><span class="pc-est">Roughly double the Standard range*</span></div>
-          <p class="pc-for">More than one service, offer or area, or Google Ads too.</p>
-          <a href="/get-started" class="btn-mag pc-btn">Get started <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0L6.6 1.4 12.2 7H0v2h12.2l-5.6 5.6L8 16l8-8z"/></svg></a>
-          <div class="pc-mo"><b>One-off build, then monthly management</b>First 30 days included. Cancel anytime.</div>
+          <div class="pc-price"><sup>$</sup>5,000</div>
+          <div class="pc-per">one-off build + GST</div>
+          <div class="pc-split">or <b>4 weekly payments of $1,250</b> + GST</div>
+          <div class="pc-spend"><b>+ ad spend from $100/day</b><span class="pc-direct">Paid by you, direct to Meta and Google. Never through us.</span><span class="pc-est">Roughly double the Standard range*</span></div>
+          <p class="pc-for">Several services, areas or offers. Google Ads optional.</p>
+          <a href="/buy-system?tier=growth" class="btn-mag pc-btn">Start My Build <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0L6.6 1.4 12.2 7H0v2h12.2l-5.6 5.6L8 16l8-8z"/></svg></a>
+          <a href="/book-a-call" class="pc-talk">Prefer to talk first? <u>Book a quick call</u></a>
+          <div class="pc-mo"><b>Then $1,200/mo + GST management</b>First 30 days included. Cancel anytime.</div>
           <ul class="pc-list">
             <li><svg class="pc-ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span><b>Everything in Standard, plus</b></span></li>
             <li><svg class="pc-ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span><b>Starts on about $100/day</b> across your campaigns</span></li>
@@ -649,12 +658,12 @@ footer{background:var(--void);border-top:1px solid var(--border);padding:48px 5%
 
       <div class="pc-covers rv">
         <div class="pc-covers-head">
-          <h3 class="pc-covers-title">What we do every month</h3>
-          <p class="pc-covers-sub">Your first 30 days are included with the build. After that it&rsquo;s month to month, and you can cancel anytime.</p>
+          <h3 class="pc-covers-title">What's included every month</h3>
+          <p class="pc-covers-sub"><b>$600/mo + GST</b> Standard &middot; <b>$1,200/mo + GST</b> Growth &middot; first 30 days included with the build</p>
         </div>
         <div class="pc-tiles">
           <div class="pc-tile"><span class="pc-ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><div><b>Watched every day</b><span>Spend, leads and cost per lead checked daily.</span></div></div>
-          <div class="pc-tile"><span class="pc-ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></svg></span><div><b>Fresh ads</b><span>New creative when results fade. You approve first.</span></div></div>
+          <div class="pc-tile"><span class="pc-ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></svg></span><div><b>Fresh ads</b><span>New creative before results fade. You approve first.</span></div></div>
           <div class="pc-tile"><span class="pc-ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></span><div><b>Scaling</b><span>Budget raised step by step, never past your limit.</span></div></div>
           <div class="pc-tile"><span class="pc-ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></span><div><b>Replies in seconds</b><span>AI SMS qualifies every lead and books the callback.</span></div></div>
           <div class="pc-tile"><span class="pc-ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></span><div><b>QuoteLeadsHQ</b><span>Leads, quotes and deposits in one dashboard.</span></div></div>
@@ -667,10 +676,55 @@ footer{background:var(--void);border-top:1px solid var(--border);padding:48px 5%
         <div class="pc-term"><span class="pc-ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></span><div><b>Ad spend paid direct</b><span>To Meta and Google from your card, from about $50/day. Never marked up.</span></div></div>
         <div class="pc-term"><span class="pc-ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span><div><b>Yours if you leave</b><span>Ad accounts, campaigns, funnel and lead data stay with you.</span></div></div>
       </div>
-      <p class="pc-foot"><a href="/get-started">Book a free call</a> to get started &middot; 500 SMS a month included, top up from your dashboard if you need more &middot; <a href="/quoteleads-terms">Terms</a></p>
+      <p class="pc-foot"><a href="/buy-system?tier=standard">Start your build</a> or <a href="/book-a-call">book a quick call</a> &middot; 500 SMS a month included, top up from your dashboard if you need more &middot; <a href="/quoteleads-terms">Terms</a></p>
     </div>
   </div>
 </section>
+
+<!-- WHAT HAPPENS AFTER YOU SIGN UP -->
+<section id="how-it-works">
+  <div class="si">
+    <div class="rv"><div class="ey">How it works</div></div>
+    <h2 class="stitle rv">What happens after <em>you sign up.</em></h2>
+    <p class="rv" style="color:var(--muted);font-size:.98rem;line-height:1.74;max-width:60ch;margin:-8px 0 0">Here&rsquo;s exactly what happens, and what we need from you.</p>
+    <div class="proc-steps proc-5 rv">
+      <div class="proc-step">
+        <div class="pnum">01</div>
+        <span class="pstep-tag">About 10 minutes</span>
+        <h3>Tell us about your business</h3>
+        <p>A short form covering your business, service area, offer, and where you want leads sent: SMS, email or your CRM. Upload your logo and any job photos you&rsquo;d like used. No photos? We&rsquo;ll use quality stock photos with your branding on them. You don&rsquo;t need to prepare anything.</p>
+      </div>
+      <div class="proc-step">
+        <div class="pnum">02</div>
+        <span class="pstep-tag">A few minutes</span>
+        <h3>Connect your Meta ad account</h3>
+        <p>Give us access to your ad account and Facebook page through Meta Business Manager. We never ask for your Facebook login. No Business Manager yet? You&rsquo;ll be guided through setting one up, which also takes a few minutes.</p>
+      </div>
+      <div class="proc-step">
+        <div class="pnum">03</div>
+        <span class="pstep-tag">Automatic</span>
+        <h3>Your QuoteLeadsHQ account is ready</h3>
+        <p>It&rsquo;s set up for you: your leads, pipeline, lead delivery settings, reports and forecast. If we need details to connect your CRM, we&rsquo;ll get in touch.</p>
+      </div>
+      <div class="proc-step">
+        <div class="pnum">04</div>
+        <span class="pstep-tag">Within 24&ndash;48 hours</span>
+        <h3>Approve your ads and funnel</h3>
+        <p>Within 24&ndash;48 hours of finishing onboarding, we send you previews of your ads, the ad text, your landing page and the qualifying quiz. Approve them or ask for changes. Nothing goes live until you say so.</p>
+      </div>
+      <div class="proc-step">
+        <div class="pnum">05</div>
+        <span class="pstep-tag">Same day</span>
+        <h3>Go live</h3>
+        <p>Once you approve, your campaign goes live the same day and leads start arriving in QuoteLeadsHQ.</p>
+      </div>
+    </div>
+    <div style="margin-top:48px;text-align:center" class="rv">
+      <a href="/get-started" class="btn-mag" style="display:inline-flex">Start My Build <svg viewBox="0 0 16 16" fill="currentColor" style="width:14px;height:14px"><path d="M8 0L6.6 1.4 12.2 7H0v2h12.2l-5.6 5.6L8 16l8-8z"/></svg></a>
+    </div>
+  </div>
+</section>
+
 
 <!-- TESTIMONIALS -->
 <section class="testi-section">
@@ -749,42 +803,7 @@ footer{background:var(--void);border-top:1px solid var(--border);padding:48px 5%
   </div>
 </section>
 
-<!-- HOW IT WORKS (DFY SYSTEM) -->
-<section id="how-it-works">
-  <div class="si">
-    <div class="rv"><div class="ey">Branded Lead Gen System</div></div>
-    <h2 class="stitle rv">From the first call to <em>closed jobs.</em></h2>
-    <div class="proc-steps rv">
-      <div class="proc-step">
-        <div class="pnum">01</div>
-        <span class="pstep-tag">Strategy</span>
-        <h3>Strategy Call &amp; Onboarding</h3>
-        <p>Trade, service area, target customers and goals are locked in. Campaigns, creatives, funnel structure and AI configuration are planned before anything goes live.</p>
-      </div>
-      <div class="proc-step">
-        <div class="pnum">02</div>
-        <span class="pstep-tag">Build</span>
-        <h3>Build &amp; Approve</h3>
-        <p>Ad accounts connected on your Meta and Google. Landing page and survey funnel live. AI SMS agent configured. CRM pipeline ready. Built and launched within 24-48 hours.</p>
-      </div>
-      <div class="proc-step">
-        <div class="pnum">03</div>
-        <span class="pstep-tag">Launch</span>
-        <h3>Get Leads &amp; Appointments</h3>
-        <p>Campaigns go live. Every lead is followed up in under 3 seconds through the system configured for your business, so what reaches your phone is a homeowner already qualified on project scope and timeline. Your account manager oversees performance, lead flow, and the details that keep things moving.</p>
-      </div>
-      <div class="proc-step">
-        <div class="pnum">04</div>
-        <span class="pstep-tag">Close</span>
-        <h3>Close New Jobs</h3>
-        <p>You quote homeowners who asked for your business by name, in your service area, already qualified on project scope and timeline. Optimisation, creative iteration, lead routing and integrations keep running underneath so the pipeline stays fed.</p>
-      </div>
-    </div>
-    <div style="margin-top:48px;text-align:center" class="rv">
-      <a href="/get-started" class="btn-mag" style="display:inline-flex">Get started <svg viewBox="0 0 16 16" fill="currentColor" style="width:14px;height:14px"><path d="M8 0L6.6 1.4 12.2 7H0v2h12.2l-5.6 5.6L8 16l8-8z"/></svg></a>
-    </div>
-  </div>
-</section>
+
 
 <!-- FAQ -->
 <section id="faq">
@@ -798,11 +817,19 @@ footer{background:var(--void);border-top:1px solid var(--border);padding:48px 5%
       </div>
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">What does the installation fee cover?</span><span class="faq-qi">+</span></button>
-        <div class="faq-a">The build fee covers everything needed to launch: done-for-you Meta campaigns, plus Google Ads on the Growth build (on your accounts), branded landing page and survey funnel, AI tracking setup, CRM pipeline configuration, AI SMS agent setup, and custom integrations. Your first 30 days of management are included. After that, ongoing management is a monthly fee, month to month and cancel anytime. Both are quoted on a free call. We keep running and optimising the campaigns, and if you ever cancel, the system is still yours. Your ad budget is separate either way, paid directly to Meta/Google by you, never through us.</div>
+        <div class="faq-a">The build fee covers everything needed to launch: done-for-you Meta campaigns, plus Google Ads on the Growth build (on your accounts), branded landing page and survey funnel, AI tracking setup, CRM pipeline configuration, AI SMS agent setup, and custom integrations. Your first 30 days of management are included. After that, ongoing management is $600/mo plus GST on the Standard build, or $1,200/mo plus GST on the Growth build, month to month and cancel anytime. We keep running and optimising the campaigns, and if you ever cancel, the system is still yours. Your ad budget is separate either way, paid directly to Meta/Google by you, never through us.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">What does the monthly fee include?</span><span class="faq-qi">+</span></button>
+        <div class="faq-a">Everything that keeps your campaigns working: spend, leads and cost per lead checked every day, fresh ads when results fade (you approve them first), budget raised step by step but never past your limit, AI SMS follow-up on every lead, QuoteLeadsHQ, and one account manager with a report every 30 days. It&rsquo;s $600/mo + GST on the Standard build or $1,200/mo + GST on the Growth build, month to month. The full list is in <a href="#whats-included">What's included every month</a>.</div>
       </div>
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">Which build am I on?</span><span class="faq-qi">+</span></button>
         <div class="faq-a">It comes down to how much there is to run, and you only need to trip one of two things: more than one service line, offer or service area (a service area is one area of 50km or more, run as one area, not split), or Google Ads alongside Meta. Any of them and it is the Growth build: 2 to 4 Meta campaigns, or Meta plus Google Ads from day 1. None of them and it is the Standard build: 1 Meta campaign. Ad budget is never the deciding factor: both builds scale spend without limit as the return is confirmed. Book a call and we will work it out with you.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">Is there an extra fee if I want to scale?</span><span class="faq-qi">+</span></button>
+        <div class="faq-a">Not for more budget. Scaling your ad spend on the same service in the same area has no extra fee and no cap, and we never let your campaigns spend more than the daily budget you agree to, on average. Adding a new campaign or ad channel is different: another service, another area, or Google Ads alongside Meta. That can need new ads, another landing page and more setup, so it&rsquo;s a one-off $2,500 + GST (the difference between the Standard and Growth builds), and your monthly fee moves to the Growth rate of $1,200/mo + GST.</div>
       </div>
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">Is there a lock-in contract?</span><span class="faq-qi">+</span></button>
@@ -815,6 +842,10 @@ footer{background:var(--void);border-top:1px solid var(--border);padding:48px 5%
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">How many leads will I get with the Branded Lead Gen System?</span><span class="faq-qi">+</span></button>
         <div class="faq-a">It depends on your ad spend, service area and trade, so we work out a realistic number with you on the call rather than quote one here. By month 2, campaigns are optimised and volume scales. These are high-intent enquiries that have completed a 3+ step survey - not cold traffic.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">Can I see examples of the ads?</span><span class="faq-qi">+</span></button>
+        <div class="faq-a">You can see the style on our <a href="/#how-it-works">homepage</a>, but your ads will look nothing like them. Every ad we make is built around your offer, your branding and your area, not a generic template. Client ads are confidential, so we don&rsquo;t show them to anyone, and that includes yours: they&rsquo;ll never be shown to other businesses or your competitors. You&rsquo;ll see every one of your ads before it goes live, and nothing runs until you approve it.</div>
       </div>
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">What trades and locations do you cover?</span><span class="faq-qi">+</span></button>
