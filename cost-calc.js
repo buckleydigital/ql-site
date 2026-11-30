@@ -51,7 +51,7 @@
           '<p>Close rate lost is the share of real leads that would have become your job if you weren\'t one of several businesses calling. 3 percentage points is a deliberately low starting point. Set it to 0 if you only buy exclusive leads.</p>' +
         '</div></details>' +
         '<div class="cc-foot"><p class="cc-note">An estimate from the numbers you entered, not a promise of what you\'ll get back.</p>' +
-          '<a class="btn-mag" href="/get-started' + (trade ? '?trade=' + encodeURIComponent(trade) : '') + '">Book a call <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0L6.6 1.4 12.2 7H0v2h12.2l-5.6 5.6L8 16l8-8z"/></svg></a></div>' +
+          '<a class="btn-mag" href="/get-started' + (trade ? '?trade=' + encodeURIComponent(trade) : '') + '">Get in touch <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0L6.6 1.4 12.2 7H0v2h12.2l-5.6 5.6L8 16l8-8z"/></svg></a></div>' +
       '</div>';
 
     var get = function(id){ var v = parseFloat(host.querySelector('#' + k + id).value); return isFinite(v) && v > 0 ? v : 0; };

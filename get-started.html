@@ -339,7 +339,7 @@ input.invalid,select.invalid{border-color:rgba(248,113,113,.55)}
       <nav class="ql-foot-col" aria-label="Support and legal">
         <h4>Support</h4>
         <ul>
-          <li><a href="/get-started">Book a call</a></li>
+          <li><a href="/get-started">Get in touch</a></li>
           <li><a href="mailto:contact@quoteleads.com.au">Email us</a></li>
           <li><a href="/privacy">Privacy</a></li>
           <li><a href="/terms">Terms</a></li>
@@ -505,7 +505,7 @@ document.querySelectorAll('input[name="goal"]').forEach(function(r){
 ['name','company','phone','email'].forEach(function(id){
   document.getElementById(id).addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();gsGo(1);}});
 });
-// ?trade=HVAC (from a trade page's "Book a call") picks it and starts on step 2.
+// ?trade=HVAC (from a trade page's "Get in touch") picks it and starts on step 2.
 (function(){
   var start=0;
   try{var t=new URLSearchParams(location.search).get('trade');
