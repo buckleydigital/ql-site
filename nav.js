@@ -1,4 +1,4 @@
-// Header dropdowns: Plans and Industries, on desktop and in the phone menu.
+// Header Industries dropdown, on desktop and in the phone menu. Plans stays a plain link.
 // Works on the shared site header (.nav-links and #mobMenu). Pages with their own
 // header, or the pay per lead pages, are left as they are.
 (function () {
@@ -18,14 +18,6 @@
   var arrow = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg>';
   var ico = function (src) { return '<span class="dd-ico"><img src="' + src + '" alt="" loading="lazy" width="46" height="46"></span>'; };
 
-  var plansPanel =
-    '<div class="dd-panel dd-plans" role="menu">' +
-      '<div class="dd-grid2">' +
-        '<a class="dd-card" href="/pricing#plans"><b class="dd-name">Standard</b><span class="dd-desc">One service, one area (50km+), one offer.</span></a>' +
-        '<a class="dd-card dd-hot" href="/pricing#plans"><b class="dd-name">Growth</b><span class="dd-desc">Several services, areas or offers. Google Ads optional.</span></a>' +
-      '</div>' +
-      '<div class="dd-foot"><a href="/pricing">Compare plans ' + arrow + '</a></div>' +
-    '</div>';
   var indPanel =
     '<div class="dd-panel dd-ind" role="menu"><div class="dd-grid3">' +
       IND.map(function (x) { return '<a class="dd-tile" href="' + x[1] + '">' + ico(x[2]) + '<b>' + x[0] + '</b>' + arrow + '</a>'; }).join('') +
@@ -36,14 +28,12 @@
     var a = li.querySelector('a'); return a && !a.classList.contains('nav-cta-dark') && a.getAttribute('href') === '/pricing';
   });
   if (!plansLi) return;
-  plansLi.className = 'dd';
-  plansLi.innerHTML = '<button type="button" class="dd-btn" aria-expanded="false">Plans ' + chev + '</button>' + plansPanel;
   var indLi = document.createElement('li');
   indLi.className = 'dd';
   indLi.innerHTML = '<button type="button" class="dd-btn" aria-expanded="false">Industries ' + chev + '</button>' + indPanel;
   plansLi.after(indLi);
 
-  var dds = [plansLi, indLi], timer;
+  var dds = [indLi], timer;
   function place(dd) {
     var p = dd.querySelector('.dd-panel');
     p.style.marginLeft = '0px';
@@ -75,19 +65,12 @@
     return a.getAttribute('href') === '/pricing' && a.textContent.trim() === 'Plans';
   });
   if (!mobPlans) return;
-  var accP = document.createElement('div');
-  accP.className = 'mob-acc';
-  accP.innerHTML = '<button type="button" aria-expanded="false">Plans ' + chev + '</button><div class="mob-acc-body">' +
-    '<a class="mob-plan" href="/pricing#plans"><b>Standard</b><span>One service, one area</span></a>' +
-    '<a class="mob-plan hot" href="/pricing#plans"><b>Growth</b><span>Several services or areas</span></a>' +
-    '<a class="mob-more" href="/pricing">Compare plans &rarr;</a></div>';
   var accI = document.createElement('div');
   accI.className = 'mob-acc';
   accI.innerHTML = '<button type="button" aria-expanded="false">Industries ' + chev + '</button><div class="mob-acc-body">' +
     IND.map(function (x) { return '<a class="mob-ind" href="' + x[1] + '">' + ico(x[2]) + x[0] + '</a>'; }).join('') + '</div>';
-  mobPlans.replaceWith(accP);
-  accP.after(accI);
-  [accP, accI].forEach(function (acc) {
+  mobPlans.after(accI);
+  [accI].forEach(function (acc) {
     acc.querySelector('button').addEventListener('click', function () {
       var on = acc.classList.toggle('open');
       this.setAttribute('aria-expanded', on ? 'true' : 'false');
