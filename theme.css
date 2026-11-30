@@ -220,3 +220,10 @@ h3,h4,.related-title,.lt-h,.blog-card-title,.sub-title,.show-h,.step-q,.step-tit
 .related-title em,.blog-card-title em{color:inherit!important;font-style:normal!important}
 .pull-quote p,.prose blockquote p,p[style*="font-size:2rem"]{font-weight:300!important}
 .related-title *,.blog-card-title *,h3 *,h4 *{font-weight:inherit!important}
+
+/* header sits see-through over the hero until you scroll, so there's no band between them */
+.site-header:not(.sc){background:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-bottom-color:transparent!important}
+.site-header.sc{background:rgba(7,7,7,.72)!important;backdrop-filter:blur(16px)!important;-webkit-backdrop-filter:blur(16px)!important;border-bottom:1px solid rgba(255,255,255,.06)!important}
+.hero-section::before{top:-420px!important;height:1100px!important}
+.hero-section{overflow:visible!important}
+.hero-section::after{bottom:-320px!important;filter:blur(40px)!important}
