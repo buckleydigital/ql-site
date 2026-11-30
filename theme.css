@@ -302,3 +302,15 @@ h3,h4,.related-title,.lt-h,.blog-card-title,.sub-title,.show-h,.step-q,.step-tit
 /* browser-bar dots on example mockups: plain grey, no traffic-light colours */
 .mk-dot,.mk-dot.r,.mk-dot.y,.mk-dot.g,.fx-dot,.fx-dot.r,.fx-dot.y,.fx-dot.g,
 .mk-mockup .mk-dot.r,.mk-mockup .mk-dot.y,.mk-mockup .mk-dot.g,.fb-post .mk-dot.r,.fb-post .mk-dot.y,.fb-post .mk-dot.g{background:rgba(255,255,255,.18)!important;box-shadow:none!important}
+
+/* tags and chips: the same quiet glass pill as the section labels */
+.related-tag,.article-meta-tag,.blog-card-tag,.target-card-tag,.failure-tag,.lt-tag,.lead-badge,.sc-badge{
+ display:inline-flex!important;align-items:center;width:auto!important;align-self:flex-start;
+ font-family:var(--body)!important;font-size:12.5px!important;font-weight:400!important;letter-spacing:0!important;text-transform:none!important;line-height:1.2!important;
+ color:#cdcdcd!important;padding:5px 12px!important;border-radius:999px!important;border:1px solid rgba(255,255,255,.12)!important;
+ background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.015))!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.07)!important}
+.related-tag::before,.article-meta-tag::before,.blog-card-tag::before,.target-card-tag::before,.lt-tag::before{display:none!important}
+/* small labels inside cards and boxes: sentence case, no letter-spacing */
+.callout-lbl,.note-box-lbl,.problem-card-lbl,.fx-lbl,.show-lbl,.lead-card-tag,.terms-card-lbl,.data-card-lbl,.tier-name,.checklist-lbl,.economics-box-lbl,
+.sidebar-lbl,.consent-preview-lbl,.layer-tag,.layer-own-lbl,.layer-rent-lbl,.pc-lbl,.copy-box-label,.lcard-tag,.pay-when,.lead-consent-k,.cc-total small,.fx-tag{
+ text-transform:none!important;letter-spacing:0!important;font-size:13.5px!important;font-weight:500!important}
