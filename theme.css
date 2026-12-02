@@ -214,7 +214,7 @@ h1 em,h2 em{padding:0!important;margin:0!important}
 h3,h4,.related-title,.lt-h,.blog-card-title,.sub-title,.show-h,.step-q,.step-title,.rank-name,.layer-section-title,.step,.block-title,.gs-q,
 .calc-card-name,.data-card-val,.terms-card-val,.sv-q,.lead-name,.ls-form-h,.state-title,.own-label,.state-h,.pc-covers-title,.nf-h,.spend-h,.next-title{font-weight:500!important}
 .stat-val,.stat-num,.statn,.stn,.pricing-cell-val,.failure-num,.rank-num,.layer-num,.layer-section-num,.tier-price,.calc-row-rank,.calc-row-cost,.pay-amt,
-.kpi-value,.cap-num,.nf-code,.offer-price,.outs .big,.amt,.formula,.mkt-stat b,.mkt-stat em,.ad-ready .g,b.g{font-weight:300!important}
+.kpi-value,.cap-num,.nf-code,.offer-price,.outs .big,.amt,.formula,.mkt-stat b,.mkt-stat em,b.g{font-weight:300!important}
 .stat-val,.stat-num,.statn,.stn,.pricing-cell-val,.nf-code,.outs .big,.related-title em,.blog-card-title em,h3 em,h4 em{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;-webkit-text-fill-color:currentColor!important}
 .related-title em,.blog-card-title em{color:inherit!important;font-style:normal!important}
 .pull-quote p,.prose blockquote p,p[style*="font-size:2rem"]{font-weight:300!important}
