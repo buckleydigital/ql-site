@@ -1,0 +1,12 @@
+// Cloudflare hosting settings for quoteleads.com.au (static site, no build step).
+{
+  "name": "ql-site",
+  "compatibility_date": "2025-11-01",
+  "assets": {
+    "directory": "./",
+    // /pricing serves pricing.html, matching how GitHub Pages behaved
+    "html_handling": "auto-trailing-slash",
+    // unknown URLs show 404.html
+    "not_found_handling": "404-page"
+  }
+}
