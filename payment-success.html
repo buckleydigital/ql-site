@@ -22,15 +22,15 @@
   'https://connect.facebook.net/en_US/fbevents.js');
   fbq('init', '1323684475060326');
   fbq('track', 'PageView');
-  // The build bought, from create-checkout's success_url (?plan=growth), ex GST.
+  // The Standard build, ex GST.
   // Only for a real checkout, keyed to its session so a reload is not a second
   // sale, and at what Stripe actually took (after any promo code). If that
   // lookup is slow or fails, the list price stands in.
   window.qlPurchaseSent = (function(){
     var q = new URLSearchParams(location.search), sid = q.get('session_id');
     if (!sid || !/^cs_/.test(sid)) return Promise.resolve();
-    var list = q.get('plan') === 'growth' ? 5000 : 2500, sent = false;
-    function send(v){ if (sent) return; sent = true; fbq('track', 'Purchase', {currency: 'AUD', value: v}, {eventID: sid}); if (window.gtag) gtag('event', 'purchase', {transaction_id: sid, currency: 'AUD', value: v, items: [{item_name: q.get('plan') === 'growth' ? 'Growth build' : 'Standard build', price: v, quantity: 1}]}); }
+    var list = 2500, sent = false;
+    function send(v){ if (sent) return; sent = true; fbq('track', 'Purchase', {currency: 'AUD', value: v}, {eventID: sid}); if (window.gtag) gtag('event', 'purchase', {transaction_id: sid, currency: 'AUD', value: v, items: [{item_name: 'Standard build', price: v, quantity: 1}]}); }
     return new Promise(function(done){
       var t = setTimeout(function(){ send(list); done(); }, 1500);
       fetch('https://wjadekgptkstfdootuol.supabase.co/functions/v1/create-checkout?session_id=' + encodeURIComponent(sid))
