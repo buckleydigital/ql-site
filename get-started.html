@@ -116,7 +116,17 @@ select{cursor:pointer;appearance:none;background-image:url("data:image/svg+xml,%
 .goal-box{border:1.5px solid var(--border);border-radius:14px;padding:16px 16px;background:var(--void);transition:border-color .15s,background .15s;height:100%}
 .goal-opt:hover .goal-box{border-color:var(--bmid)}
 .goal-opt input:checked + .goal-box{border-color:var(--blue);background:var(--bdim)}
-.goal-vol{font-family:var(--display);font-size:1.05rem;font-weight:600;color:var(--white)}
+.goal-vol{font-family:var(--display);font-size:1rem;font-weight:500;color:var(--white)}
+/* Trade picker: icon cards, 3 across (2 on phones) */
+.trade-grid{grid-template-columns:repeat(3,1fr)}
+.trade-grid .goal-box{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;padding:16px 10px 14px;transition:border-color .15s,background .15s,transform .15s}
+.trade-grid .goal-opt:hover .goal-box{transform:translateY(-2px)}
+.trade-ic{width:60px;height:60px;object-fit:contain;filter:drop-shadow(0 6px 14px rgba(71,151,255,.25))}
+.trade-grid .goal-vol{font-size:.92rem}
+.trade-grid .goal-wide .goal-box{flex-direction:row;padding:13px 16px}
+@media(max-width:480px){.trade-grid{grid-template-columns:1fr 1fr}.trade-ic{width:52px;height:52px}}
+.gs-trust{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 18px;margin-top:16px;font-size:.8rem;color:var(--muted)}
+.gs-trust span::before{content:'\2713';color:var(--blue);margin-right:6px;font-weight:600}
 .goal-sub{font-size:.76rem;color:var(--muted);margin-top:3px}
 .two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .goal-wide{grid-column:1/-1}
@@ -208,7 +218,7 @@ input.invalid,select.invalid{border-color:rgba(248,113,113,.55)}
     <div class="gs-head">
     <div class="eyebrow">Get Started</div>
     <h1>Let's get you <em>more jobs.</em></h1>
-    <p class="lead">A few quick questions, then we'll call you to walk you through the Branded Lead Gen System and get you set up.</p>
+    <p class="lead">5 quick questions, about 30 seconds. Then we'll call you to walk you through it and get you set up.</p>
     </div>
 
     <div class="card" id="gsCard">
@@ -218,19 +228,19 @@ input.invalid,select.invalid{border-color:rgba(248,113,113,.55)}
       <div class="gs-step" data-title="Your trade">
         <div class="gs-q">What trade are you in?</div>
         <input type="hidden" id="trade" value="">
-        <div class="goal-grid">
+        <div class="goal-grid trade-grid">
           <label class="goal-opt"><input type="radio" name="tradePick" value="Solar + Battery">
-            <div class="goal-box"><div class="goal-vol">Solar + Battery</div></div></label>
+            <div class="goal-box"><img class="trade-ic" src="/trade-icons/solar-battery.webp" alt="" width="60" height="60"><div class="goal-vol">Solar + Battery</div></div></label>
           <label class="goal-opt"><input type="radio" name="tradePick" value="Batteries">
-            <div class="goal-box"><div class="goal-vol">Batteries</div></div></label>
+            <div class="goal-box"><img class="trade-ic" src="/trade-icons/batteries.webp" alt="" width="60" height="60"><div class="goal-vol">Batteries</div></div></label>
           <label class="goal-opt"><input type="radio" name="tradePick" value="Roofing">
-            <div class="goal-box"><div class="goal-vol">Roofing</div></div></label>
+            <div class="goal-box"><img class="trade-ic" src="/trade-icons/roofing.webp" alt="" width="60" height="60"><div class="goal-vol">Roofing</div></div></label>
           <label class="goal-opt"><input type="radio" name="tradePick" value="HVAC">
-            <div class="goal-box"><div class="goal-vol">HVAC</div></div></label>
+            <div class="goal-box"><img class="trade-ic" src="/trade-icons/hvac.webp" alt="" width="60" height="60"><div class="goal-vol">HVAC</div></div></label>
           <label class="goal-opt"><input type="radio" name="tradePick" value="Kitchens">
-            <div class="goal-box"><div class="goal-vol">Kitchens</div></div></label>
+            <div class="goal-box"><img class="trade-ic" src="/trade-icons/kitchens.webp" alt="" width="60" height="60"><div class="goal-vol">Kitchens</div></div></label>
           <label class="goal-opt"><input type="radio" name="tradePick" value="Bathrooms">
-            <div class="goal-box"><div class="goal-vol">Bathrooms</div></div></label>
+            <div class="goal-box"><img class="trade-ic" src="/trade-icons/bathrooms.webp" alt="" width="60" height="60"><div class="goal-vol">Bathrooms</div></div></label>
           <label class="goal-opt goal-wide"><input type="radio" name="tradePick" value="Other">
             <div class="goal-box"><div class="goal-vol">Other</div></div></label>
         </div>
@@ -296,6 +306,7 @@ input.invalid,select.invalid{border-color:rgba(248,113,113,.55)}
 
       <div class="turnstile-wrap"><div id="turnstile-container"></div></div>
     </div>
+    <div class="gs-trust"><span>Free call, no obligation</span><span>You own everything we build</span><span>Live within 48 hours of onboarding</span></div>
     <p class="gs-buy">Ready to go? <a href="/buy-system?tier=standard">Get started with Standard</a></p>
   </div>
 
