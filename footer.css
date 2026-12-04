@@ -37,3 +37,10 @@ footer.ql-foot{display:block;margin:0;padding:64px 5% 32px;border-top:1px solid 
   .ql-foot-bottom{flex-direction:column;align-items:flex-start}
 }
 @media(prefers-reduced-motion:reduce){.ql-foot-status-dot{animation:none}}
+/* Big faint wordmark across the top of the footer (decorative). */
+@font-face{font-family:'QL Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/poppins-600-latin.woff2) format('woff2')}
+.ql-foot-inner::before{content:"quoteleads";display:block;margin:0 0 56px;padding-bottom:.08em;text-align:center;
+  font-family:'QL Poppins','Poppins',system-ui,sans-serif;font-weight:600;letter-spacing:-.04em;line-height:.9;font-size:min(16vw,192px);
+  background:linear-gradient(180deg,#2B2F38 0%,#15171D 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#22252D;
+  user-select:none;pointer-events:none}
+@media(max-width:600px){.ql-foot-inner::before{margin-bottom:36px}}
