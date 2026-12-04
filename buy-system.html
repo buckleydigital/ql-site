@@ -27,7 +27,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
 <title>Buy the Branded Lead Gen System | QuoteLeads</title>
-<meta name="description" content="Buy the Branded Lead Gen System online: built on your own accounts, launched, and managed for the first 30 days. $2,500 ex GST, paid upfront.">
+<meta name="description" content="Buy the Branded Lead Gen System online: built on your own accounts, launched, and managed for the first 30 days. Standard and Custom builds, paid upfront.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
@@ -554,11 +554,11 @@ select.field option,select.field optgroup{color:#111;background:#fff}
         <button type="button" class="tier" role="radio" aria-checked="false" data-tier="standard">
           <span class="tsel">&#10003;</span>
           <div class="tier-name">Standard</div>
-          <div class="tier-price"><sup>$</sup>2,500</div>
-          <div class="tier-gst">ex GST, one-off build, paid upfront</div>
+          <div class="tier-price" style="font-size:clamp(1.6rem,6vw,2rem)">Standard</div>
+          <div class="tier-gst">one-off build, paid upfront</div>
           <div class="tier-mo">first 30 days of management included</div>
           <div class="tier-badge">Recommended for you</div>
-          <p class="tier-for"><b>One service in one area.</b> 1 Meta campaign, starting on about $50/day in ad spend and scaling as it works.<br><br>Then <b>$600/mo + GST</b> management, cancel anytime.</p>
+          <p class="tier-for"><b>One service in one area.</b> 1 Meta campaign, starting on about $50/day in ad spend and scaling as it works.<br><br>Then <b>monthly management</b>, cancel anytime.</p>
         </button>
         <a class="tcustom" href="/get-started">
           <div class="tier-name">Custom</div>
@@ -681,7 +681,7 @@ select.field option,select.field optgroup{color:#111;background:#fff}
   // Ex GST, in step with PLANS in ql-hq's create-checkout (which sets the real
   // price; these are only for showing it).
   var TIERS = {
-    standard: { name: 'Standard', build: 2500, monthly: 600 }
+    standard: { name: 'Standard', build: 2500 }
   };
   var tier = null;
   // The build is paid in full upfront (create-checkout owns the real amount).
@@ -698,9 +698,9 @@ select.field option,select.field optgroup{color:#111;background:#fff}
     document.querySelectorAll('.tier').forEach(function(b){ b.setAttribute('aria-checked', String(b.getAttribute('data-tier') === t)); });
     var p = TIERS[t];
     var inc = Math.round(p.build * 1.1 * 100) / 100;
-    var mgmt = 'Ongoing management: ' + money(p.monthly) + '/mo + GST, cancel anytime. Your first 30 days are included, and it keeps the system running on ours, with daily optimisation, budget scaling when you\'re ready, fresh creative, AI SMS follow-up, QuoteLeadsHQ and a written report every 30 days.';
-    $('paybox').innerHTML = '<b>' + p.name + ' build</b>: ' + money(p.build) + ' + GST = <b>' + money(inc) + ' today</b>, paid in full.<br>' + mgmt;
-    $('btnPay').textContent = 'Continue to payment · ' + money(inc);
+    var mgmt = 'Ongoing management: month to month, cancel anytime. Your first 30 days are included, and it keeps the system running on ours, with daily optimisation, budget scaling when you\'re ready, fresh creative, AI SMS follow-up, QuoteLeadsHQ and a written report every 30 days.';
+    $('paybox').innerHTML = '<b>' + p.name + ' build</b>: paid in full today. You will see the amount at secure checkout.<br>' + mgmt;
+    $('btnPay').textContent = 'Continue to payment';
     $('spendNote').innerHTML = SPEND_NOTE[t];
   }
 
