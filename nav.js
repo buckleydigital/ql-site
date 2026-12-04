@@ -25,7 +25,7 @@
 
   // Desktop
   var plansLi = Array.prototype.find.call(ul.children, function (li) {
-    var a = li.querySelector('a'); return a && !a.classList.contains('nav-cta-dark') && a.getAttribute('href') === '/pricing';
+    var a = li.querySelector('a'); return a && !a.classList.contains('nav-cta-dark') && a.getAttribute('href') === '/plans';
   });
   if (!plansLi) return;
   var indLi = document.createElement('li');
@@ -62,7 +62,7 @@
   // Phone menu
   if (!mob) return;
   var mobPlans = Array.prototype.find.call(mob.querySelectorAll('a'), function (a) {
-    return a.getAttribute('href') === '/pricing' && a.textContent.trim() === 'Plans';
+    return a.getAttribute('href') === '/plans' && a.textContent.trim() === 'Plans';
   });
   if (!mobPlans) return;
   var accI = document.createElement('div');
