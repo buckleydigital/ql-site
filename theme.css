@@ -319,3 +319,8 @@ p a:not([class]),section li a:not([class]),.faq-a a:not([class]),td a:not([class
 p a:not([class]):visited,section li a:not([class]):visited,.faq-a a:not([class]):visited,td a:not([class]):visited{
  color:#f4f4f4!important;-webkit-text-fill-color:#f4f4f4!important;text-decoration:underline!important;text-decoration-color:rgba(255,255,255,.28)!important;text-underline-offset:3px!important;text-decoration-thickness:1px!important;transition:color .2s,text-decoration-color .2s}
 p a:not([class]):hover,section li a:not([class]):hover,.faq-a a:not([class]):hover,td a:not([class]):hover{color:#4797FF!important;-webkit-text-fill-color:#4797FF!important;text-decoration-color:rgba(71,151,255,.6)!important}
+
+/* logo: one size site-wide, nudged up ~10% */
+.site-header .logo img{height:44px!important;width:auto!important}
+.topbar img{height:33px!important}
+.ql-foot-logo img{height:35px!important;width:auto!important}
