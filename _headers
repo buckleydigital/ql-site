@@ -1,63 +1,35 @@
 # Send charset with every HTML page (Cloudflare static assets).
+# One rule per clean URL: /x.html redirects to /x, so .html rules are not needed.
+# Cloudflare allows at most 100 rules in this file.
 /404
-  Content-Type: text/html; charset=utf-8
-/404.html
   Content-Type: text/html; charset=utf-8
 /ad-access
   Content-Type: text/html; charset=utf-8
-/ad-access.html
-  Content-Type: text/html; charset=utf-8
 /bathroom-renovation-leads
-  Content-Type: text/html; charset=utf-8
-/bathroom-renovation-leads.html
   Content-Type: text/html; charset=utf-8
 /battery-retrofit-leads
   Content-Type: text/html; charset=utf-8
-/battery-retrofit-leads.html
-  Content-Type: text/html; charset=utf-8
 /blog/commercial-solar-leads-cost-australia
-  Content-Type: text/html; charset=utf-8
-/blog/commercial-solar-leads-cost-australia.html
   Content-Type: text/html; charset=utf-8
 /blog/cost-per-acquisition-trade-business
   Content-Type: text/html; charset=utf-8
-/blog/cost-per-acquisition-trade-business.html
-  Content-Type: text/html; charset=utf-8
 /blog/exclusive-roofing-leads
-  Content-Type: text/html; charset=utf-8
-/blog/exclusive-roofing-leads.html
   Content-Type: text/html; charset=utf-8
 /blog/exclusive-solar-lead-myth
   Content-Type: text/html; charset=utf-8
-/blog/exclusive-solar-lead-myth.html
-  Content-Type: text/html; charset=utf-8
 /blog/exclusive-vs-shared-solar-leads
-  Content-Type: text/html; charset=utf-8
-/blog/exclusive-vs-shared-solar-leads.html
   Content-Type: text/html; charset=utf-8
 /blog/google-vs-meta-trade-leads-australia
   Content-Type: text/html; charset=utf-8
-/blog/google-vs-meta-trade-leads-australia.html
-  Content-Type: text/html; charset=utf-8
 /blog/growth-constraint-model
-  Content-Type: text/html; charset=utf-8
-/blog/growth-constraint-model.html
   Content-Type: text/html; charset=utf-8
 /blog/high-quality-solar-leads-australia
   Content-Type: text/html; charset=utf-8
-/blog/high-quality-solar-leads-australia.html
-  Content-Type: text/html; charset=utf-8
 /blog/how-to-get-better-renovation-leads
-  Content-Type: text/html; charset=utf-8
-/blog/how-to-get-better-renovation-leads.html
   Content-Type: text/html; charset=utf-8
 /blog/how-to-get-better-solar-leads
   Content-Type: text/html; charset=utf-8
-/blog/how-to-get-better-solar-leads.html
-  Content-Type: text/html; charset=utf-8
 /blog/hvac-lead-cost-australia
-  Content-Type: text/html; charset=utf-8
-/blog/hvac-lead-cost-australia.html
   Content-Type: text/html; charset=utf-8
 /blog/
   Content-Type: text/html; charset=utf-8
@@ -65,247 +37,125 @@
   Content-Type: text/html; charset=utf-8
 /blog/lead-follow-up-close-rate
   Content-Type: text/html; charset=utf-8
-/blog/lead-follow-up-close-rate.html
-  Content-Type: text/html; charset=utf-8
 /blog/lead-response-time-trade-business
-  Content-Type: text/html; charset=utf-8
-/blog/lead-response-time-trade-business.html
   Content-Type: text/html; charset=utf-8
 /blog/lead-sources-ranked-cost-per-deal
   Content-Type: text/html; charset=utf-8
-/blog/lead-sources-ranked-cost-per-deal.html
-  Content-Type: text/html; charset=utf-8
 /blog/referral-plateau-trade-business
-  Content-Type: text/html; charset=utf-8
-/blog/referral-plateau-trade-business.html
   Content-Type: text/html; charset=utf-8
 /blog/roofing-generate-leads-australia
   Content-Type: text/html; charset=utf-8
-/blog/roofing-generate-leads-australia.html
-  Content-Type: text/html; charset=utf-8
 /blog/roofing-lead-cost-australia
-  Content-Type: text/html; charset=utf-8
-/blog/roofing-lead-cost-australia.html
   Content-Type: text/html; charset=utf-8
 /blog/shared-leads-australia
   Content-Type: text/html; charset=utf-8
-/blog/shared-leads-australia.html
-  Content-Type: text/html; charset=utf-8
 /blog/six-layers-homeowner-signed-job
-  Content-Type: text/html; charset=utf-8
-/blog/six-layers-homeowner-signed-job.html
   Content-Type: text/html; charset=utf-8
 /blog/solar-lead-cost-australia
   Content-Type: text/html; charset=utf-8
-/blog/solar-lead-cost-australia.html
-  Content-Type: text/html; charset=utf-8
 /blog/solar-ppa-lead-generation-australia
-  Content-Type: text/html; charset=utf-8
-/blog/solar-ppa-lead-generation-australia.html
   Content-Type: text/html; charset=utf-8
 /blog/why-lead-conversion-rate-low
   Content-Type: text/html; charset=utf-8
-/blog/why-lead-conversion-rate-low.html
-  Content-Type: text/html; charset=utf-8
 /book-a-call
-  Content-Type: text/html; charset=utf-8
-/book-a-call.html
   Content-Type: text/html; charset=utf-8
 /branded-solar-lead-system
   Content-Type: text/html; charset=utf-8
-/branded-solar-lead-system.html
-  Content-Type: text/html; charset=utf-8
 /buy-leads
-  Content-Type: text/html; charset=utf-8
-/buy-leads.html
   Content-Type: text/html; charset=utf-8
 /commercial-solar-leads
   Content-Type: text/html; charset=utf-8
-/commercial-solar-leads.html
-  Content-Type: text/html; charset=utf-8
 /crm-integration
-  Content-Type: text/html; charset=utf-8
-/crm-integration.html
   Content-Type: text/html; charset=utf-8
 /get-started
   Content-Type: text/html; charset=utf-8
-/get-started.html
-  Content-Type: text/html; charset=utf-8
 /growth-capacity-calculator
-  Content-Type: text/html; charset=utf-8
-/growth-capacity-calculator.html
   Content-Type: text/html; charset=utf-8
 /growth-info
   Content-Type: text/html; charset=utf-8
-/growth-info.html
-  Content-Type: text/html; charset=utf-8
 /growth-onboarding
-  Content-Type: text/html; charset=utf-8
-/growth-onboarding.html
   Content-Type: text/html; charset=utf-8
 /hvac-leads-checklist
   Content-Type: text/html; charset=utf-8
-/hvac-leads-checklist.html
-  Content-Type: text/html; charset=utf-8
 /hvac-leads
-  Content-Type: text/html; charset=utf-8
-/hvac-leads.html
   Content-Type: text/html; charset=utf-8
 /
   Content-Type: text/html; charset=utf-8
 /kitchen-renovation-leads
   Content-Type: text/html; charset=utf-8
-/kitchen-renovation-leads.html
-  Content-Type: text/html; charset=utf-8
 /lead-job-cost-calculator
-  Content-Type: text/html; charset=utf-8
-/lead-job-cost-calculator.html
   Content-Type: text/html; charset=utf-8
 /manual-access-guide
   Content-Type: text/html; charset=utf-8
-/manual-access-guide.html
-  Content-Type: text/html; charset=utf-8
 /meta-access-guide
-  Content-Type: text/html; charset=utf-8
-/meta-access-guide.html
   Content-Type: text/html; charset=utf-8
 /pay-per-lead-terms
   Content-Type: text/html; charset=utf-8
-/pay-per-lead-terms.html
-  Content-Type: text/html; charset=utf-8
 /pay-per-lead
-  Content-Type: text/html; charset=utf-8
-/pay-per-lead.html
   Content-Type: text/html; charset=utf-8
 /pixel-access-guide
   Content-Type: text/html; charset=utf-8
-/pixel-access-guide.html
-  Content-Type: text/html; charset=utf-8
 /ppl-onboarding
-  Content-Type: text/html; charset=utf-8
-/ppl-onboarding.html
   Content-Type: text/html; charset=utf-8
 /plans
   Content-Type: text/html; charset=utf-8
-/plans.html
-  Content-Type: text/html; charset=utf-8
 /privacy
-  Content-Type: text/html; charset=utf-8
-/privacy.html
   Content-Type: text/html; charset=utf-8
 /quote-ready-bathroom-leads
   Content-Type: text/html; charset=utf-8
-/quote-ready-bathroom-leads.html
-  Content-Type: text/html; charset=utf-8
 /quote-ready-hvac-leads
-  Content-Type: text/html; charset=utf-8
-/quote-ready-hvac-leads.html
   Content-Type: text/html; charset=utf-8
 /quote-ready-roofing-leads
   Content-Type: text/html; charset=utf-8
-/quote-ready-roofing-leads.html
-  Content-Type: text/html; charset=utf-8
 /quote-ready-solar-leads
-  Content-Type: text/html; charset=utf-8
-/quote-ready-solar-leads.html
   Content-Type: text/html; charset=utf-8
 /quoteleads-terms
   Content-Type: text/html; charset=utf-8
-/quoteleads-terms.html
-  Content-Type: text/html; charset=utf-8
 /renovation-leads-checklist
-  Content-Type: text/html; charset=utf-8
-/renovation-leads-checklist.html
   Content-Type: text/html; charset=utf-8
 /renovation-leads
   Content-Type: text/html; charset=utf-8
-/renovation-leads.html
-  Content-Type: text/html; charset=utf-8
 /roofing-leads-checklist
-  Content-Type: text/html; charset=utf-8
-/roofing-leads-checklist.html
   Content-Type: text/html; charset=utf-8
 /roofing-leads
   Content-Type: text/html; charset=utf-8
-/roofing-leads.html
-  Content-Type: text/html; charset=utf-8
 /solar-and-battery-leads
-  Content-Type: text/html; charset=utf-8
-/solar-and-battery-leads.html
   Content-Type: text/html; charset=utf-8
 /solar-battery-leads
   Content-Type: text/html; charset=utf-8
-/solar-battery-leads.html
-  Content-Type: text/html; charset=utf-8
 /solar-growth
-  Content-Type: text/html; charset=utf-8
-/solar-growth.html
   Content-Type: text/html; charset=utf-8
 /solar-lead-calculator
   Content-Type: text/html; charset=utf-8
-/solar-lead-calculator.html
-  Content-Type: text/html; charset=utf-8
 /solar-leads-adelaide
-  Content-Type: text/html; charset=utf-8
-/solar-leads-adelaide.html
   Content-Type: text/html; charset=utf-8
 /solar-leads-brisbane
   Content-Type: text/html; charset=utf-8
-/solar-leads-brisbane.html
-  Content-Type: text/html; charset=utf-8
 /solar-leads-canberra
-  Content-Type: text/html; charset=utf-8
-/solar-leads-canberra.html
   Content-Type: text/html; charset=utf-8
 /solar-leads-central-coast
   Content-Type: text/html; charset=utf-8
-/solar-leads-central-coast.html
-  Content-Type: text/html; charset=utf-8
 /solar-leads-checklist
-  Content-Type: text/html; charset=utf-8
-/solar-leads-checklist.html
   Content-Type: text/html; charset=utf-8
 /solar-leads-geelong
   Content-Type: text/html; charset=utf-8
-/solar-leads-geelong.html
-  Content-Type: text/html; charset=utf-8
 /solar-leads-gold-coast
-  Content-Type: text/html; charset=utf-8
-/solar-leads-gold-coast.html
   Content-Type: text/html; charset=utf-8
 /solar-leads-melbourne
   Content-Type: text/html; charset=utf-8
-/solar-leads-melbourne.html
-  Content-Type: text/html; charset=utf-8
 /solar-leads-newcastle
-  Content-Type: text/html; charset=utf-8
-/solar-leads-newcastle.html
   Content-Type: text/html; charset=utf-8
 /solar-leads-perth
   Content-Type: text/html; charset=utf-8
-/solar-leads-perth.html
-  Content-Type: text/html; charset=utf-8
 /solar-leads-sunshine-coast
-  Content-Type: text/html; charset=utf-8
-/solar-leads-sunshine-coast.html
   Content-Type: text/html; charset=utf-8
 /solar-leads-sydney
   Content-Type: text/html; charset=utf-8
-/solar-leads-sydney.html
-  Content-Type: text/html; charset=utf-8
 /solar-leads-wollongong
-  Content-Type: text/html; charset=utf-8
-/solar-leads-wollongong.html
   Content-Type: text/html; charset=utf-8
 /solar-leads
   Content-Type: text/html; charset=utf-8
-/solar-leads.html
-  Content-Type: text/html; charset=utf-8
 /terms
   Content-Type: text/html; charset=utf-8
-/terms.html
-  Content-Type: text/html; charset=utf-8
 /welcome
-  Content-Type: text/html; charset=utf-8
-/welcome.html
   Content-Type: text/html; charset=utf-8
