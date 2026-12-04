@@ -323,4 +323,4 @@ p a:not([class]):hover,section li a:not([class]):hover,.faq-a a:not([class]):hov
 /* logo: one size site-wide, nudged up ~10% */
 .site-header .logo img{height:44px!important;width:auto!important}
 .topbar img{height:33px!important}
-.ql-foot-logo img{height:35px!important;width:auto!important}
+.ql-foot-logo img{height:38px!important;width:auto!important;margin-left:-10px} /* image has ~27% clear space on the left; pull it back so the icon lines up with the text */
