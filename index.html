@@ -1086,53 +1086,9 @@ section.hero-section{background:var(--void);border-top:none;padding:0}
 @media(max-width:1024px){.eng-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:480px){.eng-grid{grid-template-columns:1fr}.eng-card{padding:20px 18px}}
 
-/* HERO STAGE - framed black card with slow abstract blue light (replaces the old soft grey bloom) */
-.hero-section{padding:96px 24px 64px !important}
-.hero-section .hero{min-height:calc(100vh - 120px);max-width:1240px;padding:96px 5% 64px;
-  border-radius:32px;overflow:hidden;isolation:isolate;background:#010103;
-  border:1px solid rgba(255,255,255,.07);
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.07),inset 0 0 0 1px rgba(71,151,255,.04),0 40px 120px -40px rgba(0,0,0,.9)}
-.hero-ambi{display:none}
-.hero-stage{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
-.hero-stage>*{position:absolute;pointer-events:none}
-/* deep cobalt smoke, top left */
-.hs-a{width:85%;height:95%;left:-30%;top:-40%;border-radius:50%;filter:blur(70px);
-  background:radial-gradient(closest-side,rgba(30,86,214,.55),rgba(13,40,120,.35) 55%,transparent 100%);
-  animation:hsDriftA 22s ease-in-out infinite alternate}
-/* electric blue core, bottom right */
-.hs-b{width:70%;height:80%;right:-28%;bottom:-42%;border-radius:50%;filter:blur(60px);
-  background:radial-gradient(closest-side,rgba(71,151,255,.5),rgba(20,60,170,.3) 50%,transparent 100%);
-  animation:hsDriftB 26s ease-in-out infinite alternate}
-/* soft blue undertone top right so it never reads flat */
-.hs-c{width:50%;height:60%;left:55%;top:-30%;border-radius:50%;filter:blur(80px);
-  background:radial-gradient(closest-side,rgba(36,100,235,.3),transparent 100%);
-  animation:hsDriftA 30s ease-in-out infinite alternate-reverse}
-/* silk ribbons: hard-edged conic streaks, softened just enough to look like light through glass */
-.hs-silk{inset:-40%;filter:blur(28px);opacity:.55;mix-blend-mode:screen;
-  background:conic-gradient(from 210deg at 38% 62%,transparent 0deg,rgba(124,185,255,.0) 20deg,rgba(71,151,255,.34) 34deg,transparent 46deg,transparent 150deg,rgba(71,151,255,.22) 168deg,transparent 182deg,transparent 360deg);
-  animation:hsSpin 60s linear infinite}
-.hs-silk2{inset:-40%;filter:blur(40px);opacity:.4;mix-blend-mode:screen;
-  background:conic-gradient(from 20deg at 64% 40%,transparent 0deg,rgba(90,140,255,.2) 12deg,transparent 30deg,transparent 200deg,rgba(47,130,240,.25) 222deg,transparent 240deg);
-  animation:hsSpin 90s linear infinite reverse}
-/* black well behind the copy so text stays crisp */
-.hs-well{inset:0;background:radial-gradient(ellipse 58% 52% at 50% 50%,rgba(1,1,3,.82),rgba(1,1,3,.35) 60%,transparent 100%)}
-/* heavy film grain, the thing that makes it feel shot rather than rendered */
-.hs-grain{inset:0;opacity:.18;mix-blend-mode:soft-light;background-size:180px;
-  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-/* glass edge: light catching the top rim */
-.hs-rim{inset:0;border-radius:inherit;background:linear-gradient(180deg,rgba(255,255,255,.05),transparent 18%)}
-@keyframes hsDriftA{0%{transform:translate(0,0) scale(1)}100%{transform:translate(12%,10%) scale(1.15)}}
-@keyframes hsDriftB{0%{transform:translate(0,0) scale(1.05)}100%{transform:translate(-14%,-8%) scale(.92)}}
-@keyframes hsSpin{to{transform:rotate(360deg)}}
-@media(prefers-reduced-motion:reduce){.hero-stage>*{animation:none !important}}
-@media(max-width:768px){
-  .hero-section{padding:84px 12px 44px !important}
-  .hero-section .hero{min-height:auto;padding:72px 22px 44px;border-radius:26px}
-  .hs-a{width:150%;height:70%;left:-70%;top:-25%}
-  .hs-b{width:140%;height:60%;right:-70%;bottom:-20%}
-  .hs-c{width:110%;height:45%;left:40%;top:-20%}
-  .hs-well{background:radial-gradient(ellipse 80% 45% at 50% 50%,rgba(1,1,3,.78),rgba(1,1,3,.3) 65%,transparent 100%)}
-}
+/* HERO - plain, same spacing as /plans, no glow */
+.hero-section::after{display:none !important}
+
 </style>
 <link rel="stylesheet" href="/examples.css">
 <link rel="stylesheet" href="/footer.css">
@@ -1223,11 +1179,6 @@ section.hero-section{background:var(--void);border-top:none;padding:0}
     <div class="hero-ambi ha1"></div>
     <div class="hero-ambi ha2"></div>
     <div class="hero-ambi ha3"></div>
-    <div class="hero-stage" aria-hidden="true">
-      <div class="hs-a"></div><div class="hs-b"></div><div class="hs-c"></div>
-      <div class="hs-silk"></div><div class="hs-silk2"></div>
-      <div class="hs-well"></div><div class="hs-grain"></div><div class="hs-rim"></div>
-    </div>
     <div class="hc">
       <div class="hbadge"><div class="bpulse"></div>Stop chasing. Start quoting.</div>
       <h1>The modern growth system for <span style="color:var(--blue)">home improvement trades.</span></h1>
