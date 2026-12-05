@@ -207,6 +207,30 @@ section{position:relative;z-index:3;padding:80px 5%}
   .btn-copy{width:100%;padding:9px 13px}
 }
 
+/* MEDIA UPLOAD (success screen) */
+.up-row{display:grid;grid-template-columns:150px 1fr;gap:10px;margin-bottom:12px}
+.up-drop{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:4px;min-height:96px;padding:14px;border:1.5px dashed var(--bblue);border-radius:12px;background:rgba(71,151,255,.05);cursor:none;transition:all .2s}
+.up-drop:hover,.up-drop.over{border-color:var(--blue);background:rgba(71,151,255,.1)}
+.up-drop-t{font-size:.86rem;color:var(--white);font-weight:500}
+.up-drop-s{font-size:.7rem;color:var(--muted);line-height:1.4}
+.up-logo.has{border-style:solid}
+.up-logo img{max-width:100%;max-height:64px;object-fit:contain}
+.up-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}
+.up-item{position:relative;aspect-ratio:1;border-radius:10px;overflow:hidden;background:rgba(0,0,0,.3);border:1px solid var(--border);display:flex;align-items:center;justify-content:center}
+.up-item img{width:100%;height:100%;object-fit:cover}
+.up-item .up-vid{font-size:.65rem;color:var(--off);padding:6px;text-align:center;overflow-wrap:anywhere;line-height:1.3}
+.up-item .up-bar{position:absolute;left:0;bottom:0;height:4px;background:var(--blue);transition:width .2s}
+.up-item.err{border-color:#e5484d}
+.up-item.err .up-vid{color:#ff8b8e}
+.up-item .up-x{position:absolute;top:4px;right:4px;width:22px;height:22px;border-radius:50%;border:none;background:rgba(0,0,0,.65);color:#fff;font-size:14px;line-height:22px;cursor:none;padding:0}
+.up-msg{font-size:.76rem;color:#ff8b8e;margin:8px 0 0;min-height:0}
+.up-msg:empty{display:none}
+.up-actions{display:flex;align-items:center;gap:12px;margin-top:14px;flex-wrap:wrap}
+.up-count{font-size:.75rem;color:var(--muted)}
+.up-alt{font-size:.72rem;color:var(--faint);margin:12px 0 0}
+.up-alt a{color:var(--sky)}
+@media(max-width:520px){.up-row{grid-template-columns:1fr}}
+
 /* COVERAGE MAP (step 3) */
 .cov-card{border:1px solid var(--border);border-radius:16px;overflow:hidden;background:var(--glass);margin-bottom:14px}
 .cov-map{height:300px;background:#1b1b1f;isolation:isolate;cursor:none}
@@ -581,30 +605,34 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
             </div>
           </div>
 
-          <!-- ── STEP 8: Photo / Video assets ── -->
+          <!-- ── STEP 8: Logo (required) and photo / video assets (optional) ── -->
           <div class="form-step" id="step8">
             <div class="step-counter"><span class="sc-badge">Step 8 of 10</span></div>
-            <div class="step-q">Will you provide photo or video assets?</div>
-            <div class="step-hint">Real job photos and video content typically improve ad performance. If you don't have any, proven stock creative will be used.</div>
+            <div class="step-q">Your logo.</div>
+            <div class="step-hint">Your ads and landing page carry your branding, so we need your logo before we can start. A PNG with a transparent background is best; a clear photo or screenshot of it works too.</div>
+            <label class="up-drop up-logo" id="logoPick">
+              <input type="file" accept="image/jpeg,image/png,image/webp" id="logoInput" hidden>
+              <span class="up-drop-t">Choose your logo</span><span class="up-drop-s">PNG, JPG or WebP, up to 25 MB. Required</span>
+            </label>
+            <p class="up-msg" id="logoMsg" role="alert"></p>
+
+            <div class="step-q" style="margin-top:28px;font-size:1.15em">Will you provide photos or video of your work?</div>
+            <div class="step-hint">Optional. Real job photos and video typically improve ad performance. If you don't have any, we'll create on-brand images for your ads.</div>
             <div class="opt-grid cols-2">
-              <div class="opt-card" data-field="provide_assets" data-value="Yes - I'll send through photos/video">
-                <div class="opt-label">Yes - I'll send through photos &amp; video</div>
-                <div class="opt-sub">Share them with us on Google Drive</div>
+              <div class="opt-card" data-field="provide_assets" data-value="Yes - I'll upload photos/video">
+                <div class="opt-label">Yes - I'll upload photos &amp; video</div>
+                <div class="opt-sub">Straight from your phone or computer</div>
               </div>
-              <div class="opt-card" data-field="provide_assets" data-value="No - use your existing stock creative">
-                <div class="opt-label">No - use existing stock creative</div>
-                <div class="opt-sub">Proven in-industry templates</div>
+              <div class="opt-card" data-field="provide_assets" data-value="No - create images for me">
+                <div class="opt-label">No - create images for me</div>
+                <div class="opt-sub">We'll make on-brand images for your trade</div>
               </div>
             </div>
 
             <div class="cond-field" id="driveShareBox">
               <div class="drive-box">
-                <div class="db-eyebrow"><span class="bpulse"></span> How to send your assets</div>
-                <p>Put your photos and video into a Google Drive folder and share it with the address below. No need to wait &mdash; you can do this as soon as you finish onboarding.</p>
-                <div class="drive-email">
-                  <code id="driveEmail">quoteleadsau@gmail.com</code>
-                  <button type="button" class="btn-copy" id="copyDriveEmail" onclick="copyDriveEmail()">Copy</button>
-                </div>
+                <div class="db-eyebrow"><span class="bpulse"></span> Upload on the next screen</div>
+                <p style="margin-bottom:0">Once you submit, you can upload your job photos and videos right there, from your phone or computer. Large videos are fine (up to 2 GB each). No Google Drive needed.</p>
               </div>
             </div>
 
@@ -681,13 +709,41 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
           </div>
 
           <div class="cond-field" id="driveShareReminder" style="margin-top:0;padding-top:0;border-top:none">
-            <div class="drive-box" style="text-align:left">
-              <div class="db-eyebrow">Send your photos &amp; video</div>
-              <p>Share your Google Drive folder with the address below so we can start building your creative.</p>
-              <div class="drive-email">
-                <code>quoteleadsau@gmail.com</code>
-                <button type="button" class="btn-copy" id="copyDriveEmail2" onclick="copyDriveEmail('copyDriveEmail2')">Copy</button>
+            <div class="drive-box up-box" style="text-align:left">
+              <div class="db-eyebrow"><span class="bpulse"></span> <span id="upTitle">Uploading your logo</span></div>
+              <p id="upIntro">Your logo is uploading now. Add any job photos and videos too (optional). Keep this page open until it says done.</p>
+
+              <div id="upReady">
+                <div class="up-row">
+                  <label class="up-drop up-logo">
+                    <input type="file" accept="image/jpeg,image/png,image/webp" data-up-kind="logo" hidden>
+                    <span class="up-drop-t">Logo</span><span class="up-drop-s">Required</span>
+                  </label>
+                  <label class="up-drop">
+                    <input type="file" accept="image/jpeg,image/png,image/webp,video/mp4,video/quicktime" multiple data-up-kind="media" hidden>
+                    <span class="up-drop-t">+ Photos &amp; videos</span><span class="up-drop-s">Optional. Tap to choose, or drop them here. JPG, PNG, MP4, MOV</span>
+                  </label>
+                </div>
+                <div class="up-list" id="upList"></div>
+                <p class="up-msg" id="upMsg" role="alert"></p>
+                <div class="up-actions">
+                  <button type="button" class="btn-next" id="upDone" disabled>That's everything</button>
+                  <span class="up-count" id="upCount"></span>
+                </div>
               </div>
+
+              <div id="upThanks" style="display:none">
+                <p style="margin-bottom:0;color:var(--white)">Got it, thank you. We'll use your logo and media for your ads and landing page. You can add more later from your QuoteLeadsHQ dashboard.</p>
+              </div>
+
+              <div id="upFallback" style="display:none">
+                <p>Uploads aren't available right now. We still need your logo to start: share it (and any photos) in a Google Drive folder with the address below, or email it to us.</p>
+                <div class="drive-email">
+                  <code>quoteleadsau@gmail.com</code>
+                  <button type="button" class="btn-copy" id="copyDriveEmail2" onclick="copyDriveEmail('copyDriveEmail2')">Copy</button>
+                </div>
+              </div>
+              <p class="up-alt" id="upAlt" style="display:none"><a href="#" id="upShowDrive"></a></p>
             </div>
           </div>
 
@@ -908,7 +964,8 @@ document.querySelectorAll('.opt-card:not(.multi)').forEach(function(card){
         .classList.toggle('show', formData.provide_assets.indexOf('Yes')===0);
     }
 
-    var nextIds={'industry':'next2','provide_assets':'next8','use_crm':'submitBtn'};
+    if(field==='provide_assets'){ checkStep8(); return; }
+    var nextIds={'industry':'next2','use_crm':'submitBtn'};
     if(nextIds[field]){
       document.getElementById(nextIds[field]).disabled=false;
     }
@@ -1265,6 +1322,28 @@ document.getElementById('next5').addEventListener('click',function(e){
   goNext(5);
 },true);
 
+// ── STEP 8: the logo is required; it's held here and uploads on submit ──
+var LOGO_FILE = null;
+function checkStep8(){
+  document.getElementById('next8').disabled = !(LOGO_FILE && formData.provide_assets);
+}
+document.getElementById('logoInput').addEventListener('change', function(){
+  var f = this.files && this.files[0];
+  this.value = '';
+  var msg = document.getElementById('logoMsg');
+  msg.textContent = '';
+  if(!f) return;
+  var t = (f.type||'').toLowerCase();
+  if(['image/jpeg','image/png','image/webp'].indexOf(t) < 0){ msg.textContent = 'Your logo needs to be a PNG, JPG or WebP image.'; return; }
+  if(f.size > 25*1048576){ msg.textContent = 'That file is over 25 MB. Try a smaller version of your logo.'; return; }
+  LOGO_FILE = f;
+  var zone = document.getElementById('logoPick');
+  zone.classList.add('has');
+  zone.querySelector('.up-drop-t').innerHTML = '<img alt="Your logo" src="'+URL.createObjectURL(f)+'">';
+  zone.querySelector('.up-drop-s').textContent = f.name+'. Tap to change';
+  checkStep8();
+});
+
 // ── STEP 10: Capture optional textarea values on submit ──
 function submitForm(){
   formData.special_offers=document.getElementById('special_offers').value.trim();
@@ -1298,13 +1377,15 @@ var QL_HQ_ONBOARDING_URL = 'https://wjadekgptkstfdootuol.supabase.co/functions/v
 var QL_HQ_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndqYWRla2dwdGtzdGZkb290dW9sIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ5OTc3NzQsImV4cCI6MjA5MDU3Mzc3NH0.g45wqe_F9KHh3TVzkq8LimxxT4UiuTZpJZcWkzzD7IM';
 
 function sendToWebhook(payload){
-  // ── 1. The pipeline ──
-  fetch(QL_HQ_ONBOARDING_URL,{
+  // ── 1. The pipeline. Its answer carries the upload token for the media
+  // step, so the success screen waits for it (briefly: never more than 8s).
+  var pipeline = fetch(QL_HQ_ONBOARDING_URL,{
     method:'POST',
     headers:{'Content-Type':'application/json','apikey':QL_HQ_ANON_KEY,'Authorization':'Bearer '+QL_HQ_ANON_KEY},
     body:JSON.stringify(payload),
     keepalive:true
-  }).catch(e=>console.error('Onboarding pipeline error:',e));
+  }).then(function(r){ return r.json(); }).then(function(d){ return (d && d.upload_token) || null; })
+    .catch(function(e){ console.error('Onboarding pipeline error:',e); return null; });
 
   // ── 2. Make, kept so existing downstream automation is unaffected ──
   fetch('https://hook.eu2.make.com/0ztjovwevxcf57cywtp4h2xld3mvavln',{
@@ -1314,14 +1395,181 @@ function sendToWebhook(payload){
     keepalive:true
   }).catch(e=>console.error('Webhook error:',e));
 
-  setTimeout(function(){
+  var minWait = new Promise(function(res){ setTimeout(res, 1200); });
+  var maxWait = new Promise(function(res){ setTimeout(function(){ res(null); }, 15000); });
+  Promise.all([minWait, Promise.race([pipeline, maxWait])]).then(function(r){
     document.getElementById('formLoading').classList.remove('active');
     document.getElementById('successScreen').classList.add('active');
-    if((formData.provide_assets||'').indexOf('Yes')===0){
-      document.getElementById('driveShareReminder').classList.add('show');
+    // The logo always uploads (it's required); photos and videos only if
+    // they said they'd provide them.
+    UP.wantsMedia = (formData.provide_assets||'').indexOf('Yes')===0;
+    if(!UP.wantsMedia){
+      var mz=document.querySelector('#upReady .up-drop:not(.up-logo)');
+      if(mz) mz.style.display='none';
+      document.getElementById('upIntro').textContent='Your logo is uploading now. Keep this page open until it says done.';
     }
+    document.getElementById('driveShareReminder').classList.add('show');
+    initUploads(r[1]);
     document.getElementById('formCard').scrollIntoView({behavior:'smooth',block:'start'});
-  }, 1200);
+  });
+}
+
+// ── Media upload (success screen) ──
+// Files go straight from the browser to our media storage (Cloudflare R2)
+// with a signed link from onboarding-assets, so big videos never pass through
+// a server. Two at a time; each shows its own progress.
+var QL_ASSETS_URL = 'https://wjadekgptkstfdootuol.supabase.co/functions/v1/onboarding-assets';
+var UP = { token:null, items:[], queue:[], running:0, limits:null };
+
+function upApi(body){
+  body.token = UP.token;
+  return fetch(QL_ASSETS_URL,{
+    method:'POST',
+    headers:{'Content-Type':'application/json','apikey':QL_HQ_ANON_KEY,'Authorization':'Bearer '+QL_HQ_ANON_KEY},
+    body:JSON.stringify(body)
+  }).then(function(r){ return r.json().then(function(d){ if(!r.ok) throw new Error(d.error||'Upload failed'); return d; }); });
+}
+function upFallback(){
+  document.getElementById('upReady').style.display='none';
+  document.getElementById('upAlt').style.display='none';
+  document.getElementById('upFallback').style.display='block';
+}
+function upMsg(t){ document.getElementById('upMsg').textContent = t||''; }
+
+function initUploads(token){
+  document.getElementById('upShowDrive').addEventListener('click', function(e){ e.preventDefault(); upFallback(); });
+  if(!token){ upFallback(); return; }
+  UP.token = token;
+  upApi({action:'state'}).then(function(d){
+    if(!d.uploads_ready){ upFallback(); return; }
+    UP.limits = d.limits;
+    if(LOGO_FILE) upAdd([LOGO_FILE], 'logo');
+  }).catch(upFallback);
+
+  document.querySelectorAll('[data-up-kind]').forEach(function(inp){
+    inp.addEventListener('change', function(){ upAdd(inp.files, inp.dataset.upKind); inp.value=''; });
+    var zone = inp.closest('.up-drop');
+    zone.addEventListener('dragover', function(e){ e.preventDefault(); zone.classList.add('over'); });
+    zone.addEventListener('dragleave', function(){ zone.classList.remove('over'); });
+    zone.addEventListener('drop', function(e){ e.preventDefault(); zone.classList.remove('over'); upAdd(e.dataTransfer.files, inp.dataset.upKind); });
+  });
+  document.getElementById('upDone').addEventListener('click', upFinish);
+  window.addEventListener('beforeunload', function(e){
+    if(UP.running || UP.queue.length){ e.preventDefault(); e.returnValue=''; }
+  });
+}
+
+function upFinish(){
+  var btn=document.getElementById('upDone');
+  if(UP.finishing) return;
+  UP.finishing=true; btn.disabled=true; btn.textContent='Saving…';
+  upApi({action:'done'}).then(function(){
+    document.getElementById('upReady').style.display='none';
+    document.getElementById('upTitle').textContent='All done';
+    document.getElementById('upIntro').style.display='none';
+    document.getElementById('upThanks').style.display='block';
+  }).catch(function(e){ UP.finishing=false; btn.disabled=false; btn.textContent="That's everything"; upMsg(e.message); });
+}
+function logoDone(){ return UP.items.some(function(x){ return x.kind==='logo' && x.state==='done'; }); }
+
+var UP_TYPES = {'image/jpeg':1,'image/png':1,'image/webp':1,'video/mp4':1,'video/quicktime':1};
+function upAdd(files, kind){
+  upMsg('');
+  [].forEach.call(files||[], function(f){
+    var t = (f.type||'').toLowerCase();
+    if(!t && /\.mov$/i.test(f.name)) t='video/quicktime';
+    if(!UP_TYPES[t]){ upMsg(f.name+': photos must be JPG, PNG or WebP, and videos MP4 or MOV.'); return; }
+    var k = kind==='logo' ? 'logo' : (t.indexOf('video/')===0 ? 'video' : 'photo');
+    if(k==='logo' && t.indexOf('image/')!==0){ upMsg('Your logo needs to be an image.'); return; }
+    var lim = UP.limits || {image_mb:25, video_mb:2048};
+    var maxMb = k==='video' ? lim.video_mb : lim.image_mb;
+    if(f.size > maxMb*1048576){ upMsg(f.name+' is over '+(maxMb>=1024?(maxMb/1024)+' GB':maxMb+' MB')+'.'); return; }
+    var it = { file:f, kind:k, type:t, state:'waiting', pct:0, el:null, id:null };
+    if(k==='logo'){
+      UP.items.filter(function(x){ return x.kind==='logo'; }).forEach(function(x){ if(x.el) x.el.remove(); x.replaced=true; });
+      UP.items = UP.items.filter(function(x){ return x.kind!=='logo'; });
+    }
+    UP.items.push(it);
+    upRender(it);
+    UP.queue.push(it);
+  });
+  upPump();
+}
+
+function upRender(it){
+  if(it.kind==='logo'){
+    var zone=document.querySelector('#upReady .up-logo');
+    zone.classList.add('has');
+    var url=URL.createObjectURL(it.file);
+    zone.querySelector('.up-drop-t').innerHTML='<img alt="Your logo" src="'+url+'">';
+    zone.querySelector('.up-drop-s').textContent='Uploading…';
+    it.el=null; it.zone=zone;
+    return;
+  }
+  var el=document.createElement('div'); el.className='up-item';
+  if(it.kind==='photo'){ var img=document.createElement('img'); img.alt=''; img.src=URL.createObjectURL(it.file); el.appendChild(img); }
+  else { var v=document.createElement('div'); v.className='up-vid'; v.textContent='▶ '+it.file.name; el.appendChild(v); }
+  var bar=document.createElement('div'); bar.className='up-bar'; bar.style.width='0%'; el.appendChild(bar);
+  var x=document.createElement('button'); x.type='button'; x.className='up-x'; x.setAttribute('aria-label','Remove'); x.textContent='×';
+  x.addEventListener('click', function(){ upRemove(it); });
+  el.appendChild(x);
+  document.getElementById('upList').appendChild(el);
+  it.el=el;
+}
+
+function upStatus(){
+  var done=UP.items.filter(function(x){ return x.state==='done'; }).length;
+  var going=UP.items.filter(function(x){ return x.state==='waiting'||x.state==='uploading'; }).length;
+  document.getElementById('upCount').textContent = going ? ('Uploading '+going+' file'+(going===1?'':'s')+'…') : (done ? done+' uploaded' : '');
+  // The logo is required: nothing is finished without it.
+  document.getElementById('upDone').disabled = !logoDone() || going>0;
+  if(logoDone()) document.getElementById('upTitle').textContent = UP.wantsMedia ? 'Logo uploaded. Add your photos & video' : 'Logo uploaded';
+  // No photos to add: finish as soon as the logo is in.
+  if(!UP.wantsMedia && logoDone() && !going && !UP.finishing) upFinish();
+}
+
+function upPump(){
+  upStatus();
+  while(UP.running<2 && UP.queue.length){
+    var it=UP.queue.shift();
+    if(it.state!=='waiting') continue;
+    UP.running++;
+    upOne(it).then(function(){}, function(){}).then(function(){ UP.running--; upPump(); });
+  }
+}
+
+function upOne(it){
+  it.state='uploading';
+  return upApi({action:'start_upload', kind:it.kind, content_type:it.type, bytes:it.file.size}).then(function(d){
+    return new Promise(function(res, rej){
+      var x=new XMLHttpRequest();
+      x.open('PUT', d.upload_url);
+      x.setRequestHeader('Content-Type', it.type);
+      x.upload.onprogress=function(e){ if(e.lengthComputable && it.el) it.el.querySelector('.up-bar').style.width=Math.round(e.loaded/e.total*100)+'%'; };
+      x.onload=function(){ x.status>=200&&x.status<300 ? res(d.key) : rej(new Error('Upload failed ('+x.status+')')); };
+      x.onerror=function(){ rej(new Error('Upload failed. Check your connection and try again.')); };
+      x.send(it.file);
+    });
+  }).then(function(key){
+    return upApi({action:'finish_upload', kind:it.kind, key:key, filename:it.file.name.slice(0,200)});
+  }).then(function(d){
+    it.state='done'; it.id=d.asset && d.asset.id;
+    if(it.el) it.el.querySelector('.up-bar').style.display='none';
+    if(it.zone && !it.replaced) it.zone.querySelector('.up-drop-s').textContent='Uploaded. Tap to replace';
+  }).catch(function(e){
+    it.state='error';
+    if(it.el){ it.el.classList.add('err'); it.el.querySelector('.up-bar').style.display='none'; }
+    if(it.zone) it.zone.querySelector('.up-drop-s').textContent='Failed. Tap to try again';
+    upMsg(it.file.name+': '+e.message);
+    throw e;
+  });
+}
+
+function upRemove(it){
+  if(it.state==='uploading') return;
+  var finish=function(){ if(it.el) it.el.remove(); UP.items=UP.items.filter(function(x){ return x!==it; }); upStatus(); };
+  if(it.state==='done' && it.id){ upApi({action:'delete', id:it.id}).then(finish).catch(function(e){ upMsg(e.message); }); }
+  else { it.state='removed'; finish(); }
 }
 
 // ── Copy the Drive address to the clipboard ──
