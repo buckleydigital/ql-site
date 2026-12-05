@@ -326,3 +326,4 @@ p a:not([class]):hover,section li a:not([class]):hover,.faq-a a:not([class]):hov
 .ql-foot-logo img{height:38px!important;width:auto!important;margin-left:-10px} /* image has ~27% clear space on the left; pull it back so the icon lines up with the text */
 /* no grain overlay */
 body::after,body::before{display:none!important}
+.tav:not(:has(img)){width:40px;border-radius:50%;background:rgba(71,151,255,.15);border:1px solid rgba(71,151,255,.35);color:#4797FF;justify-content:center;font-weight:600;font-size:.85rem;letter-spacing:.02em}
