@@ -150,7 +150,7 @@ html,body{overflow-x:clip!important;max-width:100%}
 /* Plans page */
 .pc,.pc-covers,.gq,.nf,.pq-c,.proc-step,.own-card,.nfy-card{background:linear-gradient(180deg,#151515,#0d0d0d)!important;border:1px solid rgba(255,255,255,.08)!important;border-radius:24px!important;
  box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 40px 80px -50px #000!important}
-.pc-hot{background:radial-gradient(120% 70% at 30% 0%,rgba(71,151,255,.16),transparent 60%),linear-gradient(180deg,#191919,#0f0f0f)!important;border-color:rgba(71,151,255,.45)!important}
+.pc-hot{background:linear-gradient(180deg,#161616,#0e0e0e)!important;border:1px solid #4797FF!important;box-shadow:0 0 0 1px rgba(71,151,255,.25),0 30px 70px -30px rgba(71,151,255,.45)!important}
 .pc-hot .pc-per,.pc-hot .pc-for,.pc-hot .pc-mo,.pc-hot .pc-list li,.pc-hot .pc-direct,.pc-hot .pc-talk{color:#bdbdbd!important}
 .pc-hot .pc-talk u{color:#fff!important}
 .pc-pill{text-transform:none!important;letter-spacing:0!important;border-radius:999px!important;background:rgba(255,255,255,.05)!important;border:1px solid rgba(255,255,255,.12)!important;color:#d6d6d6!important}
@@ -324,3 +324,5 @@ p a:not([class]):hover,section li a:not([class]):hover,.faq-a a:not([class]):hov
 .site-header .logo img{height:44px!important;width:auto!important}
 .topbar img{height:33px!important}
 .ql-foot-logo img{height:38px!important;width:auto!important;margin-left:-10px} /* image has ~27% clear space on the left; pull it back so the icon lines up with the text */
+/* no grain overlay */
+body::after,body::before{display:none!important}
