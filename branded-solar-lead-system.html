@@ -181,7 +181,7 @@ section{padding:56px 0;position:relative}
   color:var(--mist);font-size:.85rem;line-height:1.65}
 
 /* PRICE */
-.tiers{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}
+.tiers{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}.tiers .tier:nth-child(3){grid-column:1/-1}.tier-talk{font-size:1.6rem!important}
 .tier{background:var(--deep);border:1px solid var(--bmid);border-radius:18px;padding:24px 22px;display:flex;flex-direction:column}
 .tier.lead{border-color:var(--bblue);background:linear-gradient(180deg,rgba(71,151,255,.07),var(--deep) 60%)}
 .tier-name{font-family:var(--display);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);font-weight:600}
@@ -844,10 +844,17 @@ footer{border-top:1px solid var(--border);padding:38px 0;text-align:center}
             <a class="btn btn-primary" href="#lsWrap" style="margin-top:auto;text-decoration:none;text-align:center">Book a Call</a>
           </div>
           <div class="tier">
+            <div class="tier-name">Growth</div>
+            <div class="tier-price"><sup>$</sup>2,500</div>
+            <div class="tier-mo">one-off build + GST<br>then $1,200/mo + GST management, first 30 days included, cancel anytime</div>
+            <p class="tier-for" style="margin-bottom:18px">2 campaigns. A second service line, offer or service area (50km+ each, not split), or Google Ads alongside Meta. Unlimited budget scaling.</p>
+            <a class="btn btn-second" href="#lsWrap" style="margin-top:auto;text-decoration:none;text-align:center">Book a Call</a>
+          </div>
+          <div class="tier">
             <div class="tier-name">Custom</div>
-            <div class="tier-price"><sup>from $</sup>2,500</div>
-            <div class="tier-mo">one-off build + GST, quoted on a quick call<br>then from $1,200/mo + GST management, first 30 days included, cancel anytime</div>
-            <p class="tier-for" style="margin-bottom:18px">2 to 4+ campaigns. More than one service line, offer or service area (50km+ each, not split), Google Ads alongside Meta, and more. Unlimited budget scaling.</p>
+            <div class="tier-price tier-talk">Let's talk</div>
+            <div class="tier-mo">built around your business<br>priced on a quick call, first 30 days included, cancel anytime</div>
+            <p class="tier-for" style="margin-bottom:18px">3 to 4+ campaigns. Several service lines, offers or service areas, with reporting split by region. Unlimited budget scaling.</p>
             <a class="btn btn-second" href="#lsWrap" style="margin-top:auto;text-decoration:none;text-align:center">Book a Call</a>
           </div>
         </div>
@@ -946,8 +953,8 @@ footer{border-top:1px solid var(--border);padding:38px 0;text-align:center}
         <div class="faqa"><p>They suit different needs, and plenty of installers use both. Buying leads gives you enquiries straight away with nothing to set up. A build gives you an asset: the campaigns, funnel, creative and data are yours permanently, so the same spend gets cheaper per job over time and you keep the whole lead generation system if you ever stop working with us.</p></div>
       </div>
       <div class="faqi">
-        <button class="faqq" type="button" aria-expanded="false"><span>How do I know whether I need the Standard or a custom build?</span><span class="faqi-ic" aria-hidden="true">+</span></button>
-        <div class="faqa"><p>By how much there is to run, and you only need to trip one of two things: more than one service line, offer or service area (a service area is one area of 50km or more, run as one area, not split), or Google Ads alongside Meta. Any of them and it is a custom build (2 to 4+ campaigns, or Google Ads alongside Meta), from $2,500 + GST and priced on a quick call, because it is several engines being run rather than one. None of them and it is the Standard build (1 Meta campaign): $1,250 + GST, with the first 30 days of management included, then $600/mo + GST. Management is month to month, cancel anytime. Every build starts on around $50 a day in ad spend and scale budget without limit. Book a call and we will work it out with you.</p></div>
+        <button class="faqq" type="button" aria-expanded="false"><span>How do I know whether I need Standard, Growth or Custom?</span><span class="faqi-ic" aria-hidden="true">+</span></button>
+        <div class="faqa"><p>By how much there is to run, and you only need to trip one of two things: more than one service line, offer or service area (a service area is one area of 50km or more, run as one area, not split), or Google Ads alongside Meta. Any of them and it is a Growth build (2 campaigns, or Google Ads alongside Meta): $2,500 + GST, then $1,200/mo + GST. Running 3 or more campaigns is a Custom build, priced on a quick call, because it is several engines being run rather than one. None of them and it is the Standard build (1 Meta campaign): $1,250 + GST, with the first 30 days of management included, then $600/mo + GST. Management is month to month, cancel anytime. Every build starts on around $50 a day in ad spend and scale budget without limit. Book a call and we will work it out with you.</p></div>
       </div>
       <div class="faqi">
         <button class="faqq" type="button" aria-expanded="false"><span>What actually happens if I cancel management after 30 days?</span><span class="faqi-ic" aria-hidden="true">+</span></button>
