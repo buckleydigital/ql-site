@@ -69,3 +69,9 @@
 .fx-site.wf-fx .fx-opt svg{stroke:rgba(255,255,255,.6)}
 .fx-site.wf-fx .fxd-in{background:rgba(255,255,255,.04);color:#F2F3F7}
 @media (max-width:760px){.mk-mockup.mk-light.wf-lp .mk-hero,.fx-site.wf-fx .fx-hero{background:#0E0F18}}
+
+/* ---------- Survey's last step: "This is just an example" overlay and fake fields ---------- */
+.wf-lp .fxd-note,.wf-fx .fxd-note{background:rgba(14,15,24,.9);border-color:#4797FF;-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
+.wf-lp .fxd-note b,.wf-fx .fxd-note b{color:#F2F3F7}
+.wf-lp .fxd-note span,.wf-fx .fxd-note span{color:rgba(255,255,255,.6)}
+.wf-lp .fxd-fields .fxd-in,.wf-fx .fxd-fields .fxd-in{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.1);color:rgba(255,255,255,.45)}
