@@ -6,12 +6,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap');
 .ml-mark{display:inline-flex}
 
-/* Facebook post example, as it looks in a real (light) feed */
-.fb-post.ml-theme{background:#fff;border-color:rgba(255,255,255,.2);box-shadow:0 30px 70px -20px rgba(0,0,0,.7)}
-
-/* ── Example landing page, v2: each made-up brand gets its own look ── */
-.ml-theme[data-niche]{--ml-brand:#0F2A47;--ml-acc:#F5A524;--ml-acc-ink:#1E1400;--ml-acc-soft:#FFF5E1;--ml-acc-line:#E9A321;--ml-font:'Plus Jakarta Sans',var(--body)}
-
 .mk-mockup.mk-light{background:#E9EBEF;padding:6px;border-color:rgba(255,255,255,.22)}
 .mk-mockup.mk-light .mk-bar{background:transparent;padding:6px 10px 10px}
 .mk-mockup.mk-light .mk-dot{width:8px;height:8px}
@@ -51,11 +45,4 @@
 
   .mk-mockup.mk-light .mk-nav-cta{padding:6px 10px;font-size:.6rem}
 }
-
-/* ── Premium look (2026-11) ──────────────────────────────────────────────────
-   Same treatment as funnel-example.css: the brand colour lit from within, a
-   warm accent horizon behind the tinted photo, one italic serif word (<em>)
-   in a light accent, glass chips. Selectors carry .ml-theme so they win over
-   the page's own mockup rules. */
-.ml-theme[data-niche]{--ml-acc2:#FFC861;--ml-glow:rgba(91,140,255,.20);--hz:var(--ml-acc)}
 

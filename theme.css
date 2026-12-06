@@ -151,12 +151,12 @@ html,body{overflow-x:clip!important;max-width:100%}
  box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 40px 80px -50px #000!important}
 .pc-hot{background:linear-gradient(180deg,#161616,#0e0e0e)!important;border:1px solid #4797FF!important;box-shadow:0 0 0 1px rgba(71,151,255,.25),0 30px 70px -30px rgba(71,151,255,.45)!important}
 .pc-hot .pc-per,.pc-hot .pc-for,.pc-hot .pc-mo,.pc-hot .pc-list li,.pc-hot .pc-direct,.pc-hot .pc-talk{color:#bdbdbd!important}
-.pc-hot .pc-talk u{color:#fff!important}
+
 .pc-pill{text-transform:none!important;letter-spacing:0!important;border-radius:999px!important;background:rgba(255,255,255,.05)!important;border:1px solid rgba(255,255,255,.12)!important;color:#d6d6d6!important}
 .pc-hot .pc-pill{background:rgba(71,151,255,.14)!important;border-color:rgba(71,151,255,.4)!important;color:#d8e8ff!important}
 .pc-price{font-weight:300!important;letter-spacing:-.04em!important;background:none!important;-webkit-text-fill-color:#f4f4f4!important;color:#f4f4f4!important}
 .pc-price sup{-webkit-text-fill-color:#8a8a8a!important}
-.pc-split{background:rgba(255,255,255,.04)!important;border-color:rgba(255,255,255,.1)!important;color:#bdbdbd!important}
+
 .pc-spend{background:rgba(255,255,255,.025)!important;border-color:rgba(255,255,255,.09)!important}
 .pc-est{color:#8fd0a8!important}
 .pc-ck,.pc-list svg{color:#4797FF!important;stroke:#4797FF!important}
@@ -239,22 +239,10 @@ h3,h4,.related-title,.lt-h,.blog-card-title,.sub-title,.show-h,.step-q,.step-tit
  background:linear-gradient(180deg,rgba(28,28,30,.96),rgba(14,14,16,.96));border:1px solid rgba(255,255,255,.09);
  box-shadow:0 30px 80px -20px rgba(0,0,0,.85),inset 0 1px 0 rgba(255,255,255,.06);backdrop-filter:blur(24px);display:none;z-index:50}
 .dd.open .dd-panel{display:block}
-.dd-plans{width:560px}.dd-ind{width:640px}
-.dd-grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dd-ind{width:640px}
+
 .dd-grid3{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.dd-card{display:flex;flex-direction:column;gap:4px;padding:18px;border-radius:16px;text-decoration:none;color:#fff;
- background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015));border:1px solid rgba(255,255,255,.07);transition:border-color .2s,background .2s}
-.dd-card:hover{border-color:rgba(255,255,255,.16)}
-.dd-hot{border-color:rgba(71,151,255,.35);background:linear-gradient(180deg,rgba(71,151,255,.12),rgba(71,151,255,.03))}
-.dd-tag-unused{align-self:flex-start;font-size:12px;color:#cdcdcd;padding:4px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);margin-bottom:8px}
-.dd-price{font-family:var(--display);font-weight:300;font-size:30px;letter-spacing:-.03em;line-height:1}
-.dd-price sup{font-size:14px;color:#8a8a8a;vertical-align:top;margin-right:2px}
-.dd-sub{font-size:12.5px;color:#8f8f8f}
-.dd-name{font-weight:500;font-size:16px}
-.dd-desc{font-size:13.5px;color:#a8a8a8;margin-top:2px;line-height:1.45}
-.dd-foot{display:flex;justify-content:flex-end;gap:12px;padding:12px 8px 2px}
-.dd-foot a{display:inline-flex;align-items:center;gap:4px;font-size:13px;color:#a3a3a3;text-decoration:none}
-.dd-foot a:hover{color:#fff}
+
 .dd-foot svg,.dd-tile svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.6}
 .dd-tile{display:flex;align-items:center;gap:14px;padding:10px 14px 10px 10px;border-radius:14px;text-decoration:none;color:#fff;border:1px solid transparent;transition:background .2s,border-color .2s}
 .dd-tile:hover{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.08)}
@@ -279,10 +267,7 @@ h3,h4,.related-title,.lt-h,.blog-card-title,.sub-title,.show-h,.step-q,.step-tit
 .mob-acc-body{display:none;padding:0 0 14px}
 .mob-acc.open .mob-acc-body{display:grid;gap:6px}
 .mob-acc-body a{border-bottom:0!important;padding:0!important}
-.mob-acc-body .mob-plan{display:flex!important;justify-content:space-between;align-items:center;padding:14px 16px!important;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07)}
-.mob-plan b{font-weight:500;color:#fff;font-size:15px}.mob-plan span{color:#9a9a9a;font-size:13px}
-.mob-plan.hot{border-color:rgba(71,151,255,.35);background:rgba(71,151,255,.08)}
-.mob-acc-body .mob-more{color:#a3a3a3!important;font-size:14px!important;padding:8px 2px!important}
+
 .mob-acc-body .mob-ind{display:flex!important;align-items:center;gap:12px;padding:6px 4px!important;color:#e6e6e6!important;font-size:15px!important}
 .mob-ind .dd-ico{width:38px;height:38px;border-radius:10px}
 

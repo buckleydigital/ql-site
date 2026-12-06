@@ -212,17 +212,6 @@
         .callout p + p { margin-top: 12px; }
         .callout p strong { color: var(--ink); font-weight: 400; }
 
-        .myths-grid { display: flex; flex-direction: column; gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; margin-top: 40px; }
-        .myth-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--border); }
-        .myth-cell { background: var(--bg-card); padding: 24px 28px; }
-        .myth-cell.header { background: var(--bg-deep); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-faint); }
-        .myth-cell.myth-col { border-left: 2px solid var(--red-dim); }
-        .myth-cell.real-col { border-left: 2px solid rgba(52,211,153,0.2); }
-        .myth-lbl { font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--red); margin-bottom: 8px; }
-        .real-lbl { font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--green); margin-bottom: 8px; }
-        .myth-text { font-size: 14px; color: var(--ink-muted); line-height: 1.6; }
-        .myth-text strong { color: var(--ink-soft); }
-
         .pull-quote { margin: 48px 0; padding: 40px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
         .pull-quote p { font-family: var(--display); font-size: clamp(22px,3vw,32px); color: var(--ink); line-height: 1.3; letter-spacing: -0.2px; max-width: 640px; }
         .pull-quote p em { font-style: normal; color: var(--accent); font-weight: 500; }
@@ -260,17 +249,11 @@
         .mob-menu { display: none; position: absolute; top: 100%; left: 0; right: 0; background: rgba(4,4,10,0.97); border-bottom: 1px solid var(--border); padding: 0 5% 20px; backdrop-filter: blur(28px); }
         .mob-menu.open { display: flex; flex-direction: column; gap: 0; }
         .mob-menu a { padding: 14px 0; font-size: 16px; color: var(--ink-soft); text-decoration: none; border-bottom: 1px solid var(--border); }
-        .mob-cta-link { background: linear-gradient(180deg,#6FADFF 0%,#4797FF 46%,#2F82F0 100%) !important; color: #fff !important; padding: 14px 0 !important; border-radius: 100px; text-align: center; margin-top: 12px; border-bottom: none !important; font-weight: 600; border: 1px solid rgba(255,255,255,.16); box-shadow: inset 0 1px 0 rgba(255,255,255,.42), inset 0 -10px 20px rgba(0,0,0,.14), 0 8px 22px rgba(71,151,255,.34), 0 0 0 6px rgba(71,151,255,.10), 0 0 34px rgba(71,151,255,.20);}
 
         footer { padding: 48px; border-top: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
-        .foot-logo img { height: 28px; width: auto; opacity: 0.65; }
-        .foot-links { display: flex; gap: 28px; flex-wrap: wrap; }
-        .foot-links a { font-size: 13px; color: var(--ink-faint); text-decoration: none; transition: color 0.2s; }
-        .foot-links a:hover { color: var(--ink); }
-        .foot-copy { font-size: 13px; color: var(--ink-faint); }
 
         @media(max-width:1024px) { .hero,.content-section,.cta-section { padding: 80px 32px; } .site-header { padding: 0 32px; } footer { padding: 40px 32px; } }
-        @media(max-width:768px) { .hero { padding: 120px 24px 64px; } .content-section,.cta-section { padding: 64px 24px; } .nav-links { display: none; } .mob-btn { display: flex; } footer { padding: 40px 24px; flex-direction: column; align-items: flex-start; gap: 20px; } .myth-row { grid-template-columns: 1fr; } .related-grid { grid-template-columns: 1fr; } .cta-btns { flex-direction: column; align-items: center; } }
+        @media(max-width:768px) { .hero { padding: 120px 24px 64px; } .content-section,.cta-section { padding: 64px 24px; } .nav-links { display: none; } .mob-btn { display: flex; } footer { padding: 40px 24px; flex-direction: column; align-items: flex-start; gap: 20px; }  .related-grid { grid-template-columns: 1fr; } .cta-btns { flex-direction: column; align-items: center; } }
     body{cursor:none}
 #cur{position:fixed;width:8px;height:8px;background:#4797FF;border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);transition:width .15s,height .15s}
 #curR{position:fixed;width:32px;height:32px;border:1px solid rgba(71,151,255,.45);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .2s,height .2s}

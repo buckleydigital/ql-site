@@ -163,7 +163,7 @@ section{position:relative;z-index:3;padding:80px 5%}
 /* OPTION CARDS */
 .opt-grid{display:grid;gap:10px;margin-bottom:28px}
 .opt-grid.cols-2{grid-template-columns:1fr 1fr}
-.opt-grid.cols-3{grid-template-columns:1fr 1fr 1fr}
+
 .opt-card{padding:16px 18px;border:1px solid var(--border);border-radius:12px;cursor:none;transition:all 0.2s;background:var(--glass)}
 .opt-card:hover{border-color:var(--blue);background:var(--bdim)}
 .opt-card.selected{border-color:var(--blue);background:var(--bdim)}
@@ -215,10 +215,7 @@ section{position:relative;z-index:3;padding:80px 5%}
 /* COVERAGE MAP (step 4) */
 .cov-card{border:1px solid var(--border);border-radius:16px;overflow:hidden;background:var(--glass);margin-bottom:14px}
 .cov-map{height:300px;background:#1b1b1f;isolation:isolate;cursor:none}
-.cov-map .leaflet-container,.cov-map.leaflet-container,.cov-map .leaflet-interactive,.cov-map .leaflet-grab,.cov-map .leaflet-dragging .leaflet-grab{cursor:none !important}
-.cov-map .leaflet-control-attribution{background:rgba(4,4,10,.7);color:var(--faint);font-size:.62rem}
-.cov-map .leaflet-control-attribution a{color:var(--muted)}
-.cov-map .leaflet-control-zoom a{background:rgba(12,12,24,.9);color:var(--off);border-color:var(--border);cursor:none}
+
 .cov-pin{width:22px;height:22px;border-radius:50%;background:var(--blue);border:2px solid #fff;color:#fff;font:600 11px/18px var(--body);text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.4)}
 .cov-rows{padding:6px 18px}
 .cov-row{padding:14px 0;border-bottom:1px solid var(--border)}
@@ -296,13 +293,7 @@ section{position:relative;z-index:3;padding:80px 5%}
 
 /* FOOTER */
 footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep);position:relative;z-index:3}
-.foot-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
-.foot-links{display:flex;gap:24px;flex-wrap:wrap}
-.foot-links a{font-size:.8rem;color:var(--faint);text-decoration:none;transition:color .2s}
-.foot-links a:hover{color:var(--white)}
-.foot-copy{font-size:.78rem;color:var(--faint)}
-.foot-status{display:inline-flex;align-items:center;gap:7px;font-size:.75rem;color:var(--faint)}
-.foot-status-dot{width:7px;height:7px;border-radius:50%;background:#22c55e;box-shadow:0 0 8px rgba(34,197,94,.5);flex-shrink:0;animation:statusPulse 2.5s ease-in-out infinite}
+
 @keyframes statusPulse{0%,100%{opacity:1}50%{opacity:.45}}
 
 /* STEP COUNTER BADGE */
@@ -324,13 +315,13 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
   .form-loading,.success-screen{padding:48px 24px}
   .field-row{grid-template-columns:1fr}
   .opt-grid.cols-2{grid-template-columns:1fr}
-  .opt-grid.cols-3{grid-template-columns:1fr 1fr}
+
   .nav-links{display:none}.mob-btn{display:flex}
   footer{padding:40px 5%}
-  .foot-inner{flex-direction:column;align-items:flex-start;gap:20px}
+
 }
 @media(max-width:480px){
-  .opt-grid.cols-3{grid-template-columns:1fr}
+
   .btn-back{flex:none;min-width:80px}
 }
 </style>
