@@ -58,3 +58,16 @@
 @keyframes fxdNudgeX{0%,100%{transform:none}50%{transform:translateX(5px)}}
 @keyframes fxdNudgeY{0%,100%{transform:none}50%{transform:translateY(3px)}}
 @media (prefers-reduced-motion:reduce){.fxd-pane{animation:none}.fxd-hint svg{animation:none!important}}
+
+/* Answers as a grid of tiles with a line icon above each label (both mockup
+   styles). Colours still come from each page's own .mk-opt / .fx-opt rules. */
+.fxd .fxd-grid,.mk-mockup .fxd .mk-survey-opts.fxd-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.fxd .fxd-grid > button.mk-opt,.fxd .fxd-grid > button.fx-opt{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;min-height:84px;padding:14px 8px 12px;border-width:1.5px;border-radius:10px}
+.fxd .fxd-grid > button:last-child:nth-child(odd){grid-column:1/-1}
+.fxd .fxd-grid > button.mk-opt::before,.fxd .fxd-grid > button.fx-opt::before{display:none}
+.fxd .fxd-grid .mk-opt .mk-opt-lbl,.fxd .fxd-grid .fx-opt b{white-space:normal;line-height:1.25;text-align:center}
+.fxd .fxd-grid .mk-opt .ml-sub,.fxd .fxd-grid .fx-opt span{margin:-3px 0 0;text-align:center}
+.fxd-ic{display:block;width:30px;height:30px;color:#7C8597;font-style:normal;transition:color .15s}
+.fxd-ic svg{display:block;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.fxd .fxd-grid > button:hover .fxd-ic,.fxd .fxd-grid > button.selected .fxd-ic,.fxd .fxd-grid > button.on .fxd-ic{color:var(--d-acc)}
+@media(max-width:480px){.fxd .fxd-grid,.mk-mockup .fxd .mk-survey-opts.fxd-grid{gap:6px}.fxd .fxd-grid > button.mk-opt,.fxd .fxd-grid > button.fx-opt{min-height:72px;padding:10px 6px}.fxd-ic{width:24px;height:24px}}
