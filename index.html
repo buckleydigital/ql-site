@@ -431,9 +431,6 @@ section.hero-section{background:var(--void);border-top:none;padding:0}
   z-index:-1;filter:blur(40px);opacity:.7;
 }
 
-/* --- AD MOCKUP --- */
-.ad-platform{position:absolute;top:-10px;right:20px;background:var(--deep);border:1px solid var(--bmid);padding:4px 10px;border-radius:100px;font-size:.62rem;color:var(--blue);font-weight:600;letter-spacing:.08em;text-transform:uppercase;display:inline-flex;align-items:center;gap:6px;z-index:2}
-.ad-platform::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--blue);box-shadow:0 0 8px var(--blue)}
 .ad-iframe-wrap{
   width:min(400px,100%);
   overflow:hidden;border-radius:16px;
@@ -441,20 +438,7 @@ section.hero-section{background:var(--void);border-top:none;padding:0}
   box-shadow:0 30px 70px -20px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.06);
   position:relative;
 }
-.fb-post{width:min(420px,100%);margin:0 auto;background:#18191A;border:1px solid rgba(255,255,255,.08);border-radius:14px;overflow:hidden;box-shadow:0 30px 70px -20px rgba(0,0,0,.6);text-align:left;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-.fb-head{display:flex;align-items:center;gap:10px;padding:12px 14px 8px}
-.fb-av{width:38px;height:38px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.fb-name{font-size:.86rem;font-weight:600;color:#E4E6EB}
-.fb-meta{font-size:.72rem;color:#B0B3B8;display:flex;align-items:center;gap:4px}.fb-meta svg{width:11px;height:11px}
-.fb-more{margin-left:auto;color:#B0B3B8;font-weight:700;letter-spacing:1px}
-.fb-copy{font-size:.84rem;line-height:1.45;color:#E4E6EB;padding:0 14px 12px;margin:0}
-.fb-post .ad-iframe-wrap{width:100%;border-radius:0;box-shadow:none}
-.fb-link{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#242526;padding:10px 14px}
-.fb-dom{font-size:.66rem;color:#B0B3B8;letter-spacing:.02em}
-.fb-hl{font-size:.86rem;font-weight:600;color:#E4E6EB;margin-top:2px}
-.fb-cta{background:#3A3B3C;color:#E4E6EB;font-size:.8rem;font-weight:600;padding:8px 14px;border-radius:6px;white-space:nowrap}
-.fb-acts{display:flex;justify-content:space-around;padding:8px 6px;border-top:1px solid rgba(255,255,255,.08);font-size:.78rem;font-weight:600;color:#B0B3B8}
-.fb-acts span{display:inline-flex;align-items:center;gap:6px}.fb-acts svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
 .ad-iframe{
   width:1080px;height:1080px;
   transform-origin:top left;
@@ -475,22 +459,11 @@ section.hero-section{background:var(--void);border-top:none;padding:0}
 .mk-body{background:linear-gradient(180deg,#0A0A14,#06060C);border:1px solid var(--border);border-radius:8px;overflow:hidden}
 .mk-nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 22px;border-bottom:1px solid rgba(255,255,255,.05)}
 .mk-logo{display:flex;align-items:center;gap:8px;font-family:var(--display);font-weight:600;font-size:.92rem;color:var(--white)}
-.mk-logo-mark{width:24px;height:24px;border-radius:6px;background:linear-gradient(135deg,var(--blue),var(--sky));box-shadow:0 0 12px rgba(71,151,255,.3);position:relative}
-.mk-logo-mark::after{content:'';position:absolute;inset:5px;border-radius:2px;background:#06060C}
-.mk-nav-links{display:flex;gap:18px;font-size:.7rem;color:var(--muted)}
+
 .mk-nav-cta{font-size:.68rem;padding:7px 14px;border-radius:100px;background:var(--blue);color:#fff;font-weight:500;white-space:nowrap}
 .mk-hero{display:grid;grid-template-columns:1.05fr 1fr;gap:24px;padding:28px 22px 24px;align-items:center}
 .mk-hero-left{min-width:0}
-.mk-tag{display:inline-flex;align-items:center;gap:6px;background:var(--bdim);border:1px solid var(--bblue);padding:4px 10px;border-radius:100px;font-size:.58rem;color:var(--sky);letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px;font-weight:500}
-.mk-tag-dot{width:5px;height:5px;border-radius:50%;background:var(--sky);flex-shrink:0}
-.mk-h5{font-family:var(--display);font-weight:600;font-size:1.3rem;line-height:1.12;letter-spacing:-.02em;margin-bottom:10px;color:var(--white)}
-.mk-h5 em{font-style:normal;background:linear-gradient(90deg,var(--mist),var(--blue));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
-.mk-h5-script{
-  font-family:'Lora',serif;font-style:italic;font-weight:500;letter-spacing:0;
-  background:linear-gradient(90deg,var(--mist),var(--blue));
-  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text
-}
-.mk-p{font-size:.74rem;color:var(--muted);line-height:1.6;margin-bottom:16px}
+
 .mk-hero-ctas{display:flex;gap:8px;flex-wrap:wrap}
 .mk-btn{font-size:.66rem;padding:8px 14px;border-radius:6px;font-weight:500;display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
 .mk-btn-prim{background:var(--blue);color:#fff}
@@ -514,11 +487,6 @@ section.hero-section{background:var(--void);border-top:none;padding:0}
 .mk-opt-check svg{width:9px;height:9px;stroke:#fff;fill:none;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}
 .mk-survey-continue{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;padding:10px;border-radius:7px;background:var(--blue);color:#fff;font-size:.72rem;font-weight:500}
 .mk-survey-continue svg{width:11px;height:11px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.mk-trust{border-top:1px solid rgba(255,255,255,.05);padding:12px 22px;display:flex;align-items:center;gap:14px;font-size:.58rem;color:var(--faint);letter-spacing:.06em;text-transform:uppercase;flex-wrap:wrap}
-.mk-trust-item{display:flex;align-items:center;gap:5px}
-.mk-trust-item::before{content:'';width:3px;height:3px;border-radius:50%;background:var(--blue)}
-
-
 
 /* --- LEAD / SMS CARDS --- */
 .preview-card{background:linear-gradient(145deg,rgba(255,255,255,.05),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.08);border-radius:16px;overflow:hidden;backdrop-filter:blur(12px);box-shadow:0 24px 60px -20px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.06)}
@@ -853,14 +821,11 @@ section.hero-section{background:var(--void);border-top:none;padding:0}
   .car-scene{height:420px}
   .stitle{font-size:1.8rem}
   .mk-hero{grid-template-columns:1fr;gap:18px;padding:22px 18px 20px}
-  .mk-nav-links{display:none}
-  .mk-trust{padding:10px 16px;gap:10px;font-size:.54rem}
+
   .mk-mockup{padding:6px}
   .mk-nav{padding:12px 16px;gap:10px}
   .mk-logo{font-size:.82rem}
-  .mk-logo-mark{width:20px;height:20px}
-  .mk-h5{font-size:1.05rem}
-  .mk-p{font-size:.68rem}
+
   .mk-survey-q{font-size:.78rem}
 }
 @media(max-width:480px){
@@ -882,12 +847,10 @@ section.hero-section{background:var(--void);border-top:none;padding:0}
   .mk-url{margin:0 8px;padding:4px 8px;font-size:.58rem}
   .mk-nav{padding:10px 14px}
   .mk-logo{font-size:.76rem;gap:6px}
-  .mk-logo-mark{width:18px;height:18px;border-radius:4px}
+
   .mk-nav-cta{font-size:.6rem;padding:5px 10px}
   .mk-hero{padding:18px 14px 16px;gap:14px}
-  .mk-h5{font-size:.92rem;margin-bottom:8px}
-  .mk-p{font-size:.64rem;margin-bottom:12px}
-  .mk-tag{font-size:.52rem;padding:3px 8px;margin-bottom:10px}
+
   .mk-btn{font-size:.58rem;padding:6px 10px}
   .mk-survey{padding:12px}
   .mk-survey-q{font-size:.72rem;margin-bottom:10px}
@@ -897,7 +860,7 @@ section.hero-section{background:var(--void);border-top:none;padding:0}
   .mk-opt-ic{width:18px;height:18px}
   .mk-opt-ic svg{width:14px;height:14px}
   .mk-survey-continue{padding:8px;font-size:.64rem}
-  .mk-trust{padding:8px 14px;gap:8px;font-size:.5rem}
+
 }
 @media(max-width:390px){
   .hero h1{font-size:1.8rem}
@@ -957,7 +920,6 @@ section.hero-section{background:var(--void);border-top:none;padding:0}
 @media(max-width:900px){.ns-grid{grid-template-columns:1fr}}
 @media(max-width:560px){.ns-grid{grid-template-columns:1fr;gap:12px}.ns-step{padding:22px 20px}}
 
-
 /* MOCKUPS: one shell for the ad, landing page, lead and SMS cards */
 .fb-post,.mk-mockup,.preview-card{background:#0B0B13;border:1px solid rgba(255,255,255,.09);border-radius:18px;padding:0;overflow:hidden;backdrop-filter:none;box-shadow:0 30px 70px -24px rgba(0,0,0,.75),inset 0 1px 0 rgba(255,255,255,.05);font-family:var(--body)}
 .mk-mockup::before{display:none}
@@ -974,19 +936,10 @@ section.hero-section{background:var(--void);border-top:none;padding:0}
 .mk-mockup.mk-light .mk-body{background:#fff;border-color:var(--ml-line);border-radius:0 0 10px 10px}
 .mk-mockup.mk-light .mk-nav{border-bottom-color:var(--ml-line)}
 .mk-mockup.mk-light .mk-logo{color:var(--ml-ink)}
-.ml-sun{width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 50% 50%,#9CC5FF 0 38%,transparent 39%),conic-gradient(from 0deg,#4797FF 0 6%,transparent 6% 12.5%,#4797FF 12.5% 18.5%,transparent 18.5% 25%,#4797FF 25% 31%,transparent 31% 37.5%,#4797FF 37.5% 43.5%,transparent 43.5% 50%,#4797FF 50% 56%,transparent 56% 62.5%,#4797FF 62.5% 68.5%,transparent 68.5% 75%,#4797FF 75% 81%,transparent 81% 87.5%,#4797FF 87.5% 93.5%,transparent 93.5%)}
-.mk-mockup.mk-light .mk-nav-links{color:var(--ml-mute)}
+
 .mk-mockup.mk-light .mk-nav-cta{background:var(--ml-acc);color:#fff}
-.mk-mockup.mk-light .mk-h5{color:var(--ml-ink)}
-.mk-mockup.mk-light .mk-p{color:var(--ml-mute)}
-.mk-mockup.mk-light .mk-hero{background:linear-gradient(90deg,rgba(255,255,255,.97) 0%,rgba(255,255,255,.93) 40%,rgba(255,255,255,.35) 68%,rgba(255,255,255,.05) 100%),var(--ml-hero,url('solar-ad-img.webp')) 70% 55%/cover no-repeat}
-@media (max-width:760px){.mk-mockup.mk-light .mk-hero{background:linear-gradient(180deg,rgba(255,255,255,.55) 0%,rgba(255,255,255,.9) 30%,#fff 55%),var(--ml-hero,url('solar-ad-img.webp')) 50% 45%/cover no-repeat}}
-.ml-rating{display:inline-flex;align-items:center;gap:6px;font-size:.62rem;color:var(--ml-mute);margin-bottom:10px}
-.ml-stars{color:#F5A623;letter-spacing:1px}
-.ml-review{border:1px solid var(--ml-line);border-radius:10px;padding:10px 12px;background:#FAFAFB}
-.ml-review-q{font-size:.68rem;color:var(--ml-ink);line-height:1.5;margin-bottom:6px}
-.ml-review-by{display:flex;align-items:center;gap:6px;font-size:.6rem;color:var(--ml-mute)}
-.ml-av{width:16px;height:16px;border-radius:50%;background:#DCE9FF;color:#1D4E9E;display:inline-flex;align-items:center;justify-content:center;font-size:.55rem;font-weight:700}
+
+
 .mk-mockup.mk-light .mk-survey{background:#fff;border-color:var(--ml-line);box-shadow:0 10px 30px -12px rgba(22,24,29,.18)}
 .mk-mockup.mk-light .mk-survey-head{color:var(--ml-mute);letter-spacing:0}
 .mk-mockup.mk-light .mk-survey-step{color:var(--ml-acc);text-transform:none;letter-spacing:0}
@@ -1001,14 +954,10 @@ section.hero-section{background:var(--void);border-top:none;padding:0}
 .mk-mockup.mk-light .mk-opt-check{background:var(--ml-acc);top:-6px;right:-6px;width:16px;height:16px;box-shadow:0 0 0 2px #fff}
 .mk-mockup.mk-light .mk-survey-continue{background:var(--ml-acc);color:#fff}
 .ml-motive{text-align:center;font-size:.58rem;color:var(--ml-mute);margin-top:8px}
-.mk-mockup.mk-light .mk-trust{border-top-color:var(--ml-line);color:var(--ml-mute);letter-spacing:0;text-transform:none;background:#FAFAFB;flex-wrap:wrap}
-.mk-mockup.mk-light .mk-trust-item::before{content:'✓';width:auto;height:auto;background:none;color:#1F9D55;font-size:.62rem}
+
 .mk-mockup.mk-light .mk-bar{border-bottom-color:#DADDE3}
 .mk-mockup.mk-light .mk-dot.r{background:#FF5F57}.mk-mockup.mk-light .mk-dot.y{background:#FEBC2E}.mk-mockup.mk-light .mk-dot.g{background:#28C840}
-.mk-h5-script{font-family:var(--display);font-style:normal;font-weight:600;letter-spacing:-.02em}
-.fb-name,.fb-hl,.fb-copy{color:var(--white)}
-.fb-link{background:rgba(255,255,255,.03);border-top:1px solid rgba(255,255,255,.06)}
-.fb-cta{background:var(--blue);color:#fff}
+
 .preview-card-body{padding:18px 20px 20px}
 .lead-avatar{background:var(--blue);border:none;color:#fff;font-weight:600}
 .lead-name{font-weight:600}
@@ -1030,10 +979,7 @@ section.hero-section{background:var(--void);border-top:none;padding:0}
 .sms-in{background:rgba(255,255,255,.08);border:none;color:var(--white);border-bottom-left-radius:6px}
 .sms-time{align-self:flex-end;margin-top:0}
 .sms-booked{display:flex;align-items:center;gap:8px;margin-top:16px;padding:10px 12px;border-radius:10px;font-size:.78rem;font-weight:500;color:var(--sky);background:rgba(71,151,255,.08);border:1px solid rgba(71,151,255,.2)}
-.fb-copy{max-height:7.25em;overflow:hidden;padding-bottom:0;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent);mask-image:linear-gradient(180deg,#000 55%,transparent)}
-.fb-see{font-size:.84rem;font-weight:600;color:var(--muted);padding:2px 14px 12px;cursor:default;user-select:none}
 
-.fb-av.fb-av-sun{background:#fff;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}.fb-av-sun .ml-sun{width:26px;height:26px}
 /* NICHE SWITCHER (How It Works storyboard) */
 .niche-sw{position:sticky;top:calc(var(--nh) + 10px);z-index:40;margin-top:28px;display:flex;justify-content:flex-start}
 .niche-tabs{display:flex;gap:4px;padding:5px;border-radius:100px;background:rgba(8,8,15,.82);border:1px solid var(--bmid);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:0 12px 40px -12px rgba(0,0,0,.7);max-width:100%;overflow-x:auto;scrollbar-width:none}
@@ -1047,11 +993,6 @@ section.hero-section{background:var(--void);border-top:none;padding:0}
 .journey-visual{transition:opacity .22s ease}
 .niche-swapping .journey-visual{opacity:0}
 .sms-msgs{display:flex;flex-direction:column;gap:8px}
-.ml-mark{display:inline-flex}
-
-.nm-ico{width:22px;height:22px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:#EDF4FF;box-shadow:inset 0 0 0 1.5px #4797FF;flex-shrink:0}
-.nm-ico svg{width:13px;height:13px;fill:none;stroke:#4797FF;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.fb-av .nm-ico{width:30px;height:30px}.fb-av .nm-ico svg{width:17px;height:17px}
 
 /* Consent line on the example lead: the wording the client's form records. */
 .lead-consent{margin-top:12px;padding:12px 14px;border-radius:12px;background:rgba(71,151,255,.08);border:1px solid rgba(71,151,255,.3)}
@@ -1078,57 +1019,11 @@ section.hero-section{background:var(--void);border-top:none;padding:0}
 @media(max-width:1024px){.eng-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:480px){.eng-grid{grid-template-columns:1fr}.eng-card{padding:20px 18px}}
 
-
 </style>
 <link rel="stylesheet" href="/examples.css">
 <link rel="stylesheet" href="/footer.css">
 <link rel="stylesheet" href="/funnel-demo.css">
-<style id="ad-stack">
-/* Example ads on How It Works: three Facebook-style posts stacked, one per trade tab */
-.fan{position:relative;height:620px;margin-top:34px;margin-bottom:70px}
-.journey-visual .ad-platform{z-index:10;top:-34px;right:50%;transform:translateX(50%);white-space:nowrap}
-.fan .fan-post{position:absolute;top:0;left:50%;width:280px;margin-left:-160px;transform-origin:50% 50%}
-.fan .fan-post .fb-copy{font-size:.72rem;max-height:5.4em}
-.fan .st-f{z-index:3}
-.fan .st-b1{z-index:2;transform:translate(26px,-14px) rotate(4deg);filter:brightness(.82)}
-.fan .st-b2{z-index:1;transform:translate(50px,-26px) rotate(8deg);filter:brightness(.66)}
-.ad-img-wrap img{display:block;width:100%;height:auto}
-@media (max-width:760px){.fan{transform:scale(.8);transform-origin:50% 0;margin-bottom:-40px;margin-top:40px}}
-
-
-.fan .fan-post{background:#fff!important;border:none!important;border-radius:8px!important;box-shadow:0 1px 2px rgba(0,0,0,.2),0 18px 40px -18px rgba(0,0,0,.55)!important;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif!important;overflow:hidden}
-.fan .fan-post .mk-bar{display:none!important}
-.fan .fan-post .fb-head{padding:12px 12px 6px!important}
-.fan .fan-post .fb-av{width:36px!important;height:36px!important}
-.fan .fan-post .fb-name{font-size:14px!important;font-weight:600!important;color:#050505!important;letter-spacing:0!important}
-.fan .fan-post .fb-meta{font-size:12px!important;color:#65676B!important}
-.fan .fan-post .fb-more{color:#65676B!important;font-size:16px!important;letter-spacing:1px;display:flex;align-items:center;gap:14px}
-.fan .fan-post .fb-x{font-size:14px;letter-spacing:0}
-.fan .fan-post .fb-copy{font-size:14px!important;line-height:1.34!important;color:#050505!important;padding:0 12px!important;margin:0 0 10px!important;-webkit-mask-image:none!important;mask-image:none!important;max-height:none!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;max-height:calc(1.34em*3)!important}
-.fan .fan-post .fb-see{display:none!important}
-.fan .fan-post .fb-link{background:#F0F2F5!important;border-top:none!important;padding:10px 12px!important}
-.fan .fan-post .fb-dom{font-size:12px!important;color:#65676B!important;letter-spacing:0!important;text-transform:uppercase}
-.fan .fan-post .fb-hl{font-size:15px!important;font-weight:600!important;color:#050505!important;line-height:1.25!important}
-.fan .fan-post .fb-cta{background:#E4E6EB!important;color:#050505!important;border-radius:6px!important;font-size:14px!important;font-weight:600!important;padding:8px 12px!important;white-space:nowrap}
-.fan .fan-post .fb-rx{display:flex;align-items:center;gap:6px;padding:8px 12px;font-size:13px;color:#65676B}
-.fan .fan-post .fb-rx-ic{display:inline-flex}.fan .fan-post .fb-rx-ic i{font-style:normal;font-size:11px;width:18px;height:18px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:2px solid #fff}
-.fan .fan-post .fb-rx-ic .lk{background:#1877F2}.fan .fan-post .fb-rx-ic .hr{background:#F33E58;margin-left:-5px}
-.fan .fan-post .fb-rx-c{margin-left:auto}
-.fan .fan-post .fb-acts{border-top:1px solid #CED0D4!important;margin:0 12px!important;padding:4px 0 6px!important;color:#65676B!important;font-size:14px!important;font-weight:600!important}
-.fan .fan-post .fb-acts svg{stroke:#65676B!important}
-.fan .st-b1{filter:none!important;transform:translate(24px,-14px) rotate(3.5deg)!important}
-.fan .st-b2{filter:none!important;transform:translate(46px,-26px) rotate(7deg)!important}
-.fan .st-b1::after,.fan .st-b2::after{content:"";position:absolute;inset:0;background:rgba(10,12,18,.18)}
-.fan .st-b2::after{background:rgba(10,12,18,.32)}
-.fan::after{content:"Example ads. Yours are built around your own offer, branding and area.";position:absolute;left:50%;transform:translateX(-50%);width:min(320px,90vw);bottom:-58px;line-height:1.45;text-align:center;color:#8A8F98;font-size:13px}
-.fan-cap{text-align:center;color:#8A8F98;font-size:13px;margin-top:14px}
-.fan[hidden]{display:none}
-.fan[data-fan="battery"] .fb-av{background:#1E8E5A!important}.fan[data-fan="battery"] .fb-av .nm-ico svg{stroke:#fff!important}
-.fan[data-fan="roofing"] .fb-av{background:#C2410C!important}.fan[data-fan="roofing"] .fb-av .nm-ico svg{stroke:#fff!important}
-.fan[data-fan="hvac"] .fb-av{background:#0E7FC0!important}.fan[data-fan="hvac"] .fb-av .nm-ico svg{stroke:#fff!important}
-.fan[data-fan="kitchen"] .fb-av{background:#4E7A5A!important}.fan[data-fan="kitchen"] .fb-av .nm-ico svg{stroke:#fff!important}
-.fan[data-fan="reno"] .fb-av{background:#8A6A3E!important}.fan[data-fan="reno"] .fb-av .nm-ico svg{stroke:#fff!important}
-</style><link rel="stylesheet" href="/theme.css">
+<link rel="stylesheet" href="/theme.css">
 <script src="/nav.js" defer></script>
 <link rel="stylesheet" href="/wireframe.css">
 </head>
@@ -1467,7 +1362,6 @@ section.hero-section{background:var(--void);border-top:none;padding:0}
   </div>
 </section>
 
-
 <!-- TESTIMONIALS -->
 <section class="testi-section">
   <div class="si">
@@ -1674,17 +1568,6 @@ document.querySelectorAll('a,button,.feat-wrap,.stat,.out-item,.ind-item,.own-it
 });
 
 // AD IFRAME SCALE
-function scaleAdIframe(){
-  const wrap=document.querySelector('.ad-iframe-wrap');
-  if(!wrap)return;
-  const fr=wrap.querySelector('.ad-iframe');
-  const w=wrap.getBoundingClientRect().width;
-  const s=w/1080;
-  fr.style.transform='scale('+s+')';
-  wrap.style.height=(1080*s)+'px';
-}
-window.addEventListener('resize',scaleAdIframe);
-scaleAdIframe();
 
 // NICHE SWITCHER - swaps the How It Works mockups between trades.
 // Solar content is the static HTML (read from the page), the rest lives here.
@@ -1692,107 +1575,60 @@ scaleAdIframe();
   const sw=document.getElementById('nicheSw');
   const sec=document.getElementById('how-it-works');
   if(!sw||!sec)return;
-  const ico=d=>'<span class="nm-ico"><svg viewBox="0 0 24 24">'+d+'</svg></span>';
   const fields=a=>a.map(f=>'<div class="lead-field"><span class="lead-field-key">'+f[0]+'</span><span class="lead-field-val">'+f[1]+'</span></div>').join('');
   const sms=a=>a.map((m,i)=>'<div class="sms-bubble '+(i%2?'sms-in':'sms-out')+'">'+m+'</div>').join('');
-  const spans=a=>a.map(t=>'<span>'+t+'</span>').join('');
-  const trust=a=>a.map(t=>'<span class="mk-trust-item">'+t+'</span>').join('');
-  const by=(l,n)=>'<span class="ml-av">'+l+'</span>'+n+' <span class="ml-stars">★★★★★</span>';
   const N={
     battery:{
       wfImg:'Your battery installs, your crew, your van',wfOffer:'e.g. free battery sizing and rebate check',
-      mark:ico('<rect x="2.5" y="7" width="17" height="10" rx="2.2"/><path d="M21.5 10.5v3"/><path d="M11.8 9 9.5 12.3h3.2L10.5 15"/>'),
-      brand:'Sydney Battery Co.',dom:'example.online',img:'battery-ad-img.jpg',ad:'battery',
-      adCopy:'Already have solar? Store your daytime power for the evening instead of selling it back for a few cents.<br><br>Free battery assessment and a fixed quote in 24 hours, installed by qualified local electricians.',
-      adHl:'Get your free battery quote',navLinks:spans(['Batteries','Rebates','Reviews']),
-      h:'Your solar, <em>working after dark.</em>',p:'Store your daytime power for the evening. Fixed quote within 24 hours. Qualified electricians.',
-      reviewQ:'“Battery went in alongside our old panels. Our bill is basically zero now.”',reviewBy:by('D','Dave, Penrith'),
-      trust:trust(['Qualified electricians','10-year battery warranty','No obligation, takes 60 seconds']),
       ini:'CT',lead:'Chris Thompson',loc:'Kellyville NSW 2155',call:'Call Chris',
       fields:fields([['Phone','0412 *** ***'],['Email','chris.t@email.com'],['Interested in','Battery retrofit'],['Property','Freestanding house'],['Quarterly bill','$600 to $1,000'],['Ownership','Owner-occupied'],['Timeframe','Within 30 days'],['AI SMS','Replied in 3 seconds'],['Source','Meta']]),
       sms:sms(['Hi Chris, thanks for your enquiry about adding a battery to your solar. Are you free for a quick call this afternoon to go over sizing and rebates?','Yep, anytime after 3 is good','Great, we\'ll call you after 3pm today']),
       booked:'Callback booked for after 3pm today'},
     roofing:{
       wfImg:'Before and after shots of your roofs',wfOffer:'e.g. free roof inspection with photos',
-      mark:ico('<path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 9.6V20h13V9.6"/><path d="M10 20v-5h4v5"/>'),
-      brand:'Sydney Roofing Co.',dom:'example.online',img:'roofing-ad-img.jpg',ad:'roofing',
-      adCopy:'Leaking, faded or tired roof? Don\'t wait for the next big storm to find out how bad it is.<br><br>Book a free roof inspection with a licensed local roofer and get a fixed written quote within 48 hours.',
-      adHl:'Book your free roof inspection',navLinks:spans(['Services','Gallery','Reviews']),
-      h:'Your roof, restored <em>before the next storm.</em>',p:'Free roof inspection and a fixed written quote within 48 hours. Licensed local roofers.',
-      reviewQ:'“Found the leak in an hour and quoted on the spot. Roof looks brand new.”',reviewBy:by('M','Mark, Castle Hill'),
-      trust:trust(['Licensed and insured','10-year workmanship warranty','No obligation, takes 60 seconds']),
       ini:'SD',lead:'Steve Davies',loc:'Baulkham Hills NSW 2153',call:'Call Steve',
       fields:fields([['Phone','0412 *** ***'],['Email','steve.d@email.com'],['Job type','Full replacement'],['Property','Single storey house'],['Ownership','Owner-occupied'],['Timeframe','Within 4 weeks'],['AI SMS','Replied in 3 seconds'],['Roof photos','3 uploaded'],['Source','Meta']]),
       sms:sms(['Hi Steve, thanks for your enquiry about your roof. Would tomorrow morning suit for a free inspection?','Tomorrow 9am works','Done, we\'ll see you at 9am tomorrow']),
       booked:'Free roof inspection booked for 9am tomorrow'},
     hvac:{
       wfImg:'Your techs on the job, your finished installs',wfOffer:'e.g. fixed ducted quote within 24 hours',
-      mark:ico('<path d="M12 2v20M3.3 7l17.4 10M20.7 7 3.3 17"/><path d="m9.5 4.5 2.5 2.5 2.5-2.5M9.5 19.5l2.5-2.5 2.5 2.5"/>'),
-      brand:'Sydney Air Co.',dom:'example.online',img:'hvac-ad-img.jpg',ad:'hvac',
-      adCopy:'Beat the heat this summer. Ducted and split systems from Daikin, sized properly for your home.<br><br>Installed by licensed local technicians, with a fixed quote in writing within 24 hours.',
-      adHl:'Get your free air conditioning quote',navLinks:spans(['Ducted','Split systems','Reviews']),
-      h:'Beat the heat, <em>room by room.</em>',p:'Tell us about your home and get a fixed quote within 24 hours. Licensed local technicians.',
-      reviewQ:'“Ducted system in by Thursday and the house is finally cool. Great crew.”',reviewBy:by('D','Dan, Kellyville'),
-      trust:trust(['Licensed and insured','5-year install warranty','No obligation, takes 60 seconds']),
       ini:'LW',lead:'Lisa Wong',loc:'Blacktown NSW 2148',call:'Call Lisa',
       fields:fields([['Phone','0412 *** ***'],['Email','lisa.w@email.com'],['Job type','Ducted, new install'],['Bedrooms','4'],['Property','Freestanding house'],['Ownership','Owner-occupied'],['Timeframe','Before summer, within 6 weeks'],['AI SMS','Replied in 3 seconds'],['Source','Meta']]),
       sms:sms(['Hi Lisa, thanks for your enquiry about ducted air con. Can we give you a quick call today to talk through zones and sizing?','Sure, anytime after 5','Perfect, we\'ll call you after 5pm']),
       booked:'Callback booked for after 5pm today'},
     reno:{
       wfImg:'Your finished bathrooms',wfOffer:'e.g. free design consult, fixed-price quote',
-      mark:ico('<path d="M4 21V8a4 4 0 0 1 4-4h1a4 4 0 0 1 4 4"/><path d="M9.5 8h7"/><path d="M11 12v1.2M14 12v1.2M17 12v1.2M12.5 15.5v1.2M15.5 15.5v1.2"/>'),
-      brand:'Sydney Bathrooms Co.',dom:'example.online',img:'renovation-ad-img.jpg',ad:'renovation',
-      adCopy:'Your new bathroom, done in weeks, not months. One local team handles the strip-out, waterproofing, tiling and fit-off.<br><br>Book a free design consult and get a fixed-price quote, in writing.',
-      adHl:'Book your free design consult',navLinks:spans(['Bathrooms','Gallery','Reviews']),
-      h:'Your new bathroom, <em>in weeks, not months.</em>',p:'Fixed-price quote after a free design consult. Licensed local builders.',
-      reviewQ:'“Bathroom gutted and finished in three weeks. Spotless job.”',reviewBy:by('E','Emma, Ryde'),
-      trust:trust(['Licensed builders','7-year waterproofing warranty','No obligation, takes 60 seconds']),
       ini:'RK',lead:'Rachel Kelly',loc:'Cronulla NSW 2230',call:'Call Rachel',
       fields:fields([['Phone','0412 *** ***'],['Email','rachel.k@email.com'],['Project','Full bathroom renovation'],['Rooms','Main bathroom'],['Scope','Strip-out, retile, new vanity'],['Budget','$30k to $45k'],['Ownership','Owner-occupied'],['Timeframe','Start in 2 to 3 months'],['AI SMS','Replied in 3 seconds'],['Source','Meta']]),
       sms:sms(['Hi Rachel, thanks for your enquiry about your bathroom. Would Saturday morning suit for a free design consult at your place?','Saturday 10am would be great','Locked in, see you Saturday at 10am']),
       booked:'Design consult booked for Saturday 10am'},
     kitchen:{
       wfImg:'Your finished kitchens',wfOffer:'e.g. free design consult, fixed-price quote',
-      mark:ico('<rect x="3" y="12" width="18" height="9" rx="1.5"/><path d="M3 15h18"/><path d="M7 12V9a5 5 0 0 1 10 0v3"/><path d="M12 4V2.5"/>'),
-      brand:'Sydney Kitchens Co.',dom:'example.online',img:'kitchen-au.png',ad:'kitchen',
-      adCopy:'A kitchen designed around how you actually cook. Cabinetry, stone benchtops and appliances, built by one local team.<br><br>Book a free design consult and get a fixed-price quote, in writing.',
-      adHl:'Book your free design consult',navLinks:spans(['Kitchens','Gallery','Reviews']),
-      h:'Your new kitchen, <em>designed around you.</em>',p:'Fixed-price quote after a free design consult. Licensed local builders.',
-      reviewQ:'“New kitchen in five weeks, exactly as designed. The island is the best part.”',reviewBy:by('J','James, Epping'),
-      trust:trust(['Licensed builders','10-year cabinetry warranty','No obligation, takes 60 seconds']),
       ini:'SN',lead:'Sophie Nguyen',loc:'Epping NSW 2121',call:'Call Sophie',
       fields:fields([['Phone','0412 *** ***'],['Email','sophie.n@email.com'],['Project','Full kitchen renovation'],['Layout','Adding an island'],['Benchtop','Stone'],['Budget','$50k to $80k'],['Ownership','Owner-occupied'],['Timeframe','Start in 1 to 3 months'],['AI SMS','Replied in 3 seconds'],['Source','Meta']]),
       sms:sms(['Hi Sophie, thanks for your enquiry about your kitchen. Would Saturday morning suit for a free design consult at your place?','Saturday 9am would be perfect','Locked in, see you Saturday at 9am']),
       booked:'Design consult booked for Saturday 9am'}
   };
   const els=k=>sec.querySelectorAll('[data-n="'+k+'"]');
-  const html=['wfImg','wfOffer','mark','brand','adCopy','adHl','navLinks','h','p','reviewQ','reviewBy','trust','ini','lead','loc','call','fields','sms','booked'];
-  const mock=sec.querySelector('.mk-mockup.mk-light');
+  const html=['wfImg','wfOffer','ini','lead','loc','call','fields','sms','booked'];
   // Capture the solar version from the static HTML so switching back restores it.
-  const solar={dom:'example.online',ad:'solar',img:null};
+  const solar={};
   html.forEach(k=>{const e=els(k)[0];if(e)solar[k]=e.innerHTML});
-  const m0=els('mark')[0];if(m0)solar.markFb=solar.markLogo=m0.innerHTML;
   N.solar=solar;
   let cur='solar',timer;
   function apply(d){
-    html.forEach(k=>{if(d[k]==null)return;els(k).forEach((e,i)=>{e.innerHTML=(k==='mark'&&d===solar)?(i?d.markLogo:d.markFb):d[k]})});
-    els('domUp').forEach(e=>e.textContent=d.dom.toUpperCase());
-    els('url').forEach(e=>e.textContent=d.dom+' / get-a-quote');
+    html.forEach(k=>{if(d[k]==null)return;els(k).forEach(e=>{e.innerHTML=d[k]})});
     const nk=d===solar?'solar':Object.keys(N).find(k=>N[k]===d)||'solar';
-    sec.querySelectorAll('.ml-theme').forEach(e=>e.dataset.niche=nk);
     // The survey is a click-through example (funnel-demo.js): restart it with this trade's questions.
     const sv=sec.querySelector('[data-demo]');if(sv&&window.FunnelDemo)FunnelDemo.set(sv,nk);
-    if(mock){d.img?mock.style.setProperty('--ml-hero',"url('/"+d.img+"')"):mock.style.removeProperty('--ml-hero')}
-    sec.querySelectorAll('.fan[data-fan]').forEach(f=>{f.hidden=f.dataset.fan!==nk});
   }
   function go(k,btn){
     if(k===cur||!N[k])return;cur=k;
     sw.querySelectorAll('.niche-tab').forEach(b=>{const on=b===btn;b.classList.toggle('on',on);b.setAttribute('aria-selected',on)});
     const tb=btn.parentNode;tb.scrollLeft=Math.max(0,btn.offsetLeft-(tb.clientWidth-btn.offsetWidth)/2);
     clearTimeout(timer);sec.classList.add('niche-swapping');
-    timer=setTimeout(()=>{apply(N[k]);scaleAdIframe();requestAnimationFrame(()=>sec.classList.remove('niche-swapping'))},220);
+    timer=setTimeout(()=>{apply(N[k]);requestAnimationFrame(()=>sec.classList.remove('niche-swapping'))},220);
   }
-  // Warm the hero photos so the swap does not flash.
   sw.addEventListener('click',e=>{const b=e.target.closest('.niche-tab');if(b)go(b.dataset.niche,b)});
   sw.addEventListener('keydown',e=>{
     if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;

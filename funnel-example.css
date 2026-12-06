@@ -8,41 +8,26 @@
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap');
 
-.fx-grid{--b:#0F2A47;--a:#F5A524;--ai:#1E1400;--soft:#FFF5E1;--line-a:#E9A321;--img:url('/solar-ad-img.webp');
+.fx-grid{--b:#0F2A47;--a:#F5A524;--ai:#1E1400;--soft:#FFF5E1;--line-a:#E9A321;
   --ink:#16181D;--mute:#5B6170;--line:#E7E8EC;--fx-font:'Plus Jakarta Sans',system-ui,sans-serif;
   display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:28px;align-items:start;margin-top:34px}
-.fx-grid[data-niche="commercial"]{--b:#0F3437;--a:#2DD4BF;--ai:#04201E;--soft:#E6FBF7;--line-a:#14B8A6;--img:url('/commercial-solar-au-img.png')}
-.fx-grid[data-niche="battery"]{--b:#0D3B2E;--a:#9BE15D;--ai:#0B2414;--soft:#F1FAE8;--line-a:#7CC743;--img:url('/battery-ad-img.jpg')}
-.fx-grid[data-niche="roofing"]{--b:#262120;--a:#C2410C;--ai:#fff;--soft:#FDF0E9;--line-a:#C2410C;--img:url('/roofing-ad-img.jpg')}
-.fx-grid[data-niche="hvac"]{--b:#0A2540;--a:#0EA5E9;--ai:#fff;--soft:#E8F6FD;--line-a:#0EA5E9;--img:url('/hvac-ad-img.jpg')}
-.fx-grid[data-niche="reno"]{--b:#1E1A16;--a:#B08D57;--ai:#fff;--soft:#F7F1E7;--line-a:#B08D57;--img:url('/renovation-ad-img.jpg')}
-.fx-grid[data-niche="kitchen"]{--b:#1D2621;--a:#6B8F71;--ai:#fff;--soft:#EEF3EC;--line-a:#6B8F71;--img:url('/kitchen-au.png')}
+.fx-grid[data-niche="commercial"]{--b:#0F3437;--a:#2DD4BF;--ai:#04201E;--soft:#E6FBF7;--line-a:#14B8A6}
+.fx-grid[data-niche="battery"]{--b:#0D3B2E;--a:#9BE15D;--ai:#0B2414;--soft:#F1FAE8;--line-a:#7CC743}
+.fx-grid[data-niche="roofing"]{--b:#262120;--a:#C2410C;--ai:#fff;--soft:#FDF0E9;--line-a:#C2410C}
+.fx-grid[data-niche="hvac"]{--b:#0A2540;--a:#0EA5E9;--ai:#fff;--soft:#E8F6FD;--line-a:#0EA5E9}
+.fx-grid[data-niche="reno"]{--b:#1E1A16;--a:#B08D57;--ai:#fff;--soft:#F7F1E7;--line-a:#B08D57}
+.fx-grid[data-niche="kitchen"]{--b:#1D2621;--a:#6B8F71;--ai:#fff;--soft:#EEF3EC;--line-a:#6B8F71}
 .fx-col{min-width:0}
 .fx-lbl{display:flex;align-items:center;gap:10px;font-size:.78rem;font-weight:600;color:var(--sky,#7CB9FF);letter-spacing:.06em;text-transform:uppercase;margin-bottom:12px}
 .fx-lbl b{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:rgba(71,151,255,.15);border:1px solid rgba(71,151,255,.35);font-size:.72rem;color:#fff}
 .fx-next{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:30px;font-size:.84rem;color:var(--muted,#9A9AA3)}
 .fx-next b{color:var(--sky,#7CB9FF);font-weight:600}
 
-/* Logo marks: the brand's icon in its accent colour on a solid brand tile. */
-.fx-mark{width:28px;height:28px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;background:var(--b);flex-shrink:0}
-.fx-mark svg{width:16px;height:16px;fill:none;stroke:var(--a);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-
 /* Step 1: the Facebook post, as it looks in a real (light) feed. */
 .fx-fb{background:#fff;border:1px solid rgba(255,255,255,.2);border-radius:18px;overflow:hidden;box-shadow:0 30px 70px -24px rgba(0,0,0,.75);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-.fx-fb-top{display:flex;align-items:center;gap:10px;padding:12px 14px 6px}
-.fx-fb-av{width:38px;height:38px;border-radius:50%;background:var(--b);display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.fx-fb-av .fx-mark{background:none;width:auto;height:auto}
-.fx-fb-av .fx-mark svg{width:20px;height:20px}
-.fx-fb-name{font-size:.88rem;font-weight:700;color:#050505;line-height:1.2}
-.fx-fb-meta{font-size:.72rem;color:#65676B}
-.fx-fb-copy{font-size:.8rem;color:#050505;line-height:1.55;padding:6px 14px 10px;margin:0}
+
 .fx-ad{position:relative;width:100%;aspect-ratio:1/1;overflow:hidden;background:var(--b)}
 .fx-ad iframe{position:absolute;top:0;left:0;width:1080px;height:1080px;border:0;transform-origin:0 0;transform:scale(var(--fx-s,.35));pointer-events:none}
-.fx-ad.fx-ad-img{aspect-ratio:auto;background:none}.fx-ad-img img{display:block;width:100%;height:auto}
-.fx-fb-link{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 14px;background:#F0F2F5}
-.fx-fb-dom{font-size:.64rem;color:#65676B;letter-spacing:.04em}
-.fx-fb-hl{font-size:.82rem;font-weight:600;color:#050505}
-.fx-fb-cta{font-size:.76rem;font-weight:600;padding:8px 14px;border-radius:6px;background:#E4E6EB;color:#050505;white-space:nowrap}
 
 /* Step 2: the installer's landing page. */
 .fx-site{background:#E9EBEF;border:1px solid rgba(255,255,255,.22);border-radius:18px;overflow:hidden;box-shadow:0 30px 70px -24px rgba(0,0,0,.75);color:var(--ink);padding:0 6px 6px}
@@ -51,24 +36,13 @@
 .fx-dot.r{background:#FF5F57}.fx-dot.y{background:#FEBC2E}.fx-dot.g{background:#28C840}
 .fx-url{flex:1;margin-left:10px;padding:5px 12px;background:#fff;border-radius:7px;box-shadow:0 1px 2px rgba(0,0,0,.06);font-size:.68rem;color:#3E4450;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .fx-body{background:#fff;border-radius:12px;overflow:hidden}
-.fx-util{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:5px 20px;background:var(--b);color:rgba(255,255,255,.72);font-size:.56rem}
-.fx-util b{display:inline-flex;align-items:center;gap:5px;color:#fff;font-weight:600}
-.fx-util svg{width:10px;height:10px;fill:none;stroke:var(--a);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+
 .fx-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 20px;background:#fff}
 .fx-logo{display:flex;align-items:center;gap:9px;font-family:var(--fx-font);font-weight:800;letter-spacing:-.02em;font-size:.9rem;color:var(--ink)}
 .fx-nav-cta{font-size:.68rem;font-weight:700;padding:7px 13px;border-radius:8px;background:var(--a);color:var(--ai);white-space:nowrap}
 .fx-hero{display:grid;grid-template-columns:1fr 1.08fr;gap:20px;padding:26px 20px;align-items:center;
-  background:linear-gradient(90deg,var(--b) 0%,color-mix(in srgb,var(--b) 88%,transparent) 38%,color-mix(in srgb,var(--b) 35%,transparent) 68%,color-mix(in srgb,var(--b) 10%,transparent) 100%),var(--img) 70% 55%/cover no-repeat}
-.fx-rating{display:flex;align-items:center;gap:5px;font-size:.6rem;color:rgba(255,255,255,.82);margin-bottom:10px}
-.fx-rating b{color:#fff}
-.fx-g{width:14px;height:14px;border-radius:50%;background:#fff;color:#4285F4;font:800 .52rem/14px Arial,sans-serif;text-align:center}
-.fx-stars{color:#FBBC04;letter-spacing:1px}
-.fx-h{font-family:var(--fx-font);font-size:1.3rem;font-weight:800;line-height:1.05;letter-spacing:-.035em;margin:0 0 10px;color:#fff;text-wrap:balance}
-.fx-p{font-size:.72rem;color:rgba(255,255,255,.8);line-height:1.55;margin:0 0 12px}
-.fx-review{border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:9px 11px;background:rgba(255,255,255,.08);backdrop-filter:blur(6px)}
-.fx-review-q{font-size:.66rem;color:#fff;line-height:1.5;margin-bottom:5px}
-.fx-review-by{display:flex;align-items:center;gap:6px;font-size:.6rem;color:rgba(255,255,255,.72)}
-.fx-av{width:16px;height:16px;border-radius:50%;background:var(--a);color:var(--ai);display:inline-flex;align-items:center;justify-content:center;font-size:.55rem;font-weight:700}
+  background:linear-gradient(90deg,var(--b) 0%,color-mix(in srgb,var(--b) 88%,transparent) 38%,color-mix(in srgb,var(--b) 35%,transparent) 68%,color-mix(in srgb,var(--b) 10%,transparent) 100%)}
+
 .fx-survey{background:#fff;border-radius:13px;padding:15px;box-shadow:0 24px 50px -18px rgba(0,0,0,.55),0 2px 6px rgba(0,0,0,.08)}
 .fx-sv-head{display:flex;justify-content:space-between;font-size:.6rem;color:var(--mute);margin-bottom:7px}
 .fx-sv-step{color:var(--b);font-weight:700}
@@ -93,10 +67,9 @@
   .fx-col-ad{max-width:420px}
 }
 @media (max-width:560px){
-  .fx-hero{grid-template-columns:1fr;padding:22px 14px 16px;background:linear-gradient(180deg,color-mix(in srgb,var(--b) 25%,transparent) 0%,color-mix(in srgb,var(--b) 85%,transparent) 32%,var(--b) 55%),var(--img) 50% 30%/cover no-repeat}
+  .fx-hero{grid-template-columns:1fr;padding:22px 14px 16px;background:linear-gradient(180deg,color-mix(in srgb,var(--b) 25%,transparent) 0%,color-mix(in srgb,var(--b) 85%,transparent) 32%,var(--b) 55%)}
   .fx-nav{padding:10px 14px}
-  .fx-util{padding:5px 14px;justify-content:flex-end}
-  .fx-util span{display:none}
+
   .fx-trust{padding:10px 14px;justify-content:flex-start}
 }
 
@@ -109,7 +82,6 @@
 .fx-cities small{font-size:.75rem;color:#7CB9FF}
 @media (max-width:900px){.fx-cities{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:560px){.fx-cities{grid-template-columns:1fr 1fr}}
-
 
 /* Step 3 of the funnel example: the lead card, in the same section. */
 .fx-lead{margin-top:34px}
@@ -145,23 +117,17 @@
 .fx-site{background:#10131B;border-color:rgba(255,255,255,.12)}
 .fx-bar .fx-url{background:rgba(255,255,255,.07);color:rgba(255,255,255,.6);box-shadow:none}
 .fx-body{background:var(--b);color:#F4F1EA}
-.fx-util{background:rgba(0,0,0,.18);border-bottom:1px solid rgba(255,255,255,.06)}
+
 .fx-nav{background:transparent}
 .fx-logo{color:#F4F1EA;font-family:'Inter',sans-serif;font-weight:600}
-.fx-logo .fx-mark{background:rgba(255,255,255,.08)}
+
 .fx-nav-cta{border-radius:100px;background:#F4F1EA;color:var(--b)}
 
 .fx-hero{position:relative;isolation:isolate;overflow:hidden;
   background:radial-gradient(60% 55% at 30% 18%,var(--glow),transparent 70%),linear-gradient(180deg,var(--b) 0%,color-mix(in srgb,var(--b) 88%,#fff 6%) 100%)}
-.fx-hero::before{content:'';position:absolute;left:0;right:0;bottom:0;height:62%;z-index:-2;background:var(--img) 60% 40%/cover no-repeat;
-  -webkit-mask:linear-gradient(180deg,transparent,#000 70%);mask:linear-gradient(180deg,transparent,#000 70%);filter:saturate(.8) brightness(.5)}
 .fx-hero::after{content:'';position:absolute;left:-10%;right:-10%;bottom:-6%;height:58%;z-index:-1;
   background:radial-gradient(50% 60% at 55% 100%,color-mix(in srgb,var(--hz) 70%,transparent),color-mix(in srgb,var(--hz) 18%,transparent) 50%,transparent 78%);filter:blur(4px)}
-.fx-h{font-family:'Inter',sans-serif;font-weight:500;letter-spacing:-.035em;line-height:1.04}
-.fx-h em{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;font-size:1.16em;letter-spacing:-.005em;color:var(--a2)}
-.fx-p{color:rgba(244,241,234,.72)}
-.fx-rating{display:inline-flex;padding:4px 10px 4px 5px;border-radius:100px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)}
-.fx-review{border-radius:12px;background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.13);backdrop-filter:blur(8px)}
+
 .fx-survey{border-radius:16px;box-shadow:0 26px 60px -18px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.5)}
 .fx-go{border-radius:100px;background:linear-gradient(180deg,var(--a2),var(--a));box-shadow:0 8px 20px -8px color-mix(in srgb,var(--a) 70%,transparent)}
 .fx-trust{background:rgba(0,0,0,.2);color:rgba(244,241,234,.7);border-top:1px solid rgba(255,255,255,.06)}
