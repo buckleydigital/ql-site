@@ -1083,40 +1083,6 @@ section.hero-section{background:var(--void);border-top:none;padding:0}
 <link rel="stylesheet" href="/examples.css">
 <link rel="stylesheet" href="/footer.css">
 <link rel="stylesheet" href="/funnel-demo.css">
-<style id="wireframe">
-/* How It Works: bare-bones layouts showing where the client's own creative goes */
-.wf{--wf-acc:#4797FF;--wf-ink:#16181D;--wf-mute:#6B7180;--wf-line:#C9CDD6}
-.wf-ad{position:relative;max-width:330px;margin:40px auto 0;background:#fff;border-radius:10px;padding:12px;box-shadow:0 1px 2px rgba(0,0,0,.2),0 24px 50px -20px rgba(0,0,0,.6);font-family:var(--body)}
-.wf-tag{position:absolute;top:-28px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:.62rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--sky)}
-.wf-head{display:flex;align-items:center;gap:10px;margin-bottom:10px}
-.wf-av{width:36px;height:36px;border-radius:50%;flex-shrink:0;border:1.5px dashed #C9CDD6;display:inline-flex;align-items:center;justify-content:center;font-size:.5rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#6B7180;background:#F6F7F9}
-.wf-av.sm{width:26px;height:26px;font-size:.42rem}
-.wf-name{font-size:.8rem;font-weight:600;color:#16181D}
-.wf-meta{font-size:.62rem;color:#6B7180;letter-spacing:.02em}
-.wf-slot{display:flex;flex-direction:column;justify-content:center;gap:3px;border:1.5px dashed #C9CDD6;border-radius:8px;padding:10px 12px;background:repeating-linear-gradient(135deg,#F7F8FA 0 10px,#F1F2F5 10px 20px)}
-.wf-k{font-size:.6rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#4797FF}
-.wf-eg{font-size:.7rem;line-height:1.4;color:#6B7180}
-.wf-sub{font-size:.6rem;color:#9AA0AC}
-.wf-txt{margin-bottom:10px}
-.wf-img{aspect-ratio:1/1;align-items:center;text-align:center;padding:24px;margin:0 -12px;border-radius:0;border-left:none;border-right:none}
-.wf-img svg{width:34px;height:34px;stroke:#9AA0AC;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;margin-bottom:6px}
-.wf-img .wf-k{font-size:.7rem}
-.wf-link{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 -12px -12px;padding:10px 12px;background:#F0F2F5;border-radius:0 0 10px 10px}
-.wf-cta{flex-shrink:0;font-size:.7rem;font-weight:600;color:#16181D;background:#E2E5E9;border-radius:6px;padding:7px 12px}
-.mk-mockup.mk-light.wf-lp .mk-hero{background:#fff}
-.wf-lp .mk-hero::before,.wf-lp .mk-hero::after{display:none}
-.wf-lp .wf-name{color:#16181D}
-@media (max-width:760px){.mk-mockup.mk-light.wf-lp .mk-hero{background:#fff}}
-.wf-lp .mk-logo{display:flex;align-items:center;gap:8px}
-.wf-lp .mk-logo .wf-name{font-size:.72rem}
-.wf-lp .mk-hero-left{display:flex;flex-direction:column;gap:8px}
-.wf-lp .wf-row{padding:7px 10px}
-.wf-lp .wf-h{padding:16px 12px}
-.wf-lp .wf-h .wf-k{font-size:.7rem}
-.wf-lp .wf-rv{padding:12px}
-.wf-trust{display:flex;flex-wrap:wrap;gap:6px;padding:12px 16px 16px}
-.wf-trust span{font-size:.6rem;font-weight:600;color:#6B7180;border:1.5px dashed #C9CDD6;border-radius:100px;padding:5px 10px}
-</style>
 <style id="ad-stack">
 /* Example ads on How It Works: three Facebook-style posts stacked, one per trade tab */
 .fan{position:relative;height:620px;margin-top:34px;margin-bottom:70px}
@@ -1164,6 +1130,7 @@ section.hero-section{background:var(--void);border-top:none;padding:0}
 .fan[data-fan="reno"] .fb-av{background:#8A6A3E!important}.fan[data-fan="reno"] .fb-av .nm-ico svg{stroke:#fff!important}
 </style><link rel="stylesheet" href="/theme.css">
 <script src="/nav.js" defer></script>
+<link rel="stylesheet" href="/wireframe.css">
 </head>
 <body>
 
@@ -1328,11 +1295,11 @@ section.hero-section{background:var(--void);border-top:none;padding:0}
           </div>
           <div class="mk-body">
             <div class="mk-nav">
-              <div class="mk-logo"><span class="wf-av sm">Logo</span><span class="wf-name">Your business</span></div>
+              <div class="mk-logo wf-logo"><span class="wf-av sm">Logo</span><span class="wf-name">Your business</span></div>
               <span class="mk-nav-cta">Get my quote</span>
             </div>
             <div class="mk-hero">
-              <div class="mk-hero-left">
+              <div class="mk-hero-left wf-left">
                 <div class="wf-slot wf-row"><span class="wf-k">Your Google rating</span></div>
                 <div class="wf-slot wf-h"><span class="wf-k">Your headline</span><span class="wf-eg">The offer from your ad, carried through</span></div>
                 <div class="wf-slot wf-row"><span class="wf-k">Your photo of a real job</span></div>

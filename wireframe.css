@@ -1,0 +1,71 @@
+/* Wireframe examples: bare-bones ad and landing page layouts that show where
+   the client's own creative goes. Dark, to match the lead and SMS cards.
+   Used on the homepage (How It Works) and the trade / quote-ready pages. */
+
+/* ---------- Ad ---------- */
+.wf-ad{position:relative;max-width:330px;margin:40px auto 0;padding:12px;border-radius:12px;background:#0B0B13;border:1px solid rgba(255,255,255,.09);box-shadow:0 30px 70px -24px rgba(0,0,0,.75),inset 0 1px 0 rgba(255,255,255,.05);font-family:var(--body,'Inter',sans-serif);text-align:left;color:#F2F3F7}
+.wf-ad.wf-fill{max-width:none;margin:0}
+.wf-tag{position:absolute;top:-28px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:.62rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--sky,#7CB9FF)}
+.wf-head{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.wf-av{width:36px;height:36px;border-radius:50%;flex-shrink:0;border:1.5px dashed rgba(255,255,255,.18);display:inline-flex;align-items:center;justify-content:center;font-size:.5rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.5);background:rgba(255,255,255,.03)}
+.wf-av.sm{width:26px;height:26px;font-size:.42rem}
+.wf-name{font-size:.8rem;font-weight:600;color:#F2F3F7;letter-spacing:0}
+.wf-meta{font-size:.62rem;color:rgba(255,255,255,.45);letter-spacing:.02em}
+.wf-slot{display:flex;flex-direction:column;justify-content:center;gap:3px;border:1.5px dashed rgba(255,255,255,.16);border-radius:8px;padding:10px 12px;background:repeating-linear-gradient(135deg,rgba(255,255,255,.035) 0 10px,rgba(255,255,255,.012) 10px 20px);text-align:left}
+.wf-k{font-size:.6rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--sky,#7CB9FF)}
+.wf-eg{font-size:.7rem;line-height:1.4;color:rgba(255,255,255,.55)}
+.wf-sub{font-size:.6rem;color:rgba(255,255,255,.35)}
+.wf-txt{margin-bottom:10px}
+.wf-img{aspect-ratio:1/1;align-items:center;text-align:center;padding:24px;margin:0 -12px;border-radius:0;border-left:none;border-right:none}
+.wf-img svg{width:34px;height:34px;stroke:rgba(255,255,255,.35);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;margin-bottom:6px}
+.wf-img .wf-k{font-size:.7rem}
+.wf-link{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 -12px -12px;padding:10px 12px;background:rgba(255,255,255,.04);border-top:1px solid rgba(255,255,255,.06);border-radius:0 0 12px 12px}
+.wf-cta{flex-shrink:0;font-size:.7rem;font-weight:600;color:#F2F3F7;background:rgba(255,255,255,.08);border-radius:6px;padding:7px 12px}
+
+/* ---------- Landing page slots (shared) ---------- */
+.wf-left{display:flex;flex-direction:column;gap:8px;min-width:0}
+.wf-left .wf-row{padding:7px 10px}
+.wf-left .wf-h{padding:16px 12px}
+.wf-left .wf-h .wf-k{font-size:.7rem}
+.wf-left .wf-rv{padding:12px}
+.wf-trust{display:flex;flex-wrap:wrap;gap:6px;padding:12px 16px 16px}
+.wf-trust span{font-size:.6rem;font-weight:600;color:rgba(255,255,255,.5);border:1.5px dashed rgba(255,255,255,.16);border-radius:100px;padding:5px 10px}
+.wf-logo{display:flex;align-items:center;gap:8px}
+.wf-logo .wf-name{font-size:.72rem}
+
+/* ---------- Landing page: homepage / "what gets built" mockup (.mk-*) ---------- */
+.mk-mockup.mk-light.wf-lp{background:#0B0B13;border-color:rgba(255,255,255,.09);padding:0;--ml-acc:#4797FF;--ml-acc-soft:rgba(71,151,255,.12);--ml-acc-line:#4797FF;--ml-acc-ink:#fff;--ml-ink:#F2F3F7;--ml-mute:rgba(255,255,255,.55);--ml-line:rgba(255,255,255,.1)}
+.mk-mockup.mk-light.wf-lp .mk-bar{background:transparent;border-bottom-color:rgba(255,255,255,.07)}
+.mk-mockup.mk-light.wf-lp .mk-url{background:rgba(255,255,255,.05);color:rgba(255,255,255,.6);box-shadow:none;border-color:transparent}
+.mk-mockup.mk-light.wf-lp .mk-url::before{background:rgba(255,255,255,.45)}
+.mk-mockup.mk-light.wf-lp .mk-body,.mk-mockup.mk-light.wf-lp .mk-nav,.mk-mockup.mk-light.wf-lp .mk-hero{background:#0E0F18}
+.mk-mockup.mk-light.wf-lp .mk-body{border-radius:0}
+.mk-mockup.mk-light.wf-lp .mk-nav{border-bottom-color:rgba(255,255,255,.07)}
+.mk-mockup.mk-light.wf-lp .mk-nav-cta{background:#4797FF;color:#fff}
+.mk-mockup.mk-light.wf-lp .mk-hero::before,.mk-mockup.mk-light.wf-lp .mk-hero::after{display:none}
+.mk-mockup.mk-light.wf-lp .mk-survey{background:#151724;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 24px 50px -18px rgba(0,0,0,.7)}
+.mk-mockup.mk-light.wf-lp .mk-opt{background:rgba(255,255,255,.03);border-color:rgba(255,255,255,.1)}
+.mk-mockup.mk-light.wf-lp .mk-opt svg{stroke:rgba(255,255,255,.6)}
+.mk-mockup.mk-light.wf-lp .mk-survey-bar{background:rgba(255,255,255,.08)}
+.mk-mockup.mk-light.wf-lp .fxd-in{background:rgba(255,255,255,.04);color:#F2F3F7}
+
+/* ---------- Landing page: trade pages "feed to phone" mockup (.fx-*) ---------- */
+.fx-site.wf-fx{background:#0B0B13;border-color:rgba(255,255,255,.09);--b:#4797FF;--a:#4797FF;--a2:#7CB9FF;--ai:#fff;--soft:rgba(71,151,255,.12);--line-a:#4797FF;--hz:#4797FF;--glow:transparent;--ink:#F2F3F7;--mute:rgba(255,255,255,.55);--line:rgba(255,255,255,.1)}
+.fx-site.wf-fx .fx-url{background:rgba(255,255,255,.05);color:rgba(255,255,255,.6)}
+.fx-site.wf-fx .fx-body,.fx-site.wf-fx .fx-nav,.fx-site.wf-fx .fx-hero{background:#0E0F18;color:#F2F3F7}
+.fx-site.wf-fx .fx-nav{border-bottom:1px solid rgba(255,255,255,.07)}
+.fx-site.wf-fx .fx-hero::before,.fx-site.wf-fx .fx-hero::after{display:none}
+.fx-site.wf-fx .fx-nav-cta,.fx-site.wf-fx .fx-nav > span:last-child{background:#4797FF;color:#fff}
+.fx-site.wf-fx .fx-survey{background:#151724;color:#F2F3F7;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 24px 50px -18px rgba(0,0,0,.7)}
+.fx-site.wf-fx .fx-sv-q,.fx-site.wf-fx .fx-opt b,.fx-site.wf-fx .mk-survey-q,.fx-site.wf-fx .mk-opt-lbl{color:#F2F3F7}
+.fx-site.wf-fx .fx-sv-head,.fx-site.wf-fx .fx-opt span,.fx-site.wf-fx .fx-motive{color:rgba(255,255,255,.55)}
+.fx-site.wf-fx .fx-sv-bar{background:rgba(255,255,255,.08)}
+.fx-site.wf-fx .fx-sv-fill,.fx-site.wf-fx .fx-go{background:#4797FF;color:#fff}
+.fx-site.wf-fx .fx-opt,.fx-site.wf-fx button.fx-opt{background:rgba(255,255,255,.03);border-color:rgba(255,255,255,.1);color:#F2F3F7}
+.fx-site.wf-fx .fx-opt.on{background:rgba(71,151,255,.12);border-color:#4797FF}
+.fx-site.wf-fx .fx-opt::before{background:transparent;border-color:rgba(255,255,255,.3)}
+.fx-site.wf-fx .fx-opt.on::before{border-color:#4797FF}
+.fx-site.wf-fx .fx-sv-step{color:rgba(255,255,255,.7)}
+.fx-site.wf-fx .fx-opt svg{stroke:rgba(255,255,255,.6)}
+.fx-site.wf-fx .fxd-in{background:rgba(255,255,255,.04);color:#F2F3F7}
+@media (max-width:760px){.mk-mockup.mk-light.wf-lp .mk-hero,.fx-site.wf-fx .fx-hero{background:#0E0F18}}
