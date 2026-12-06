@@ -1083,6 +1083,40 @@ section.hero-section{background:var(--void);border-top:none;padding:0}
 <link rel="stylesheet" href="/examples.css">
 <link rel="stylesheet" href="/footer.css">
 <link rel="stylesheet" href="/funnel-demo.css">
+<style id="wireframe">
+/* How It Works: bare-bones layouts showing where the client's own creative goes */
+.wf{--wf-acc:#4797FF;--wf-ink:#16181D;--wf-mute:#6B7180;--wf-line:#C9CDD6}
+.wf-ad{position:relative;max-width:330px;margin:40px auto 0;background:#fff;border-radius:10px;padding:12px;box-shadow:0 1px 2px rgba(0,0,0,.2),0 24px 50px -20px rgba(0,0,0,.6);font-family:var(--body)}
+.wf-tag{position:absolute;top:-28px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:.62rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--sky)}
+.wf-head{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.wf-av{width:36px;height:36px;border-radius:50%;flex-shrink:0;border:1.5px dashed #C9CDD6;display:inline-flex;align-items:center;justify-content:center;font-size:.5rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#6B7180;background:#F6F7F9}
+.wf-av.sm{width:26px;height:26px;font-size:.42rem}
+.wf-name{font-size:.8rem;font-weight:600;color:#16181D}
+.wf-meta{font-size:.62rem;color:#6B7180;letter-spacing:.02em}
+.wf-slot{display:flex;flex-direction:column;justify-content:center;gap:3px;border:1.5px dashed #C9CDD6;border-radius:8px;padding:10px 12px;background:repeating-linear-gradient(135deg,#F7F8FA 0 10px,#F1F2F5 10px 20px)}
+.wf-k{font-size:.6rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#4797FF}
+.wf-eg{font-size:.7rem;line-height:1.4;color:#6B7180}
+.wf-sub{font-size:.6rem;color:#9AA0AC}
+.wf-txt{margin-bottom:10px}
+.wf-img{aspect-ratio:1/1;align-items:center;text-align:center;padding:24px;margin:0 -12px;border-radius:0;border-left:none;border-right:none}
+.wf-img svg{width:34px;height:34px;stroke:#9AA0AC;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;margin-bottom:6px}
+.wf-img .wf-k{font-size:.7rem}
+.wf-link{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 -12px -12px;padding:10px 12px;background:#F0F2F5;border-radius:0 0 10px 10px}
+.wf-cta{flex-shrink:0;font-size:.7rem;font-weight:600;color:#16181D;background:#E2E5E9;border-radius:6px;padding:7px 12px}
+.mk-mockup.mk-light.wf-lp .mk-hero{background:#fff}
+.wf-lp .mk-hero::before,.wf-lp .mk-hero::after{display:none}
+.wf-lp .wf-name{color:#16181D}
+@media (max-width:760px){.mk-mockup.mk-light.wf-lp .mk-hero{background:#fff}}
+.wf-lp .mk-logo{display:flex;align-items:center;gap:8px}
+.wf-lp .mk-logo .wf-name{font-size:.72rem}
+.wf-lp .mk-hero-left{display:flex;flex-direction:column;gap:8px}
+.wf-lp .wf-row{padding:7px 10px}
+.wf-lp .wf-h{padding:16px 12px}
+.wf-lp .wf-h .wf-k{font-size:.7rem}
+.wf-lp .wf-rv{padding:12px}
+.wf-trust{display:flex;flex-wrap:wrap;gap:6px;padding:12px 16px 16px}
+.wf-trust span{font-size:.6rem;font-weight:600;color:#6B7180;border:1.5px dashed #C9CDD6;border-radius:100px;padding:5px 10px}
+</style>
 <style id="ad-stack">
 /* Example ads on How It Works: three Facebook-style posts stacked, one per trade tab */
 .fan{position:relative;height:620px;margin-top:34px;margin-bottom:70px}
@@ -1258,285 +1292,21 @@ section.hero-section{background:var(--void);border-top:none;padding:0}
         <h3>Real paid traffic. <em>Not scraped lists.</em></h3>
         <p>A homeowner in your coverage area scrolls Facebook or Instagram and sees a real paid placement targeting your trade and service area.</p>
         <p>This is <strong>intent-driven paid traffic</strong> - not telemarketing, not directory browsing, not scraped contact lists. Real placements, real reach.</p>
+        <p>The creative is <strong>yours</strong>: your jobs, your team, your offer. We build the ad around your business, not a template.</p>
       </div>
       <div class="journey-visual">
-        <div style="position:relative">
-          <div class="fan" data-fan="solar"><div class="fb-post ml-theme fan-post st-b2" data-niche="solar">
-            <div class="mk-bar"><span class="mk-dot r"></span><span class="mk-dot y"></span><span class="mk-dot g"></span><div class="mk-url mock-app">Facebook · Sponsored post</div></div>
-            <div class="fb-head">
-              <div class="fb-av" data-f="mark"><span class="nm-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"/></svg></span></div>
-              <div><div class="fb-name" data-f="brand">Sydney Solar Co.</div><div class="fb-meta">Sponsored · <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c2 2.2 2 10.8 0 13M8 1.5c-2 2.2-2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></div></div>
-              <div class="fb-more">···<span class="fb-x">✕</span></div>
-            </div>
-            <p class="fb-copy" data-f="adCopy">Already have solar but still paying for power at night? A battery stores what your panels make during the day.</p>
-            <div class="fb-see">See more</div>
-            <div class="ad-img-wrap"><img src="/ads/ex/solar-split.jpg" alt="Example ad" loading="lazy" decoding="async"></div>
-            <div class="fb-link">
-              <div><div class="fb-dom" data-f="domUp">EXAMPLE.ONLINE</div><div class="fb-hl" data-f="adHl">Get a free battery quote</div></div>
-              <span class="fb-cta">Get quote</span>
-            </div>
-            <div class="fb-rx"><span class="fb-rx-ic"><i class="lk"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M2 7h2.5v7H2zM5.5 14V7.2L8.3 2.3c.3-.5 1-.6 1.4-.2.3.3.4.7.3 1.1L9.4 6H13c.9 0 1.5.8 1.3 1.7l-1.1 5c-.1.7-.8 1.3-1.5 1.3z"/></svg></i><i class="hr"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M8 14s-5.5-3.3-5.5-7.2C2.5 4.7 4 3.2 5.8 3.2c1 0 1.7.5 2.2 1.2.5-.7 1.2-1.2 2.2-1.2 1.8 0 3.3 1.5 3.3 3.6C13.5 10.7 8 14 8 14z"/></svg></i></span>18<span class="fb-rx-c">4 comments</span></div><div class="fb-acts"><span><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0l4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8a2 2 0 0 1-2 1.7H7"/></svg>Like</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.4A8.5 8.5 0 1 1 21 12z"/></svg>Comment</span><span><svg viewBox="0 0 24 24"><path d="M14 4l7 7-7 7M21 11H10a7 7 0 0 0-7 7v2"/></svg>Share</span></div>
-          </div><div class="fb-post ml-theme fan-post st-f" data-niche="solar">
-            <div class="mk-bar"><span class="mk-dot r"></span><span class="mk-dot y"></span><span class="mk-dot g"></span><div class="mk-url mock-app">Facebook · Sponsored post</div></div>
-            <div class="fb-head">
-              <div class="fb-av" data-f="mark"><span class="nm-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"/></svg></span></div>
-              <div><div class="fb-name" data-f="brand">Sydney Solar Co.</div><div class="fb-meta">Sponsored · <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c2 2.2 2 10.8 0 13M8 1.5c-2 2.2-2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></div></div>
-              <div class="fb-more">···<span class="fb-x">✕</span></div>
-            </div>
-            <p class="fb-copy" data-f="adCopy">Upgrade your home with one of the smartest solar + battery systems available today.<br><br>Whether you&rsquo;re looking to lower your power bills or futureproof your energy needs, Sigenergy delivers premium performance - harvesting power from your panels by day and storing it for whenever you need it.</p>
-            <div class="fb-see">See more</div>
-            <div class="ad-img-wrap"><img src="/ads/ex/solar-main.jpg" alt="Example ad" loading="lazy" decoding="async"></div>
-            <div class="fb-link">
-              <div><div class="fb-dom" data-f="domUp">EXAMPLE.ONLINE</div><div class="fb-hl" data-f="adHl">Get your free solar + battery quote</div></div>
-              <span class="fb-cta">Get quote</span>
-            </div>
-            <div class="fb-rx"><span class="fb-rx-ic"><i class="lk"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M2 7h2.5v7H2zM5.5 14V7.2L8.3 2.3c.3-.5 1-.6 1.4-.2.3.3.4.7.3 1.1L9.4 6H13c.9 0 1.5.8 1.3 1.7l-1.1 5c-.1.7-.8 1.3-1.5 1.3z"/></svg></i><i class="hr"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M8 14s-5.5-3.3-5.5-7.2C2.5 4.7 4 3.2 5.8 3.2c1 0 1.7.5 2.2 1.2.5-.7 1.2-1.2 2.2-1.2 1.8 0 3.3 1.5 3.3 3.6C13.5 10.7 8 14 8 14z"/></svg></i></span>32<span class="fb-rx-c">7 comments</span></div><div class="fb-acts"><span><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0l4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8a2 2 0 0 1-2 1.7H7"/></svg>Like</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.4A8.5 8.5 0 1 1 21 12z"/></svg>Comment</span><span><svg viewBox="0 0 24 24"><path d="M14 4l7 7-7 7M21 11H10a7 7 0 0 0-7 7v2"/></svg>Share</span></div>
-          </div><div class="fb-post ml-theme fan-post st-b1" data-niche="solar">
-            <div class="mk-bar"><span class="mk-dot r"></span><span class="mk-dot y"></span><span class="mk-dot g"></span><div class="mk-url mock-app">Facebook · Sponsored post</div></div>
-            <div class="fb-head">
-              <div class="fb-av" data-f="mark"><span class="nm-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"/></svg></span></div>
-              <div><div class="fb-name" data-f="brand">Sydney Solar Co.</div><div class="fb-meta">Sponsored · <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c2 2.2 2 10.8 0 13M8 1.5c-2 2.2-2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></div></div>
-              <div class="fb-more">···<span class="fb-x">✕</span></div>
-            </div>
-            <p class="fb-copy" data-f="adCopy">&ldquo;Quote was the same as the invoice, no surprises.&rdquo; Local Sydney installers, free quotes and site visits.</p>
-            <div class="fb-see">See more</div>
-            <div class="ad-img-wrap"><img src="/ads/ex/solar-review.jpg" alt="Example ad" loading="lazy" decoding="async"></div>
-            <div class="fb-link">
-              <div><div class="fb-dom" data-f="domUp">EXAMPLE.ONLINE</div><div class="fb-hl" data-f="adHl">Book a free site visit</div></div>
-              <span class="fb-cta">Get quote</span>
-            </div>
-            <div class="fb-rx"><span class="fb-rx-ic"><i class="lk"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M2 7h2.5v7H2zM5.5 14V7.2L8.3 2.3c.3-.5 1-.6 1.4-.2.3.3.4.7.3 1.1L9.4 6H13c.9 0 1.5.8 1.3 1.7l-1.1 5c-.1.7-.8 1.3-1.5 1.3z"/></svg></i><i class="hr"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M8 14s-5.5-3.3-5.5-7.2C2.5 4.7 4 3.2 5.8 3.2c1 0 1.7.5 2.2 1.2.5-.7 1.2-1.2 2.2-1.2 1.8 0 3.3 1.5 3.3 3.6C13.5 10.7 8 14 8 14z"/></svg></i></span>11<span class="fb-rx-c">2 comments</span></div><div class="fb-acts"><span><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0l4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8a2 2 0 0 1-2 1.7H7"/></svg>Like</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.4A8.5 8.5 0 1 1 21 12z"/></svg>Comment</span><span><svg viewBox="0 0 24 24"><path d="M14 4l7 7-7 7M21 11H10a7 7 0 0 0-7 7v2"/></svg>Share</span></div>
-          </div></div>
-<div class="fan" data-fan="battery" hidden><div class="fb-post ml-theme fan-post st-b2" data-niche="solar">
-            <div class="mk-bar"><span class="mk-dot r"></span><span class="mk-dot y"></span><span class="mk-dot g"></span><div class="mk-url mock-app">Facebook · Sponsored post</div></div>
-            <div class="fb-head">
-              <div class="fb-av" data-f="mark"><span class="nm-ico"><svg viewBox="0 0 24 24"><rect x="2.5" y="7" width="17" height="10" rx="2.2"/><path d="M21.5 10.5v3"/><path d="M11.8 9 9.5 12.3h3.2L10.5 15"/></svg></span></div>
-              <div><div class="fb-name" data-f="brand">Sydney Battery Co.</div><div class="fb-meta">Sponsored · <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c2 2.2 2 10.8 0 13M8 1.5c-2 2.2-2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></div></div>
-              <div class="fb-more">···<span class="fb-x">✕</span></div>
-            </div>
-            <p class="fb-copy" data-f="adCopy">Selling your solar back for a few cents, then buying power back at night? There&rsquo;s a better way.</p>
-            <div class="fb-see">See more</div>
-            <div class="ad-img-wrap"><img src="/ads/ex/battery-split.jpg" alt="Example ad" loading="lazy" decoding="async"></div>
-            <div class="fb-link">
-              <div><div class="fb-dom" data-f="domUp">EXAMPLE.ONLINE</div><div class="fb-hl" data-f="adHl">See if a battery suits you</div></div>
-              <span class="fb-cta">Get quote</span>
-            </div>
-            <div class="fb-rx"><span class="fb-rx-ic"><i class="lk"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M2 7h2.5v7H2zM5.5 14V7.2L8.3 2.3c.3-.5 1-.6 1.4-.2.3.3.4.7.3 1.1L9.4 6H13c.9 0 1.5.8 1.3 1.7l-1.1 5c-.1.7-.8 1.3-1.5 1.3z"/></svg></i><i class="hr"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M8 14s-5.5-3.3-5.5-7.2C2.5 4.7 4 3.2 5.8 3.2c1 0 1.7.5 2.2 1.2.5-.7 1.2-1.2 2.2-1.2 1.8 0 3.3 1.5 3.3 3.6C13.5 10.7 8 14 8 14z"/></svg></i></span>18<span class="fb-rx-c">4 comments</span></div><div class="fb-acts"><span><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0l4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8a2 2 0 0 1-2 1.7H7"/></svg>Like</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.4A8.5 8.5 0 1 1 21 12z"/></svg>Comment</span><span><svg viewBox="0 0 24 24"><path d="M14 4l7 7-7 7M21 11H10a7 7 0 0 0-7 7v2"/></svg>Share</span></div>
-          </div><div class="fb-post ml-theme fan-post st-f" data-niche="solar">
-            <div class="mk-bar"><span class="mk-dot r"></span><span class="mk-dot y"></span><span class="mk-dot g"></span><div class="mk-url mock-app">Facebook · Sponsored post</div></div>
-            <div class="fb-head">
-              <div class="fb-av" data-f="mark"><span class="nm-ico"><svg viewBox="0 0 24 24"><rect x="2.5" y="7" width="17" height="10" rx="2.2"/><path d="M21.5 10.5v3"/><path d="M11.8 9 9.5 12.3h3.2L10.5 15"/></svg></span></div>
-              <div><div class="fb-name" data-f="brand">Sydney Battery Co.</div><div class="fb-meta">Sponsored · <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c2 2.2 2 10.8 0 13M8 1.5c-2 2.2-2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></div></div>
-              <div class="fb-more">···<span class="fb-x">✕</span></div>
-            </div>
-            <p class="fb-copy" data-f="adCopy">Already have solar? Store your daytime power for the evening instead of selling it back for a few cents.<br><br>Free battery assessment and a fixed quote in 24 hours, installed by qualified local electricians.</p>
-            <div class="fb-see">See more</div>
-            <div class="ad-img-wrap"><img src="/ads/ex/battery-main.jpg" alt="Example ad" loading="lazy" decoding="async"></div>
-            <div class="fb-link">
-              <div><div class="fb-dom" data-f="domUp">EXAMPLE.ONLINE</div><div class="fb-hl" data-f="adHl">Get your free battery quote</div></div>
-              <span class="fb-cta">Get quote</span>
-            </div>
-            <div class="fb-rx"><span class="fb-rx-ic"><i class="lk"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M2 7h2.5v7H2zM5.5 14V7.2L8.3 2.3c.3-.5 1-.6 1.4-.2.3.3.4.7.3 1.1L9.4 6H13c.9 0 1.5.8 1.3 1.7l-1.1 5c-.1.7-.8 1.3-1.5 1.3z"/></svg></i><i class="hr"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M8 14s-5.5-3.3-5.5-7.2C2.5 4.7 4 3.2 5.8 3.2c1 0 1.7.5 2.2 1.2.5-.7 1.2-1.2 2.2-1.2 1.8 0 3.3 1.5 3.3 3.6C13.5 10.7 8 14 8 14z"/></svg></i></span>32<span class="fb-rx-c">7 comments</span></div><div class="fb-acts"><span><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0l4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8a2 2 0 0 1-2 1.7H7"/></svg>Like</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.4A8.5 8.5 0 1 1 21 12z"/></svg>Comment</span><span><svg viewBox="0 0 24 24"><path d="M14 4l7 7-7 7M21 11H10a7 7 0 0 0-7 7v2"/></svg>Share</span></div>
-          </div><div class="fb-post ml-theme fan-post st-b1" data-niche="solar">
-            <div class="mk-bar"><span class="mk-dot r"></span><span class="mk-dot y"></span><span class="mk-dot g"></span><div class="mk-url mock-app">Facebook · Sponsored post</div></div>
-            <div class="fb-head">
-              <div class="fb-av" data-f="mark"><span class="nm-ico"><svg viewBox="0 0 24 24"><rect x="2.5" y="7" width="17" height="10" rx="2.2"/><path d="M21.5 10.5v3"/><path d="M11.8 9 9.5 12.3h3.2L10.5 15"/></svg></span></div>
-              <div><div class="fb-name" data-f="brand">Sydney Battery Co.</div><div class="fb-meta">Sponsored · <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c2 2.2 2 10.8 0 13M8 1.5c-2 2.2-2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></div></div>
-              <div class="fb-more">···<span class="fb-x">✕</span></div>
-            </div>
-            <p class="fb-copy" data-f="adCopy">&ldquo;We barely touch the grid after dark now.&rdquo; Local installers, free battery assessments.</p>
-            <div class="fb-see">See more</div>
-            <div class="ad-img-wrap"><img src="/ads/ex/battery-review.jpg" alt="Example ad" loading="lazy" decoding="async"></div>
-            <div class="fb-link">
-              <div><div class="fb-dom" data-f="domUp">EXAMPLE.ONLINE</div><div class="fb-hl" data-f="adHl">Book a free assessment</div></div>
-              <span class="fb-cta">Get quote</span>
-            </div>
-            <div class="fb-rx"><span class="fb-rx-ic"><i class="lk"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M2 7h2.5v7H2zM5.5 14V7.2L8.3 2.3c.3-.5 1-.6 1.4-.2.3.3.4.7.3 1.1L9.4 6H13c.9 0 1.5.8 1.3 1.7l-1.1 5c-.1.7-.8 1.3-1.5 1.3z"/></svg></i><i class="hr"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M8 14s-5.5-3.3-5.5-7.2C2.5 4.7 4 3.2 5.8 3.2c1 0 1.7.5 2.2 1.2.5-.7 1.2-1.2 2.2-1.2 1.8 0 3.3 1.5 3.3 3.6C13.5 10.7 8 14 8 14z"/></svg></i></span>11<span class="fb-rx-c">2 comments</span></div><div class="fb-acts"><span><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0l4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8a2 2 0 0 1-2 1.7H7"/></svg>Like</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.4A8.5 8.5 0 1 1 21 12z"/></svg>Comment</span><span><svg viewBox="0 0 24 24"><path d="M14 4l7 7-7 7M21 11H10a7 7 0 0 0-7 7v2"/></svg>Share</span></div>
-          </div></div>
-<div class="fan" data-fan="roofing" hidden><div class="fb-post ml-theme fan-post st-b2" data-niche="solar">
-            <div class="mk-bar"><span class="mk-dot r"></span><span class="mk-dot y"></span><span class="mk-dot g"></span><div class="mk-url mock-app">Facebook · Sponsored post</div></div>
-            <div class="fb-head">
-              <div class="fb-av" data-f="mark"><span class="nm-ico"><svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 9.6V20h13V9.6"/><path d="M10 20v-5h4v5"/></svg></span></div>
-              <div><div class="fb-name" data-f="brand">Sydney Roofing Co.</div><div class="fb-meta">Sponsored · <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c2 2.2 2 10.8 0 13M8 1.5c-2 2.2-2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></div></div>
-              <div class="fb-more">···<span class="fb-x">✕</span></div>
-            </div>
-            <p class="fb-copy" data-f="adCopy">Storm season&rsquo;s coming. Get the roof checked before the next big downpour.</p>
-            <div class="fb-see">See more</div>
-            <div class="ad-img-wrap"><img src="/ads/ex/roofing-split.jpg" alt="Example ad" loading="lazy" decoding="async"></div>
-            <div class="fb-link">
-              <div><div class="fb-dom" data-f="domUp">EXAMPLE.ONLINE</div><div class="fb-hl" data-f="adHl">Check my roof</div></div>
-              <span class="fb-cta">Get quote</span>
-            </div>
-            <div class="fb-rx"><span class="fb-rx-ic"><i class="lk"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M2 7h2.5v7H2zM5.5 14V7.2L8.3 2.3c.3-.5 1-.6 1.4-.2.3.3.4.7.3 1.1L9.4 6H13c.9 0 1.5.8 1.3 1.7l-1.1 5c-.1.7-.8 1.3-1.5 1.3z"/></svg></i><i class="hr"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M8 14s-5.5-3.3-5.5-7.2C2.5 4.7 4 3.2 5.8 3.2c1 0 1.7.5 2.2 1.2.5-.7 1.2-1.2 2.2-1.2 1.8 0 3.3 1.5 3.3 3.6C13.5 10.7 8 14 8 14z"/></svg></i></span>18<span class="fb-rx-c">4 comments</span></div><div class="fb-acts"><span><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0l4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8a2 2 0 0 1-2 1.7H7"/></svg>Like</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.4A8.5 8.5 0 1 1 21 12z"/></svg>Comment</span><span><svg viewBox="0 0 24 24"><path d="M14 4l7 7-7 7M21 11H10a7 7 0 0 0-7 7v2"/></svg>Share</span></div>
-          </div><div class="fb-post ml-theme fan-post st-f" data-niche="solar">
-            <div class="mk-bar"><span class="mk-dot r"></span><span class="mk-dot y"></span><span class="mk-dot g"></span><div class="mk-url mock-app">Facebook · Sponsored post</div></div>
-            <div class="fb-head">
-              <div class="fb-av" data-f="mark"><span class="nm-ico"><svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 9.6V20h13V9.6"/><path d="M10 20v-5h4v5"/></svg></span></div>
-              <div><div class="fb-name" data-f="brand">Sydney Roofing Co.</div><div class="fb-meta">Sponsored · <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c2 2.2 2 10.8 0 13M8 1.5c-2 2.2-2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></div></div>
-              <div class="fb-more">···<span class="fb-x">✕</span></div>
-            </div>
-            <p class="fb-copy" data-f="adCopy">Leaking, faded or tired roof? Don&rsquo;t wait for the next big storm to find out how bad it is.<br><br>Book a free roof inspection with a licensed local roofer and get a fixed written quote within 48 hours.</p>
-            <div class="fb-see">See more</div>
-            <div class="ad-img-wrap"><img src="/ads/ex/roofing-main.jpg" alt="Example ad" loading="lazy" decoding="async"></div>
-            <div class="fb-link">
-              <div><div class="fb-dom" data-f="domUp">EXAMPLE.ONLINE</div><div class="fb-hl" data-f="adHl">Book your free roof inspection</div></div>
-              <span class="fb-cta">Get quote</span>
-            </div>
-            <div class="fb-rx"><span class="fb-rx-ic"><i class="lk"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M2 7h2.5v7H2zM5.5 14V7.2L8.3 2.3c.3-.5 1-.6 1.4-.2.3.3.4.7.3 1.1L9.4 6H13c.9 0 1.5.8 1.3 1.7l-1.1 5c-.1.7-.8 1.3-1.5 1.3z"/></svg></i><i class="hr"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M8 14s-5.5-3.3-5.5-7.2C2.5 4.7 4 3.2 5.8 3.2c1 0 1.7.5 2.2 1.2.5-.7 1.2-1.2 2.2-1.2 1.8 0 3.3 1.5 3.3 3.6C13.5 10.7 8 14 8 14z"/></svg></i></span>32<span class="fb-rx-c">7 comments</span></div><div class="fb-acts"><span><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0l4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8a2 2 0 0 1-2 1.7H7"/></svg>Like</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.4A8.5 8.5 0 1 1 21 12z"/></svg>Comment</span><span><svg viewBox="0 0 24 24"><path d="M14 4l7 7-7 7M21 11H10a7 7 0 0 0-7 7v2"/></svg>Share</span></div>
-          </div><div class="fb-post ml-theme fan-post st-b1" data-niche="solar">
-            <div class="mk-bar"><span class="mk-dot r"></span><span class="mk-dot y"></span><span class="mk-dot g"></span><div class="mk-url mock-app">Facebook · Sponsored post</div></div>
-            <div class="fb-head">
-              <div class="fb-av" data-f="mark"><span class="nm-ico"><svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 9.6V20h13V9.6"/><path d="M10 20v-5h4v5"/></svg></span></div>
-              <div><div class="fb-name" data-f="brand">Sydney Roofing Co.</div><div class="fb-meta">Sponsored · <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c2 2.2 2 10.8 0 13M8 1.5c-2 2.2-2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></div></div>
-              <div class="fb-more">···<span class="fb-x">✕</span></div>
-            </div>
-            <p class="fb-copy" data-f="adCopy">&ldquo;Sent photos of every problem before quoting.&rdquo; Local roofers, free inspections.</p>
-            <div class="fb-see">See more</div>
-            <div class="ad-img-wrap"><img src="/ads/ex/roofing-review.jpg" alt="Example ad" loading="lazy" decoding="async"></div>
-            <div class="fb-link">
-              <div><div class="fb-dom" data-f="domUp">EXAMPLE.ONLINE</div><div class="fb-hl" data-f="adHl">Get your roof checked</div></div>
-              <span class="fb-cta">Get quote</span>
-            </div>
-            <div class="fb-rx"><span class="fb-rx-ic"><i class="lk"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M2 7h2.5v7H2zM5.5 14V7.2L8.3 2.3c.3-.5 1-.6 1.4-.2.3.3.4.7.3 1.1L9.4 6H13c.9 0 1.5.8 1.3 1.7l-1.1 5c-.1.7-.8 1.3-1.5 1.3z"/></svg></i><i class="hr"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M8 14s-5.5-3.3-5.5-7.2C2.5 4.7 4 3.2 5.8 3.2c1 0 1.7.5 2.2 1.2.5-.7 1.2-1.2 2.2-1.2 1.8 0 3.3 1.5 3.3 3.6C13.5 10.7 8 14 8 14z"/></svg></i></span>11<span class="fb-rx-c">2 comments</span></div><div class="fb-acts"><span><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0l4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8a2 2 0 0 1-2 1.7H7"/></svg>Like</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.4A8.5 8.5 0 1 1 21 12z"/></svg>Comment</span><span><svg viewBox="0 0 24 24"><path d="M14 4l7 7-7 7M21 11H10a7 7 0 0 0-7 7v2"/></svg>Share</span></div>
-          </div></div>
-<div class="fan" data-fan="hvac" hidden><div class="fb-post ml-theme fan-post st-b2" data-niche="solar">
-            <div class="mk-bar"><span class="mk-dot r"></span><span class="mk-dot y"></span><span class="mk-dot g"></span><div class="mk-url mock-app">Facebook · Sponsored post</div></div>
-            <div class="fb-head">
-              <div class="fb-av" data-f="mark"><span class="nm-ico"><svg viewBox="0 0 24 24"><path d="M12 2v20M3.3 7l17.4 10M20.7 7 3.3 17"/><path d="m9.5 4.5 2.5 2.5 2.5-2.5M9.5 19.5l2.5-2.5 2.5 2.5"/></svg></span></div>
-              <div><div class="fb-name" data-f="brand">Sydney Air Co.</div><div class="fb-meta">Sponsored · <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c2 2.2 2 10.8 0 13M8 1.5c-2 2.2-2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></div></div>
-              <div class="fb-more">···<span class="fb-x">✕</span></div>
-            </div>
-            <p class="fb-copy" data-f="adCopy">Old system struggling? Find out what a modern, quieter one would cost.</p>
-            <div class="fb-see">See more</div>
-            <div class="ad-img-wrap"><img src="/ads/ex/hvac-split.jpg" alt="Example ad" loading="lazy" decoding="async"></div>
-            <div class="fb-link">
-              <div><div class="fb-dom" data-f="domUp">EXAMPLE.ONLINE</div><div class="fb-hl" data-f="adHl">Get an air con quote</div></div>
-              <span class="fb-cta">Get quote</span>
-            </div>
-            <div class="fb-rx"><span class="fb-rx-ic"><i class="lk"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M2 7h2.5v7H2zM5.5 14V7.2L8.3 2.3c.3-.5 1-.6 1.4-.2.3.3.4.7.3 1.1L9.4 6H13c.9 0 1.5.8 1.3 1.7l-1.1 5c-.1.7-.8 1.3-1.5 1.3z"/></svg></i><i class="hr"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M8 14s-5.5-3.3-5.5-7.2C2.5 4.7 4 3.2 5.8 3.2c1 0 1.7.5 2.2 1.2.5-.7 1.2-1.2 2.2-1.2 1.8 0 3.3 1.5 3.3 3.6C13.5 10.7 8 14 8 14z"/></svg></i></span>18<span class="fb-rx-c">4 comments</span></div><div class="fb-acts"><span><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0l4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8a2 2 0 0 1-2 1.7H7"/></svg>Like</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.4A8.5 8.5 0 1 1 21 12z"/></svg>Comment</span><span><svg viewBox="0 0 24 24"><path d="M14 4l7 7-7 7M21 11H10a7 7 0 0 0-7 7v2"/></svg>Share</span></div>
-          </div><div class="fb-post ml-theme fan-post st-f" data-niche="solar">
-            <div class="mk-bar"><span class="mk-dot r"></span><span class="mk-dot y"></span><span class="mk-dot g"></span><div class="mk-url mock-app">Facebook · Sponsored post</div></div>
-            <div class="fb-head">
-              <div class="fb-av" data-f="mark"><span class="nm-ico"><svg viewBox="0 0 24 24"><path d="M12 2v20M3.3 7l17.4 10M20.7 7 3.3 17"/><path d="m9.5 4.5 2.5 2.5 2.5-2.5M9.5 19.5l2.5-2.5 2.5 2.5"/></svg></span></div>
-              <div><div class="fb-name" data-f="brand">Sydney Air Co.</div><div class="fb-meta">Sponsored · <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c2 2.2 2 10.8 0 13M8 1.5c-2 2.2-2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></div></div>
-              <div class="fb-more">···<span class="fb-x">✕</span></div>
-            </div>
-            <p class="fb-copy" data-f="adCopy">Beat the heat this summer. Ducted and split systems from Daikin, sized properly for your home.<br><br>Installed by licensed local technicians, with a fixed quote in writing within 24 hours.</p>
-            <div class="fb-see">See more</div>
-            <div class="ad-img-wrap"><img src="/ads/ex/hvac-main.jpg" alt="Example ad" loading="lazy" decoding="async"></div>
-            <div class="fb-link">
-              <div><div class="fb-dom" data-f="domUp">EXAMPLE.ONLINE</div><div class="fb-hl" data-f="adHl">Get your free air conditioning quote</div></div>
-              <span class="fb-cta">Get quote</span>
-            </div>
-            <div class="fb-rx"><span class="fb-rx-ic"><i class="lk"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M2 7h2.5v7H2zM5.5 14V7.2L8.3 2.3c.3-.5 1-.6 1.4-.2.3.3.4.7.3 1.1L9.4 6H13c.9 0 1.5.8 1.3 1.7l-1.1 5c-.1.7-.8 1.3-1.5 1.3z"/></svg></i><i class="hr"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M8 14s-5.5-3.3-5.5-7.2C2.5 4.7 4 3.2 5.8 3.2c1 0 1.7.5 2.2 1.2.5-.7 1.2-1.2 2.2-1.2 1.8 0 3.3 1.5 3.3 3.6C13.5 10.7 8 14 8 14z"/></svg></i></span>32<span class="fb-rx-c">7 comments</span></div><div class="fb-acts"><span><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0l4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8a2 2 0 0 1-2 1.7H7"/></svg>Like</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.4A8.5 8.5 0 1 1 21 12z"/></svg>Comment</span><span><svg viewBox="0 0 24 24"><path d="M14 4l7 7-7 7M21 11H10a7 7 0 0 0-7 7v2"/></svg>Share</span></div>
-          </div><div class="fb-post ml-theme fan-post st-b1" data-niche="solar">
-            <div class="mk-bar"><span class="mk-dot r"></span><span class="mk-dot y"></span><span class="mk-dot g"></span><div class="mk-url mock-app">Facebook · Sponsored post</div></div>
-            <div class="fb-head">
-              <div class="fb-av" data-f="mark"><span class="nm-ico"><svg viewBox="0 0 24 24"><path d="M12 2v20M3.3 7l17.4 10M20.7 7 3.3 17"/><path d="m9.5 4.5 2.5 2.5 2.5-2.5M9.5 19.5l2.5-2.5 2.5 2.5"/></svg></span></div>
-              <div><div class="fb-name" data-f="brand">Sydney Air Co.</div><div class="fb-meta">Sponsored · <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c2 2.2 2 10.8 0 13M8 1.5c-2 2.2-2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></div></div>
-              <div class="fb-more">···<span class="fb-x">✕</span></div>
-            </div>
-            <p class="fb-copy" data-f="adCopy">&ldquo;Installed in a day and every room is cool now.&rdquo; Local installers, free measure and quote.</p>
-            <div class="fb-see">See more</div>
-            <div class="ad-img-wrap"><img src="/ads/ex/hvac-review.jpg" alt="Example ad" loading="lazy" decoding="async"></div>
-            <div class="fb-link">
-              <div><div class="fb-dom" data-f="domUp">EXAMPLE.ONLINE</div><div class="fb-hl" data-f="adHl">Book a free measure</div></div>
-              <span class="fb-cta">Get quote</span>
-            </div>
-            <div class="fb-rx"><span class="fb-rx-ic"><i class="lk"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M2 7h2.5v7H2zM5.5 14V7.2L8.3 2.3c.3-.5 1-.6 1.4-.2.3.3.4.7.3 1.1L9.4 6H13c.9 0 1.5.8 1.3 1.7l-1.1 5c-.1.7-.8 1.3-1.5 1.3z"/></svg></i><i class="hr"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M8 14s-5.5-3.3-5.5-7.2C2.5 4.7 4 3.2 5.8 3.2c1 0 1.7.5 2.2 1.2.5-.7 1.2-1.2 2.2-1.2 1.8 0 3.3 1.5 3.3 3.6C13.5 10.7 8 14 8 14z"/></svg></i></span>11<span class="fb-rx-c">2 comments</span></div><div class="fb-acts"><span><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0l4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8a2 2 0 0 1-2 1.7H7"/></svg>Like</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.4A8.5 8.5 0 1 1 21 12z"/></svg>Comment</span><span><svg viewBox="0 0 24 24"><path d="M14 4l7 7-7 7M21 11H10a7 7 0 0 0-7 7v2"/></svg>Share</span></div>
-          </div></div>
-<div class="fan" data-fan="kitchen" hidden><div class="fb-post ml-theme fan-post st-b2" data-niche="solar">
-            <div class="mk-bar"><span class="mk-dot r"></span><span class="mk-dot y"></span><span class="mk-dot g"></span><div class="mk-url mock-app">Facebook · Sponsored post</div></div>
-            <div class="fb-head">
-              <div class="fb-av" data-f="mark"><span class="nm-ico"><svg viewBox="0 0 24 24"><rect x="3" y="12" width="18" height="9" rx="1.5"/><path d="M3 15h18"/><path d="M7 12V9a5 5 0 0 1 10 0v3"/><path d="M12 4V2.5"/></svg></span></div>
-              <div><div class="fb-name" data-f="brand">Sydney Kitchens Co.</div><div class="fb-meta">Sponsored · <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c2 2.2 2 10.8 0 13M8 1.5c-2 2.2-2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></div></div>
-              <div class="fb-more">···<span class="fb-x">✕</span></div>
-            </div>
-            <p class="fb-copy" data-f="adCopy">Thinking about a new kitchen next year? See what it would cost now.</p>
-            <div class="fb-see">See more</div>
-            <div class="ad-img-wrap"><img src="/ads/ex/kitchen-split.jpg" alt="Example ad" loading="lazy" decoding="async"></div>
-            <div class="fb-link">
-              <div><div class="fb-dom" data-f="domUp">EXAMPLE.ONLINE</div><div class="fb-hl" data-f="adHl">See what it would cost</div></div>
-              <span class="fb-cta">Get quote</span>
-            </div>
-            <div class="fb-rx"><span class="fb-rx-ic"><i class="lk"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M2 7h2.5v7H2zM5.5 14V7.2L8.3 2.3c.3-.5 1-.6 1.4-.2.3.3.4.7.3 1.1L9.4 6H13c.9 0 1.5.8 1.3 1.7l-1.1 5c-.1.7-.8 1.3-1.5 1.3z"/></svg></i><i class="hr"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M8 14s-5.5-3.3-5.5-7.2C2.5 4.7 4 3.2 5.8 3.2c1 0 1.7.5 2.2 1.2.5-.7 1.2-1.2 2.2-1.2 1.8 0 3.3 1.5 3.3 3.6C13.5 10.7 8 14 8 14z"/></svg></i></span>18<span class="fb-rx-c">4 comments</span></div><div class="fb-acts"><span><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0l4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8a2 2 0 0 1-2 1.7H7"/></svg>Like</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.4A8.5 8.5 0 1 1 21 12z"/></svg>Comment</span><span><svg viewBox="0 0 24 24"><path d="M14 4l7 7-7 7M21 11H10a7 7 0 0 0-7 7v2"/></svg>Share</span></div>
-          </div><div class="fb-post ml-theme fan-post st-f" data-niche="solar">
-            <div class="mk-bar"><span class="mk-dot r"></span><span class="mk-dot y"></span><span class="mk-dot g"></span><div class="mk-url mock-app">Facebook · Sponsored post</div></div>
-            <div class="fb-head">
-              <div class="fb-av" data-f="mark"><span class="nm-ico"><svg viewBox="0 0 24 24"><rect x="3" y="12" width="18" height="9" rx="1.5"/><path d="M3 15h18"/><path d="M7 12V9a5 5 0 0 1 10 0v3"/><path d="M12 4V2.5"/></svg></span></div>
-              <div><div class="fb-name" data-f="brand">Sydney Kitchens Co.</div><div class="fb-meta">Sponsored · <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c2 2.2 2 10.8 0 13M8 1.5c-2 2.2-2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></div></div>
-              <div class="fb-more">···<span class="fb-x">✕</span></div>
-            </div>
-            <p class="fb-copy" data-f="adCopy">A kitchen designed around how you actually cook. Cabinetry, stone benchtops and appliances, built by one local team.<br><br>Book a free design consult and get a fixed-price quote, in writing.</p>
-            <div class="fb-see">See more</div>
-            <div class="ad-img-wrap"><img src="/ads/ex/kitchen-main.jpg" alt="Example ad" loading="lazy" decoding="async"></div>
-            <div class="fb-link">
-              <div><div class="fb-dom" data-f="domUp">EXAMPLE.ONLINE</div><div class="fb-hl" data-f="adHl">Book your free design consult</div></div>
-              <span class="fb-cta">Get quote</span>
-            </div>
-            <div class="fb-rx"><span class="fb-rx-ic"><i class="lk"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M2 7h2.5v7H2zM5.5 14V7.2L8.3 2.3c.3-.5 1-.6 1.4-.2.3.3.4.7.3 1.1L9.4 6H13c.9 0 1.5.8 1.3 1.7l-1.1 5c-.1.7-.8 1.3-1.5 1.3z"/></svg></i><i class="hr"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M8 14s-5.5-3.3-5.5-7.2C2.5 4.7 4 3.2 5.8 3.2c1 0 1.7.5 2.2 1.2.5-.7 1.2-1.2 2.2-1.2 1.8 0 3.3 1.5 3.3 3.6C13.5 10.7 8 14 8 14z"/></svg></i></span>32<span class="fb-rx-c">7 comments</span></div><div class="fb-acts"><span><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0l4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8a2 2 0 0 1-2 1.7H7"/></svg>Like</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.4A8.5 8.5 0 1 1 21 12z"/></svg>Comment</span><span><svg viewBox="0 0 24 24"><path d="M14 4l7 7-7 7M21 11H10a7 7 0 0 0-7 7v2"/></svg>Share</span></div>
-          </div><div class="fb-post ml-theme fan-post st-b1" data-niche="solar">
-            <div class="mk-bar"><span class="mk-dot r"></span><span class="mk-dot y"></span><span class="mk-dot g"></span><div class="mk-url mock-app">Facebook · Sponsored post</div></div>
-            <div class="fb-head">
-              <div class="fb-av" data-f="mark"><span class="nm-ico"><svg viewBox="0 0 24 24"><rect x="3" y="12" width="18" height="9" rx="1.5"/><path d="M3 15h18"/><path d="M7 12V9a5 5 0 0 1 10 0v3"/><path d="M12 4V2.5"/></svg></span></div>
-              <div><div class="fb-name" data-f="brand">Sydney Kitchens Co.</div><div class="fb-meta">Sponsored · <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c2 2.2 2 10.8 0 13M8 1.5c-2 2.2-2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></div></div>
-              <div class="fb-more">···<span class="fb-x">✕</span></div>
-            </div>
-            <p class="fb-copy" data-f="adCopy">&ldquo;Came in on budget and on time.&rdquo; Local kitchen builders, free design consults.</p>
-            <div class="fb-see">See more</div>
-            <div class="ad-img-wrap"><img src="/ads/ex/kitchen-review.jpg" alt="Example ad" loading="lazy" decoding="async"></div>
-            <div class="fb-link">
-              <div><div class="fb-dom" data-f="domUp">EXAMPLE.ONLINE</div><div class="fb-hl" data-f="adHl">Get a kitchen quote</div></div>
-              <span class="fb-cta">Get quote</span>
-            </div>
-            <div class="fb-rx"><span class="fb-rx-ic"><i class="lk"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M2 7h2.5v7H2zM5.5 14V7.2L8.3 2.3c.3-.5 1-.6 1.4-.2.3.3.4.7.3 1.1L9.4 6H13c.9 0 1.5.8 1.3 1.7l-1.1 5c-.1.7-.8 1.3-1.5 1.3z"/></svg></i><i class="hr"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M8 14s-5.5-3.3-5.5-7.2C2.5 4.7 4 3.2 5.8 3.2c1 0 1.7.5 2.2 1.2.5-.7 1.2-1.2 2.2-1.2 1.8 0 3.3 1.5 3.3 3.6C13.5 10.7 8 14 8 14z"/></svg></i></span>11<span class="fb-rx-c">2 comments</span></div><div class="fb-acts"><span><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0l4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8a2 2 0 0 1-2 1.7H7"/></svg>Like</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.4A8.5 8.5 0 1 1 21 12z"/></svg>Comment</span><span><svg viewBox="0 0 24 24"><path d="M14 4l7 7-7 7M21 11H10a7 7 0 0 0-7 7v2"/></svg>Share</span></div>
-          </div></div>
-<div class="fan" data-fan="reno" hidden><div class="fb-post ml-theme fan-post st-b2" data-niche="solar">
-            <div class="mk-bar"><span class="mk-dot r"></span><span class="mk-dot y"></span><span class="mk-dot g"></span><div class="mk-url mock-app">Facebook · Sponsored post</div></div>
-            <div class="fb-head">
-              <div class="fb-av" data-f="mark"><span class="nm-ico"><svg viewBox="0 0 24 24"><path d="M4 21V8a4 4 0 0 1 4-4h1a4 4 0 0 1 4 4"/><path d="M9.5 8h7"/><path d="M11 12v1.2M14 12v1.2M17 12v1.2M12.5 15.5v1.2M15.5 15.5v1.2"/></svg></span></div>
-              <div><div class="fb-name" data-f="brand">Sydney Bathrooms Co.</div><div class="fb-meta">Sponsored · <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c2 2.2 2 10.8 0 13M8 1.5c-2 2.2-2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></div></div>
-              <div class="fb-more">···<span class="fb-x">✕</span></div>
-            </div>
-            <p class="fb-copy" data-f="adCopy">Ensuite, main bathroom or laundry. Find out what it would cost.</p>
-            <div class="fb-see">See more</div>
-            <div class="ad-img-wrap"><img src="/ads/ex/bathroom-split.jpg" alt="Example ad" loading="lazy" decoding="async"></div>
-            <div class="fb-link">
-              <div><div class="fb-dom" data-f="domUp">EXAMPLE.ONLINE</div><div class="fb-hl" data-f="adHl">See what it would cost</div></div>
-              <span class="fb-cta">Get quote</span>
-            </div>
-            <div class="fb-rx"><span class="fb-rx-ic"><i class="lk"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M2 7h2.5v7H2zM5.5 14V7.2L8.3 2.3c.3-.5 1-.6 1.4-.2.3.3.4.7.3 1.1L9.4 6H13c.9 0 1.5.8 1.3 1.7l-1.1 5c-.1.7-.8 1.3-1.5 1.3z"/></svg></i><i class="hr"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M8 14s-5.5-3.3-5.5-7.2C2.5 4.7 4 3.2 5.8 3.2c1 0 1.7.5 2.2 1.2.5-.7 1.2-1.2 2.2-1.2 1.8 0 3.3 1.5 3.3 3.6C13.5 10.7 8 14 8 14z"/></svg></i></span>18<span class="fb-rx-c">4 comments</span></div><div class="fb-acts"><span><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0l4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8a2 2 0 0 1-2 1.7H7"/></svg>Like</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.4A8.5 8.5 0 1 1 21 12z"/></svg>Comment</span><span><svg viewBox="0 0 24 24"><path d="M14 4l7 7-7 7M21 11H10a7 7 0 0 0-7 7v2"/></svg>Share</span></div>
-          </div><div class="fb-post ml-theme fan-post st-f" data-niche="solar">
-            <div class="mk-bar"><span class="mk-dot r"></span><span class="mk-dot y"></span><span class="mk-dot g"></span><div class="mk-url mock-app">Facebook · Sponsored post</div></div>
-            <div class="fb-head">
-              <div class="fb-av" data-f="mark"><span class="nm-ico"><svg viewBox="0 0 24 24"><path d="M4 21V8a4 4 0 0 1 4-4h1a4 4 0 0 1 4 4"/><path d="M9.5 8h7"/><path d="M11 12v1.2M14 12v1.2M17 12v1.2M12.5 15.5v1.2M15.5 15.5v1.2"/></svg></span></div>
-              <div><div class="fb-name" data-f="brand">Sydney Bathrooms Co.</div><div class="fb-meta">Sponsored · <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c2 2.2 2 10.8 0 13M8 1.5c-2 2.2-2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></div></div>
-              <div class="fb-more">···<span class="fb-x">✕</span></div>
-            </div>
-            <p class="fb-copy" data-f="adCopy">Your new bathroom, done in weeks, not months. One local team handles the strip-out, waterproofing, tiling and fit-off.<br><br>Book a free design consult and get a fixed-price quote, in writing.</p>
-            <div class="fb-see">See more</div>
-            <div class="ad-img-wrap"><img src="/ads/ex/bathroom-main.jpg" alt="Example ad" loading="lazy" decoding="async"></div>
-            <div class="fb-link">
-              <div><div class="fb-dom" data-f="domUp">EXAMPLE.ONLINE</div><div class="fb-hl" data-f="adHl">Book your free design consult</div></div>
-              <span class="fb-cta">Get quote</span>
-            </div>
-            <div class="fb-rx"><span class="fb-rx-ic"><i class="lk"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M2 7h2.5v7H2zM5.5 14V7.2L8.3 2.3c.3-.5 1-.6 1.4-.2.3.3.4.7.3 1.1L9.4 6H13c.9 0 1.5.8 1.3 1.7l-1.1 5c-.1.7-.8 1.3-1.5 1.3z"/></svg></i><i class="hr"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M8 14s-5.5-3.3-5.5-7.2C2.5 4.7 4 3.2 5.8 3.2c1 0 1.7.5 2.2 1.2.5-.7 1.2-1.2 2.2-1.2 1.8 0 3.3 1.5 3.3 3.6C13.5 10.7 8 14 8 14z"/></svg></i></span>32<span class="fb-rx-c">7 comments</span></div><div class="fb-acts"><span><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0l4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8a2 2 0 0 1-2 1.7H7"/></svg>Like</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.4A8.5 8.5 0 1 1 21 12z"/></svg>Comment</span><span><svg viewBox="0 0 24 24"><path d="M14 4l7 7-7 7M21 11H10a7 7 0 0 0-7 7v2"/></svg>Share</span></div>
-          </div><div class="fb-post ml-theme fan-post st-b1" data-niche="solar">
-            <div class="mk-bar"><span class="mk-dot r"></span><span class="mk-dot y"></span><span class="mk-dot g"></span><div class="mk-url mock-app">Facebook · Sponsored post</div></div>
-            <div class="fb-head">
-              <div class="fb-av" data-f="mark"><span class="nm-ico"><svg viewBox="0 0 24 24"><path d="M4 21V8a4 4 0 0 1 4-4h1a4 4 0 0 1 4 4"/><path d="M9.5 8h7"/><path d="M11 12v1.2M14 12v1.2M17 12v1.2M12.5 15.5v1.2M15.5 15.5v1.2"/></svg></span></div>
-              <div><div class="fb-name" data-f="brand">Sydney Bathrooms Co.</div><div class="fb-meta">Sponsored · <svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M1.5 8h13M8 1.5c2 2.2 2 10.8 0 13M8 1.5c-2 2.2-2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg></div></div>
-              <div class="fb-more">···<span class="fb-x">✕</span></div>
-            </div>
-            <p class="fb-copy" data-f="adCopy">&ldquo;Finished in three weeks like they said.&rdquo; Local renovators, free design consults.</p>
-            <div class="fb-see">See more</div>
-            <div class="ad-img-wrap"><img src="/ads/ex/bathroom-review.jpg" alt="Example ad" loading="lazy" decoding="async"></div>
-            <div class="fb-link">
-              <div><div class="fb-dom" data-f="domUp">EXAMPLE.ONLINE</div><div class="fb-hl" data-f="adHl">Get a bathroom quote</div></div>
-              <span class="fb-cta">Get quote</span>
-            </div>
-            <div class="fb-rx"><span class="fb-rx-ic"><i class="lk"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M2 7h2.5v7H2zM5.5 14V7.2L8.3 2.3c.3-.5 1-.6 1.4-.2.3.3.4.7.3 1.1L9.4 6H13c.9 0 1.5.8 1.3 1.7l-1.1 5c-.1.7-.8 1.3-1.5 1.3z"/></svg></i><i class="hr"><svg viewBox="0 0 16 16" width="10" height="10"><path fill="#fff" d="M8 14s-5.5-3.3-5.5-7.2C2.5 4.7 4 3.2 5.8 3.2c1 0 1.7.5 2.2 1.2.5-.7 1.2-1.2 2.2-1.2 1.8 0 3.3 1.5 3.3 3.6C13.5 10.7 8 14 8 14z"/></svg></i></span>11<span class="fb-rx-c">2 comments</span></div><div class="fb-acts"><span><svg viewBox="0 0 24 24"><path d="M7 10v11H3V10h4zm0 0l4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8a2 2 0 0 1-2 1.7H7"/></svg>Like</span><span><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.4A8.5 8.5 0 1 1 21 12z"/></svg>Comment</span><span><svg viewBox="0 0 24 24"><path d="M14 4l7 7-7 7M21 11H10a7 7 0 0 0-7 7v2"/></svg>Share</span></div>
-          </div></div>
+        <div class="wf wf-ad" aria-label="Ad layout: your creative goes here">
+          <div class="wf-tag">Facebook / Instagram ad</div>
+          <div class="wf-head">
+            <span class="wf-av">Logo</span>
+            <div><div class="wf-name">Your business name</div><div class="wf-meta">Sponsored</div></div>
+          </div>
+          <div class="wf-slot wf-txt"><span class="wf-k">Your offer</span><span class="wf-eg" data-n="wfOffer">e.g. free battery assessment, fixed quote in 24 hours</span></div>
+          <div class="wf-slot wf-img"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></svg><span class="wf-k">Your ad creative</span><span class="wf-eg" data-n="wfImg">Photos of your installs on local roofs</span><span class="wf-sub">Image or video</span></div>
+          <div class="wf-link">
+            <div><div class="wf-meta">YOURDOMAIN.COM.AU</div><div class="wf-name">Your headline</div></div>
+            <span class="wf-cta">Get quote</span>
+          </div>
         </div>
       </div>
     </div>
@@ -1551,27 +1321,22 @@ section.hero-section{background:var(--void);border-top:none;padding:0}
         <div class="own-tag"><svg viewBox="0 0 24 24"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><polyline points="13 2 13 9 20 9"/></svg>High intent, self-qualified prospects only</div>
       </div>
       <div class="journey-visual">
-        <div class="mk-mockup mk-light ml-theme" data-niche="solar">
+        <div class="mk-mockup mk-light wf-lp">
           <div class="mk-bar">
             <span class="mk-dot r"></span><span class="mk-dot y"></span><span class="mk-dot g"></span>
-            <div class="mk-url" data-n="url">example.online / get-a-quote</div>
+            <div class="mk-url">yourdomain.com.au / get-a-quote</div>
           </div>
           <div class="mk-body">
-            <div class="ml-util"><span>Family owned &middot; Sydney since 2011</span><span class="ml-util-ph"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>(02) 5550 1234</span></div>
             <div class="mk-nav">
-              <div class="mk-logo"><span class="ml-mark" data-n="mark"><span class="nm-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"/></svg></span></span><span data-n="brand">Sydney Solar Co.</span></div>
-              <div class="mk-nav-links" data-n="navLinks"><span>Systems</span><span>Finance</span><span>Reviews</span></div>
+              <div class="mk-logo"><span class="wf-av sm">Logo</span><span class="wf-name">Your business</span></div>
               <span class="mk-nav-cta">Get my quote</span>
             </div>
             <div class="mk-hero">
               <div class="mk-hero-left">
-                <div class="ml-rating"><span class="ml-g">G</span><span class="ml-stars">★★★★★</span><b>4.9</b> from 212 Google reviews</div>
-                <div class="mk-h5" data-n="h">Cut your power bill, <em>for good.</em></div>
-                <div class="mk-p" data-n="p">Tell us about your home and get a fixed quote with your exact payback, in writing, within 24 hours. No call centre.</div>
-                <div class="ml-review">
-                  <div class="ml-review-q" data-n="reviewQ">“Install was done in a day. Our bill went from $780 to $95 a quarter.”</div>
-                  <div class="ml-review-by" data-n="reviewBy"><span class="ml-av">S</span>Sarah, Penrith <span class="ml-stars">★★★★★</span></div>
-                </div>
+                <div class="wf-slot wf-row"><span class="wf-k">Your Google rating</span></div>
+                <div class="wf-slot wf-h"><span class="wf-k">Your headline</span><span class="wf-eg">The offer from your ad, carried through</span></div>
+                <div class="wf-slot wf-row"><span class="wf-k">Your photo of a real job</span></div>
+                <div class="wf-slot wf-rv"><span class="wf-k">A review from your customers</span><span class="wf-eg">Pulled from your Google profile</span></div>
               </div>
               <div class="mk-survey" data-demo="solar">
                 <div class="mk-survey-head"><span class="mk-survey-step">Question 3 of 5</span><span>← Back</span></div>
@@ -1587,13 +1352,8 @@ section.hero-section{background:var(--void);border-top:none;padding:0}
                 <div class="ml-motive">2 questions left · your savings estimate is next</div>
               </div>
             </div>
-            <div class="mk-trust" data-n="trust">
-              <span class="mk-trust-item">Licensed and insured</span>
-              <span class="mk-trust-item">25-year panel warranty</span>
-              <span class="mk-trust-item">No obligation, takes 90 seconds</span>
-            </div>
+            <div class="wf-trust"><span>Your licence</span><span>Your warranty</span><span>Your service area</span></div>
           </div>
-        </div>
         </div>
       </div>
     </div>
@@ -1973,6 +1733,7 @@ scaleAdIframe();
   const by=(l,n)=>'<span class="ml-av">'+l+'</span>'+n+' <span class="ml-stars">★★★★★</span>';
   const N={
     battery:{
+      wfImg:'Your battery installs, your crew, your van',wfOffer:'e.g. free battery sizing and rebate check',
       mark:ico('<rect x="2.5" y="7" width="17" height="10" rx="2.2"/><path d="M21.5 10.5v3"/><path d="M11.8 9 9.5 12.3h3.2L10.5 15"/>'),
       brand:'Sydney Battery Co.',dom:'example.online',img:'battery-ad-img.jpg',ad:'battery',
       adCopy:'Already have solar? Store your daytime power for the evening instead of selling it back for a few cents.<br><br>Free battery assessment and a fixed quote in 24 hours, installed by qualified local electricians.',
@@ -1985,6 +1746,7 @@ scaleAdIframe();
       sms:sms(['Hi Chris, thanks for your enquiry about adding a battery to your solar. Are you free for a quick call this afternoon to go over sizing and rebates?','Yep, anytime after 3 is good','Great, we\'ll call you after 3pm today']),
       booked:'Callback booked for after 3pm today'},
     roofing:{
+      wfImg:'Before and after shots of your roofs',wfOffer:'e.g. free roof inspection with photos',
       mark:ico('<path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 9.6V20h13V9.6"/><path d="M10 20v-5h4v5"/>'),
       brand:'Sydney Roofing Co.',dom:'example.online',img:'roofing-ad-img.jpg',ad:'roofing',
       adCopy:'Leaking, faded or tired roof? Don\'t wait for the next big storm to find out how bad it is.<br><br>Book a free roof inspection with a licensed local roofer and get a fixed written quote within 48 hours.',
@@ -1997,6 +1759,7 @@ scaleAdIframe();
       sms:sms(['Hi Steve, thanks for your enquiry about your roof. Would tomorrow morning suit for a free inspection?','Tomorrow 9am works','Done, we\'ll see you at 9am tomorrow']),
       booked:'Free roof inspection booked for 9am tomorrow'},
     hvac:{
+      wfImg:'Your techs on the job, your finished installs',wfOffer:'e.g. fixed ducted quote within 24 hours',
       mark:ico('<path d="M12 2v20M3.3 7l17.4 10M20.7 7 3.3 17"/><path d="m9.5 4.5 2.5 2.5 2.5-2.5M9.5 19.5l2.5-2.5 2.5 2.5"/>'),
       brand:'Sydney Air Co.',dom:'example.online',img:'hvac-ad-img.jpg',ad:'hvac',
       adCopy:'Beat the heat this summer. Ducted and split systems from Daikin, sized properly for your home.<br><br>Installed by licensed local technicians, with a fixed quote in writing within 24 hours.',
@@ -2009,6 +1772,7 @@ scaleAdIframe();
       sms:sms(['Hi Lisa, thanks for your enquiry about ducted air con. Can we give you a quick call today to talk through zones and sizing?','Sure, anytime after 5','Perfect, we\'ll call you after 5pm']),
       booked:'Callback booked for after 5pm today'},
     reno:{
+      wfImg:'Your finished bathrooms',wfOffer:'e.g. free design consult, fixed-price quote',
       mark:ico('<path d="M4 21V8a4 4 0 0 1 4-4h1a4 4 0 0 1 4 4"/><path d="M9.5 8h7"/><path d="M11 12v1.2M14 12v1.2M17 12v1.2M12.5 15.5v1.2M15.5 15.5v1.2"/>'),
       brand:'Sydney Bathrooms Co.',dom:'example.online',img:'renovation-ad-img.jpg',ad:'renovation',
       adCopy:'Your new bathroom, done in weeks, not months. One local team handles the strip-out, waterproofing, tiling and fit-off.<br><br>Book a free design consult and get a fixed-price quote, in writing.',
@@ -2021,6 +1785,7 @@ scaleAdIframe();
       sms:sms(['Hi Rachel, thanks for your enquiry about your bathroom. Would Saturday morning suit for a free design consult at your place?','Saturday 10am would be great','Locked in, see you Saturday at 10am']),
       booked:'Design consult booked for Saturday 10am'},
     kitchen:{
+      wfImg:'Your finished kitchens',wfOffer:'e.g. free design consult, fixed-price quote',
       mark:ico('<rect x="3" y="12" width="18" height="9" rx="1.5"/><path d="M3 15h18"/><path d="M7 12V9a5 5 0 0 1 10 0v3"/><path d="M12 4V2.5"/>'),
       brand:'Sydney Kitchens Co.',dom:'example.online',img:'kitchen-au.png',ad:'kitchen',
       adCopy:'A kitchen designed around how you actually cook. Cabinetry, stone benchtops and appliances, built by one local team.<br><br>Book a free design consult and get a fixed-price quote, in writing.',
@@ -2034,12 +1799,12 @@ scaleAdIframe();
       booked:'Design consult booked for Saturday 9am'}
   };
   const els=k=>sec.querySelectorAll('[data-n="'+k+'"]');
-  const html=['mark','brand','adCopy','adHl','navLinks','h','p','reviewQ','reviewBy','trust','ini','lead','loc','call','fields','sms','booked'];
+  const html=['wfImg','wfOffer','mark','brand','adCopy','adHl','navLinks','h','p','reviewQ','reviewBy','trust','ini','lead','loc','call','fields','sms','booked'];
   const mock=sec.querySelector('.mk-mockup.mk-light');
   // Capture the solar version from the static HTML so switching back restores it.
   const solar={dom:'example.online',ad:'solar',img:null};
   html.forEach(k=>{const e=els(k)[0];if(e)solar[k]=e.innerHTML});
-  solar.markFb=solar.markLogo=els('mark')[0].innerHTML;
+  const m0=els('mark')[0];if(m0)solar.markFb=solar.markLogo=m0.innerHTML;
   N.solar=solar;
   let cur='solar',timer;
   function apply(d){
@@ -2061,7 +1826,6 @@ scaleAdIframe();
     timer=setTimeout(()=>{apply(N[k]);scaleAdIframe();requestAnimationFrame(()=>sec.classList.remove('niche-swapping'))},220);
   }
   // Warm the hero photos so the swap does not flash.
-  Object.values(N).forEach(d=>{if(d.img){const i=new Image();i.src='/'+d.img}});
   sw.addEventListener('click',e=>{const b=e.target.closest('.niche-tab');if(b)go(b.dataset.niche,b)});
   sw.addEventListener('keydown',e=>{
     if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;
