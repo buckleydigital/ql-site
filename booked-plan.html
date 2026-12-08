@@ -116,6 +116,7 @@ h2 em{font-style:normal;color:#7d7d7d}
 
 /* PAY */
 .pay{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:44px}
+.pay .card:last-child:nth-child(odd){grid-column:1/-1}
 .pay .card{padding:26px 26px;display:flex;gap:18px;align-items:flex-start}
 .pay .ic{flex:none;width:42px;height:42px;border-radius:12px;background:var(--bdim);border:1px solid rgba(71,151,255,.3);display:flex;align-items:center;justify-content:center}
 .pay .ic svg{width:20px;height:20px;stroke:var(--sky);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
@@ -239,7 +240,6 @@ h2 em{font-style:normal;color:#7d7d7d}
     <div class="pay" style="text-align:left">
       <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div><div><h3>One-off setup</h3><p>We build your ads, funnel and booking setup once. This is the fee the guarantee covers.</p></div></div>
       <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></svg></div><div><h3>Pay per booked onsite quote</h3><p>You're charged only when the setter books an onsite quote, automatically to your card on file.</p></div></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></div><div><h3>No-shows credited</h3><p>No-shows and unqualified bookings are credited back, so you only pay for real onsite quotes.</p></div></div>
       <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><div><h3>Ad spend goes straight to Meta</h3><p>You pay Meta directly for your ads (minimum $50/day). We never mark up your ad spend.</p></div></div>
       <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></svg></div><div><h3>No lock-in</h3><p>Stay because it works, not because a contract says so.</p></div></div>
       <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div><h3>Your accounts, your data</h3><p>The ads run in your own ad account and the leads are yours. If you leave, you keep everything.</p></div></div>
@@ -309,7 +309,7 @@ h2 em{font-style:normal;color:#7d7d7d}
     <div class="faq" style="text-align:left">
       <details class="card"><summary>Is the setter actually a real person?</summary><p>Yes. A real Aussie setter calls every lead, not an AI voice or a robot dialler. They call within minutes of the enquiry, qualify the homeowner and book the onsite quote into your calendar.</p></details>
       <details class="card"><summary>What if you book fewer than 10 quotes in 30 days?</summary><p>We refund your setup fee. You still pay for the onsite quotes that were booked, because those are real appointments you got to quote.</p></details>
-      <details class="card"><summary>What counts as a booked onsite quote?</summary><p>A homeowner in your service area with a confirmed time in your calendar for you to quote on site. If they don't show, or turn out not to be qualified, the booking is credited back.</p></details>
+      <details class="card"><summary>What counts as a booked onsite quote?</summary><p>A homeowner in your service area with a confirmed time in your calendar for you to quote on site.</p></details>
       <details class="card"><summary>Is there a retainer or monthly fee?</summary><p>No. After the one-off setup there's no retainer or management fee. You pay per booked onsite quote, plus your ad spend, which goes directly to Meta.</p></details>
       <details class="card"><summary>Who owns the ad account and the leads?</summary><p>You do. The ads run in your own ad account and the leads and data are yours. There's no lock-in, and if you stop, you keep everything.</p></details>
       <details class="card"><summary>How fast can we start?</summary><p>Book a call and we'll check your trade and service area are a fit, then walk you through setup. Your 30 days start once your ads are live.</p></details>
