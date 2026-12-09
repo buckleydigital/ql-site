@@ -110,6 +110,13 @@ select{cursor:pointer;appearance:none;background-image:url("data:image/svg+xml,%
 .fit-opts .goal-box{padding:11px 14px;text-align:center}
 .fit-note{font-size:.86rem;color:var(--muted);margin-top:14px;line-height:1.5;display:none}
 .fit-note.on{display:block}
+.fit-big{gap:12px}
+.fit-big .goal-box{padding:20px 14px}
+.fit-big .goal-vol{font-size:1.1rem}
+.dq{display:none;text-align:center;padding:12px 4px 6px}
+.dq.on{display:block}
+.dq p{color:var(--muted);line-height:1.6;margin:0 0 22px}
+#gsCard.dq-on .gs-step,#gsCard.dq-on .wz-progress{display:none}
 .goal-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 @media(max-width:480px){.goal-grid{grid-template-columns:1fr}}
 .goal-opt{position:relative;cursor:pointer}
@@ -233,40 +240,63 @@ input.invalid,select.invalid{border-color:rgba(248,113,113,.55)}
         <div class="wz-err"></div>
       </div>
 
-      <!-- 2. Fit check -->
+      <!-- Fit question 1 of 4 -->
       <div class="gs-step" data-title="Quick fit check">
-        <div class="gs-q">Is it a fit?</div>
         <div class="fit-q" data-q="Do you have capacity to quote at least 10-20 new jobs in the next 30 days?">
-          <div class="fit-t">Do you have capacity to quote at least 10-20 new jobs in the next 30 days?</div>
-          <div class="fit-opts">
+          <div class="gs-q">Do you have capacity to quote at least 10-20 new jobs in the next 30 days?</div>
+          <div class="fit-opts fit-big">
             <label class="goal-opt"><input type="radio" name="fit_capacity" value="Yes"><div class="goal-box"><div class="goal-vol">Yes</div></div></label>
             <label class="goal-opt"><input type="radio" name="fit_capacity" value="No"><div class="goal-box"><div class="goal-vol">No</div></div></label>
           </div>
         </div>
+        <div class="wz-nav"><button type="button" class="wz-back" onclick="gsGo(-1)">&larr; Back</button><span></span></div>
+        <div class="wz-err"></div>
+      </div>
+
+      <!-- Fit question 2 of 4 -->
+      <div class="gs-step" data-title="Quick fit check">
         <div class="fit-q" data-q="This is not pay per lead. Are you OK paying an upfront setup fee and funding your ads directly with Meta?">
-          <div class="fit-t">This is not pay per lead. Are you OK paying an upfront setup fee and funding your ads directly with Meta?</div>
-          <div class="fit-opts">
+          <div class="gs-q">This is not pay per lead. Are you OK paying an upfront setup fee and funding your ads directly with Meta?</div>
+          <div class="fit-opts fit-big">
             <label class="goal-opt"><input type="radio" name="fit_pricing" value="Yes"><div class="goal-box"><div class="goal-vol">Yes</div></div></label>
             <label class="goal-opt"><input type="radio" name="fit_pricing" value="No"><div class="goal-box"><div class="goal-vol">No</div></div></label>
           </div>
         </div>
+        <div class="wz-nav"><button type="button" class="wz-back" onclick="gsGo(-1)">&larr; Back</button><span></span></div>
+        <div class="wz-err"></div>
+      </div>
+
+      <!-- Fit question 3 of 4 -->
+      <div class="gs-step" data-title="Quick fit check">
         <div class="fit-q" data-q="Can you call new leads back the same day to book the quote?">
-          <div class="fit-t">Can you call new leads back the same day to book the quote?</div>
-          <div class="fit-opts">
+          <div class="gs-q">Can you call new leads back the same day to book the quote?</div>
+          <div class="fit-opts fit-big">
             <label class="goal-opt"><input type="radio" name="fit_callback" value="Yes"><div class="goal-box"><div class="goal-vol">Yes</div></div></label>
             <label class="goal-opt"><input type="radio" name="fit_callback" value="No"><div class="goal-box"><div class="goal-vol">No</div></div></label>
           </div>
         </div>
+        <div class="wz-nav"><button type="button" class="wz-back" onclick="gsGo(-1)">&larr; Back</button><span></span></div>
+        <div class="wz-err"></div>
+      </div>
+
+      <!-- Fit question 4 of 4 -->
+      <div class="gs-step" data-title="Quick fit check">
         <div class="fit-q" data-q="Do you service at least a 50km radius?">
-          <div class="fit-t">Do you service at least a 50km radius?</div>
-          <div class="fit-opts">
+          <div class="gs-q">Do you service at least a 50km radius?</div>
+          <div class="fit-opts fit-big">
             <label class="goal-opt"><input type="radio" name="fit_radius" value="Yes"><div class="goal-box"><div class="goal-vol">Yes</div></div></label>
             <label class="goal-opt"><input type="radio" name="fit_radius" value="No"><div class="goal-box"><div class="goal-vol">No</div></div></label>
           </div>
         </div>
-        <p class="fit-note" id="fitNote">Thanks for being upfront. Based on your answers, we're not the right fit right now, so we can't take this further.</p>
-        <div class="wz-nav"><button type="button" class="wz-back" onclick="gsGo(-1)">&larr; Back</button><button type="button" class="wz-next" onclick="gsGo(1)">Continue &rarr;</button></div>
+        <div class="wz-nav"><button type="button" class="wz-back" onclick="gsGo(-1)">&larr; Back</button><span></span></div>
         <div class="wz-err"></div>
+      </div>
+
+      <!-- Not a fit: shown instead of the steps when any answer is No. Nothing is sent. -->
+      <div class="dq" id="dqView">
+        <div class="gs-q">Thanks for being upfront.</div>
+        <p>Based on that answer, we're not the right fit right now, so we can't take this further.</p>
+        <button type="button" class="wz-back" onclick="dqBack()">&larr; Change my answer</button>
       </div>
 
       <!-- 3. Who -->
@@ -509,14 +539,17 @@ function gsShow(i,scroll){
 function gsCheck(i){
   var f=fields();
   if(i===0&&!f.trade)return 'Pick your trade to continue.';
-  if(i===1&&!fitDone())return 'Answer all four questions to continue.';
-  if(i===1&&fitFailed())return 'We can only continue if every answer is Yes.';
-  if(i===2){if(!f.name)return 'Add your name to continue.';if(!f.company)return 'Add your company name to continue.';}
-  if(i===3){
+  if(i>=1&&i<=4){var a=fitAnswers()[i-1].a;if(!a)return 'Pick Yes or No to continue.';if(a==='No')return 'We can only continue if every answer is Yes.';}
+  if(i===5){if(!f.name)return 'Add your name to continue.';if(!f.company)return 'Add your company name to continue.';}
+  if(i===6){
     if(!phoneOk(f.phone)){markField('phone','phoneErr',false);return 'Add a valid Australian phone number.';}
     if(!emailOk(f.email)){markField('email','emailErr',false);return 'Add a valid email address.';}
   }
   return '';
+}
+function dqBack(){
+  document.getElementById('gsCard').classList.remove('dq-on');document.getElementById('dqView').classList.remove('on');
+  gsShow(GS.i);
 }
 function gsGo(d){
   if(d>0){var m=gsCheck(GS.i);if(m){GS.steps[GS.i].querySelector('.wz-err').textContent=m;return;}}
@@ -526,9 +559,11 @@ document.querySelectorAll('input[name="tradePick"]').forEach(function(r){
   r.addEventListener('change',function(){document.getElementById('trade').value=r.value;refreshSubmit();setTimeout(function(){gsGo(1);},180);});
 });
 document.querySelectorAll('.fit-q input').forEach(function(r){
-  r.addEventListener('change',function(){
-    document.getElementById('fitNote').classList.toggle('on',fitFailed());
+  r.addEventListener('click',function(){
     refreshSubmit();
+    // One question at a time: Yes moves on, No ends the quiz.
+    if(r.value==='Yes')setTimeout(function(){gsGo(1);},180);
+    else setTimeout(function(){document.getElementById('gsCard').classList.add('dq-on');document.getElementById('dqView').classList.add('on');},180);
   });
 });
 // Enter on a typed step = Continue.
