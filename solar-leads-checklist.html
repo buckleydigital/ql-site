@@ -184,7 +184,6 @@ body.hov #curR{width:54px;height:54px;border-color:rgba(71,151,255,.7)}
 <link rel="stylesheet" href="/blog/blog.css">
 <link rel="stylesheet" href="/footer.css">
 <style>
-/* The checklist: numbered cards, one point each. */
 .ck{list-style:none;counter-reset:ck;margin:40px 0 0;padding:0;display:grid;gap:14px;max-width:760px}
 .ck li{counter-increment:ck;position:relative;background:var(--bg-card);border:1px solid var(--border-mid);border-radius:14px;padding:24px 26px 22px 84px}
 .ck li::before{content:counter(ck);position:absolute;left:24px;top:22px;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-weight:600;font-size:1.05rem;color:#fff;background:linear-gradient(180deg,#6FADFF,#2F82F0);box-shadow:0 0 0 4px rgba(71,151,255,.12)}
@@ -350,7 +349,6 @@ body.hov #curR{width:54px;height:54px;border-color:rgba(71,151,255,.7)}
     });
 </script>
 <script>
-// PARTICLES
 (function(){
 const W=()=>window.innerWidth,H=()=>window.innerHeight;
 const canvas=document.getElementById('particles');
@@ -363,7 +361,6 @@ function animP(){ctx.clearRect(0,0,W(),H());pts.forEach(p=>{p.update();p.draw()}
 animP();
 })();
 
-// CURSOR
 (function(){
 const cur=document.getElementById('cur'),curR=document.getElementById('curR'),aura=document.getElementById('aura');
 let mx=0,my=0,rx=0,ry=0;
@@ -375,13 +372,11 @@ document.querySelectorAll('a,button').forEach(el=>{
 });
 })();
 
-// SCROLL PROGRESS
 (function(){
 const sp=document.getElementById('scrollProg');
 window.addEventListener('scroll',()=>{const d=document.documentElement;sp.style.transform='scaleX('+(d.scrollTop/(d.scrollHeight-d.clientHeight))+')'},{passive:true});
 })();
 
-// REVEAL
 (function(){
 const rvEls=document.querySelectorAll('.rv');
 const ro=new IntersectionObserver(ents=>{ents.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}})},{threshold:.1});

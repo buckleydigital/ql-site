@@ -62,7 +62,6 @@ a{color:inherit}
 #aura{position:fixed;width:600px;height:600px;border-radius:50%;pointer-events:none;z-index:0;left:50%;top:0;
   background:radial-gradient(circle,rgba(71,151,255,.05) 0%,transparent 65%);transform:translate(-50%,-30%)}
 
-/* HEADER */
 .site-header{position:fixed;top:0;left:0;right:0;z-index:200;padding:0 5%;
   background:rgba(4,4,10,.6);border-bottom:1px solid transparent;
   transition:background .4s,border-color .4s,backdrop-filter .4s;backdrop-filter:blur(20px)}
@@ -84,7 +83,6 @@ a{color:inherit}
 .mob-menu a{padding:14px 0;font-size:1rem;color:var(--off);text-decoration:none;border-bottom:1px solid var(--border)}
 .mob-cta-dark{background:linear-gradient(180deg,#6FADFF 0%,#4797FF 46%,#2F82F0 100%) !important;color:#fff !important;padding:15px 0 !important;font-weight:600;border-radius:100px;text-align:center;margin-top:12px;border-bottom:none !important;border:1px solid rgba(255,255,255,.16) !important;box-shadow:inset 0 1px 0 rgba(255,255,255,.38),0 6px 18px rgba(71,151,255,.30)}
 
-/* SHELL */
 .wrap{position:relative;z-index:3;max-width:640px;margin:0 auto;padding:130px 24px 80px}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.7rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--blue);margin-bottom:16px}
 .eyebrow::before{content:'';width:22px;height:1px;background:var(--blue)}
@@ -93,7 +91,6 @@ h1 em{font-style:normal;background:linear-gradient(90deg,var(--mist),var(--blue)
 
 .lead{font-size:1rem;color:var(--muted);line-height:1.7;max-width:520px;margin-bottom:8px}
 
-/* FORM */
 .card{margin-top:34px;background:var(--surf);border:1px solid var(--border);border-radius:20px;padding:30px 28px}
 .fld{margin-bottom:22px}
 .fld-label{display:block;font-size:.78rem;font-weight:600;letter-spacing:.02em;color:var(--off);margin-bottom:10px}
@@ -110,7 +107,6 @@ select{cursor:pointer;appearance:none;background-image:url("data:image/svg+xml,%
 .goal-opt:hover .goal-box{border-color:var(--bmid)}
 .goal-opt input:checked + .goal-box{border-color:var(--blue);background:var(--bdim)}
 .goal-vol{font-family:var(--display);font-size:1rem;font-weight:500;color:var(--white)}
-/* Trade picker: icon cards, 3 across (2 on phones) */
 .trade-grid{grid-template-columns:repeat(3,1fr)}
 .trade-grid .goal-box{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;padding:16px 10px 14px;transition:border-color .15s,background .15s,transform .15s}
 .trade-grid .goal-opt:hover .goal-box{transform:translateY(-2px)}
@@ -144,16 +140,13 @@ select{cursor:pointer;appearance:none;background-image:url("data:image/svg+xml,%
 input.invalid,select.invalid{border-color:rgba(248,113,113,.55)}
 .callback-hint.todo{color:var(--off)}
 
-/* SUCCESS */
 .success{display:none;text-align:center;padding:40px 20px}
 .success .badge{display:inline-flex;align-items:center;gap:8px;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green);background:rgba(52,211,153,.1);border:1px solid rgba(52,211,153,.3);border-radius:100px;padding:6px 14px;margin-bottom:20px}
 .success h2{font-family:var(--display);font-size:2rem;font-weight:600;margin-bottom:12px}
 .success p{color:var(--muted);line-height:1.7;max-width:420px;margin:0 auto}
 
-/* FOOTER */
 @media(max-width:900px){.nav-links{display:none}.mob-btn{display:flex}}
 
-/* Step-by-step survey (same feel as /buy-leads) */
 .wz-progress{margin-bottom:26px}
 .wz-meta{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:10px}
 .wz-meta #wzLabel{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);font-weight:700}
@@ -358,14 +351,12 @@ input.invalid,select.invalid{border-color:rgba(248,113,113,.55)}
 </footer>
 
 <script>
-// Header scroll + mobile menu
 var hdr=document.getElementById('siteHeader');
 window.addEventListener('scroll',function(){hdr.classList.toggle('sc',window.scrollY>20)});
 var mobBtn=document.getElementById('mobBtn'),mobMenu=document.getElementById('mobMenu');
 if(mobBtn&&mobMenu){mobBtn.addEventListener('click',function(){mobMenu.classList.toggle('open')});
   mobMenu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){mobMenu.classList.remove('open')})});}
 
-// Cloudflare Turnstile (same site key as the rest of the site)
 var turnstileToken='',turnstileRendered=false;
 function renderTurnstile(){
   if(turnstileRendered||typeof turnstile==='undefined')return;
@@ -393,21 +384,16 @@ function fields(){
 }
 var EMAIL_RE=/^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/;
 function emailOk(v){return EMAIL_RE.test(v);}
-// Australian number: mobile, landline, 1300/1800 or 13xxxx. Deliberately
-// permissive - blocking a real enquiry costs far more than accepting a typo.
 function phoneOk(v){
   var d=v.replace(/[\s()\-.]/g,'').replace(/^\+?61/,'0');
   return /^0[2-478]\d{8}$/.test(d)||/^1[38]00\d{6}$/.test(d)||/^13\d{4}$/.test(d);
 }
-// Core contact details required for BOTH actions.
 function coreValid(){
   var f=fields();
   return !!(f.trade&&f.name&&f.company&&emailOk(f.email)&&phoneOk(f.phone)&&f.area);
 }
-// Callback also needs a goal + Turnstile on top of the core details.
 function callbackValid(){return coreValid()&&!!fields().goalEl&&!!turnstileToken;}
 
-// Tell people what is still outstanding instead of leaving a dead button.
 function missingBits(){
   var f=fields(),m=[];
   if(!f.trade)m.push('your trade');
@@ -438,7 +424,6 @@ function refreshSubmit(){
     hint.classList.add('todo');
   }
 }
-// Inline errors appear on blur only, so nobody is told they are wrong mid-type.
 function markField(id,errId,valid){
   var el=document.getElementById(id),err=document.getElementById(errId);
   if(!el||!err)return;
@@ -466,10 +451,6 @@ document.querySelectorAll('#formView select,#formView input').forEach(function(e
 });
 refreshSubmit();
 
-// ── Step-by-step survey ──
-// One question at a time. Picking a trade or a lead volume moves on by itself;
-// the typed steps check themselves before Continue. Everything still submits
-// through submitGetStarted() below, unchanged.
 var GS={steps:[].slice.call(document.querySelectorAll('.gs-step')),i:0};
 function gsShow(i,scroll){
   GS.i=i;
@@ -505,11 +486,9 @@ document.querySelectorAll('input[name="tradePick"]').forEach(function(r){
 document.querySelectorAll('input[name="goal"]').forEach(function(r){
   r.addEventListener('change',function(){setTimeout(function(){gsGo(1);},180);});
 });
-// Enter on a typed step = Continue.
 ['name','company','phone','email'].forEach(function(id){
   document.getElementById(id).addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();gsGo(1);}});
 });
-// ?trade=HVAC (from a trade page's "Get in touch") picks it and starts on step 2.
 (function(){
   var start=0;
   try{var t=new URLSearchParams(location.search).get('trade');
@@ -538,10 +517,6 @@ function basePayload(){
   };
 }
 
-// ── Suburb search (required) ──
-// Suggests Australian suburbs/postcodes as they type (Esri geocoder, same as the
-// onboarding forms). Whatever is in the box is sent, picked or not, and if the
-// lookup is unreachable the field is simply a plain text box.
 (function(){
   var GEO='https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/suggest';
   var input=document.getElementById('area'),box=document.getElementById('areaSugg');
@@ -580,21 +555,6 @@ function basePayload(){
   input.addEventListener('blur',function(){items=[];render();});
 })();
 
-// ── Request a callback ──
-// Goes to TWO places:
-//
-//   1. callback-request on ql-hq, which puts the enquiry straight onto ql-mc's
-//      Sales Pipeline as a New Lead and emails contact@. This is the half a rep
-//      actually works from, and until now this page never reached it - it only
-//      ever posted to Make, so nothing a visitor submitted here appeared on the
-//      board.
-//   2. The Make webhook, kept so anything already wired downstream of it keeps
-//      working. Delete the second fetch once you are happy the board is getting
-//      them.
-//
-// The pipeline call is awaited and decides success, because that is the one that
-// matters; Make is fire-and-forget so a problem there cannot stop a real enquiry
-// being accepted.
 var PIPELINE_URL='https://wjadekgptkstfdootuol.supabase.co/functions/v1/callback-request';
 var WEBHOOK='https://hook.eu2.make.com/yshzuyu34mjslnmrufh3krwrcyyl8my8';
 async function submitGetStarted(){
@@ -604,8 +564,6 @@ async function submitGetStarted(){
   var base=basePayload();
   var payload=Object.assign({},base,{request_type:'callback',callback_window:'business hours (AEST)',turnstile_token:turnstileToken});
   try{
-    // callback-request wants a single `name`, plus the trade and the volume goal
-    // so the card a rep opens already says what they asked for.
     var res=await fetch(PIPELINE_URL,{
       method:'POST',
       headers:{'Content-Type':'application/json'},
@@ -629,7 +587,6 @@ async function submitGetStarted(){
     document.getElementById('successView').style.display='block';
     window.scrollTo(0,0);
   }catch(e){
-    // A security-check token works once; get a fresh one for the retry.
     turnstileToken='';try{if(window.turnstile)turnstile.reset('#turnstile-container');}catch(_){}
     err.textContent='Something went wrong sending your request. Please try again, or email contact@quoteleads.com.au.';
     err.style.display='block';btn.disabled=false;btn.textContent='Request a callback';
