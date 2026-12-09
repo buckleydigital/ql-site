@@ -71,7 +71,6 @@ body::before{content:'';position:fixed;inset:0;
   transform-origin:left center;transform:scaleX(0);
   background:linear-gradient(90deg,var(--blue),var(--sky))}
 
-/* HEADER */
 .site-header{position:fixed;top:0;left:0;right:0;z-index:200;padding:0 5%;
   background:rgba(4,4,10,0);border-bottom:1px solid transparent;
   transition:background .4s,border-color .4s,backdrop-filter .4s}
@@ -99,7 +98,6 @@ body::before{content:'';position:fixed;inset:0;
 .mob-cta-dark{background:linear-gradient(180deg,#6FADFF 0%,#4797FF 46%,#2F82F0 100%) !important;color:#fff !important;padding:15px 0 !important;font-weight:600;border-radius:100px;text-align:center;margin-top:12px;border-bottom:none !important;border:1px solid rgba(255,255,255,.16) !important;box-shadow:inset 0 1px 0 rgba(255,255,255,.38),0 6px 18px rgba(71,151,255,.30)}
 .mob-cta-dark:hover{filter:brightness(1.06);color:#fff !important}
 
-/* HERO */
 .page-hero{position:relative;z-index:3;padding:140px 5% 60px;text-align:center;background:var(--void)}
 .page-hero.buy-hero{padding:120px 5% 36px}
 .page-hero-inner{max-width:720px;margin:0 auto;position:relative;z-index:3}
@@ -141,17 +139,14 @@ body::before{content:'';position:fixed;inset:0;
 .btn-mag svg{width:14px;height:14px;transition:transform .2s}
 .btn-mag:hover svg{transform:translateX(4px)}
 
-/* APP LAYOUT */
 .app-section{background:var(--surf);padding:80px 5%;position:relative;z-index:3;border-top:1px solid var(--border)}
 .app-layout{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1fr 310px;gap:48px;align-items:start}
 
-/* CANCELLED BANNER */
 .cancelled-banner{background:rgba(255,180,60,.08);border:1px solid rgba(255,180,60,.25);
   border-radius:12px;padding:16px 20px;margin-bottom:24px;
   display:flex;align-items:flex-start;gap:12px;font-size:.85rem;color:#FFB43C;line-height:1.5}
 .cancelled-banner svg{flex-shrink:0;margin-top:1px}
 
-/* BUY CARD */
 .buy-card{background:linear-gradient(145deg,rgba(255,255,255,.05),rgba(255,255,255,.02));
   border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;backdrop-filter:blur(12px)}
 
@@ -164,7 +159,6 @@ body::before{content:'';position:fixed;inset:0;
 .block-title{font-family:var(--display);font-size:1rem;font-weight:600;color:var(--white);letter-spacing:-.01em}
 .block-sub{font-size:.8rem;color:var(--muted);margin-top:2px}
 
-/* CITY SELECT */
 .city-select-wrap{position:relative}
 .city-select-wrap select{width:100%;padding:14px 40px 14px 16px;background:var(--glass2);
   border:1px solid var(--border);border-radius:12px;color:var(--white);
@@ -176,7 +170,6 @@ body::before{content:'';position:fixed;inset:0;
 .city-select-wrap select option{background:var(--deep);color:var(--white)}
 .city-select-wrap select optgroup{background:var(--deep);color:var(--muted);font-style:normal;font-size:.8rem}
 
-/* TRADE GRID */
 .trade-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .trade-grid .trade-card:nth-child(5):last-child{grid-column:1/-1;max-width:calc(50% - 5px);margin:0 auto}
 .trade-card{background:var(--glass);border:1.5px solid var(--border);border-radius:14px;
@@ -184,7 +177,6 @@ body::before{content:'';position:fixed;inset:0;
   transition:border-color .2s,background .2s,transform .15s,box-shadow .2s;position:relative;text-align:left}
 .trade-card:hover{border-color:rgba(71,151,255,.4);background:var(--bdim);transform:translateY(-1px)}
 .trade-card.sel{border-color:var(--blue);background:var(--bdim);box-shadow:0 0 0 1px var(--blue)}
-/* The trade's 3D icon (the same set as the homepage and /pay-per-lead). */
 .trade-ico{width:56px;height:56px;border-radius:14px;background:rgba(71,151,255,.07);
   border:1px solid rgba(255,255,255,.06);display:flex;align-items:center;justify-content:center;flex-shrink:0;overflow:hidden;transition:background .2s,border-color .2s}
 .trade-ico img{width:100%;height:100%;object-fit:contain;display:block}
@@ -212,7 +204,6 @@ body::before{content:'';position:fixed;inset:0;
 .trade-card.sold-out:hover{transform:none;border-color:var(--border);background:var(--glass)}
 .trade-price.soldout{color:#f87171;font-family:var(--display);font-style:normal}
 
-/* SUB-NICHE */
 .sub-niche-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .sub-niche-card{background:var(--glass);border:1.5px solid var(--border);border-radius:14px;
   padding:16px 18px;cursor:none;display:flex;flex-direction:column;gap:5px;width:100%;
@@ -243,7 +234,6 @@ body::before{content:'';position:fixed;inset:0;
 
 .custom-qty-hint{font-size:.72rem;color:var(--blue);font-weight:600;margin-top:7px;min-height:1em}
 
-/* COVERAGE MAP */
 .cov-map-card{border:1px solid var(--border);border-radius:14px;overflow:hidden;margin-bottom:14px;background:var(--glass)}
 .cov-map{height:260px;background:#1b1b1f;isolation:isolate}
 
@@ -287,7 +277,6 @@ body::before{content:'';position:fixed;inset:0;
 #order-form.light .cov-travel-lbl{color:#52525B}
 
 @media(max-width:520px){.cov-map{height:220px}}
-/* COVERAGE TOGGLE */
 .cov-toggle{display:flex;border:1px solid var(--border);border-radius:10px;overflow:hidden}
 .cov-toggle-btn{flex:1;padding:11px 16px;background:transparent;border:none;font-family:var(--body);font-size:.88rem;font-weight:500;color:var(--muted);cursor:none;transition:background .2s,color .2s}
 .cov-toggle-btn:not(:last-child){border-right:1px solid var(--border)}
@@ -300,14 +289,12 @@ body::before{content:'';position:fixed;inset:0;
 .cov-postcode-note{margin-top:9px;font-size:.76rem;color:var(--off);line-height:1.5}
 .cov-helper-link{display:inline-flex;align-items:center;gap:5px;margin-top:10px;font-size:.76rem;color:var(--blue);text-decoration:none;opacity:.8}
 .cov-helper-link:hover{opacity:1}
-/* STATE-WIDE COVERAGE */
 .cov-statewide{display:flex;gap:14px;align-items:flex-start;background:var(--bdim);border:1px solid rgba(71,151,255,.2);border-radius:12px;padding:16px 18px}
 .cov-statewide-ico{width:38px;height:38px;border-radius:10px;background:rgba(71,151,255,.12);border:1px solid rgba(71,151,255,.25);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--blue)}
 .cov-statewide-ico svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .cov-statewide-title{font-family:var(--display);font-size:.92rem;font-weight:600;color:var(--white);margin-bottom:4px}
 .cov-statewide-sub{font-size:.8rem;color:var(--muted);line-height:1.6}
 
-/* FIELDS */
 .field-group{margin-bottom:16px}
 .field-group:last-child{margin-bottom:0}
 .field-group label{display:block;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;
@@ -320,7 +307,6 @@ body::before{content:'';position:fixed;inset:0;
 .field-group input.err{border-color:rgba(255,80,80,.7)}
 .form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px}
 
-/* CONSENT */
 .consent-ack{background:rgba(71,151,255,.06);border:1px solid rgba(71,151,255,.22);
   border-radius:12px;padding:16px 18px;margin-bottom:20px;
   display:flex;align-items:flex-start;gap:12px;transition:border-color .2s,background .2s}
@@ -330,7 +316,6 @@ body::before{content:'';position:fixed;inset:0;
 .consent-ack label{font-size:.79rem;color:var(--muted);line-height:1.65;cursor:none}
 .consent-ack label strong{color:var(--white);font-weight:500}
 
-/* SUBMIT */
 .btn-submit{width:100%;background:var(--blue);color:#fff;border:none;
   padding:16px 24px;border-radius:12px;font-family:var(--body);font-size:.96rem;font-weight:500;
   cursor:none;transition:background .2s,box-shadow .2s,transform .2s;
@@ -347,7 +332,6 @@ body::before{content:'';position:fixed;inset:0;
 .disclaimer{font-size:.68rem;color:var(--faint);line-height:1.6;margin-top:14px;text-align:center}
 .disclaimer a{color:var(--blue);text-decoration:none}
 
-/* LOADING / ERROR STATES */
 .form-state{display:none;padding:60px 40px;text-align:center}
 .form-state.active{display:block}
 .spin{width:32px;height:32px;border:2px solid var(--border);border-top-color:var(--blue);
@@ -363,13 +347,11 @@ body::before{content:'';position:fixed;inset:0;
   padding:11px 26px;border-radius:100px;font-family:var(--body);font-size:.86rem;cursor:none;transition:all .2s}
 .btn-retry:hover{border-color:var(--bmid);color:var(--white)}
 
-/* SIDEBAR */
 .app-sidebar{position:sticky;top:90px}
 .sidebar-card{background:linear-gradient(145deg,rgba(255,255,255,.05),rgba(255,255,255,.02));
   border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:24px;
   backdrop-filter:blur(12px);margin-bottom:14px}
 
-/* SUMMARY CARD */
 .sum-title{font-family:var(--display);font-size:.88rem;font-weight:600;color:var(--white);
   margin-bottom:18px;letter-spacing:-.01em;display:flex;align-items:center;justify-content:space-between}
 .sum-live{display:flex;align-items:center;gap:5px;font-size:.62rem;color:var(--blue);
@@ -394,7 +376,6 @@ body::before{content:'';position:fixed;inset:0;
 .sum-trust-item{display:flex;align-items:center;gap:8px;font-size:.75rem;color:var(--muted)}
 .sum-trust-item svg{width:13px;height:13px;stroke:var(--blue);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
 
-/* OTHER SIDEBAR */
 .sc-lbl{font-family:var(--display);font-size:.88rem;font-weight:600;color:var(--white);margin-bottom:18px;letter-spacing:-.01em}
 .checklist{list-style:none;display:flex;flex-direction:column;gap:12px}
 .checklist li{font-size:.82rem;color:var(--muted);line-height:1.55;display:flex;align-items:flex-start;gap:10px}
@@ -412,7 +393,6 @@ body::before{content:'';position:fixed;inset:0;
 .tnm{font-size:.84rem;font-weight:500;color:var(--white);margin-bottom:2px}
 .tco{font-size:.74rem;color:var(--muted)}
 
-/* TESTIMONIALS */
 .testi-section{background:var(--deep);padding:80px 5%}
 .testi-inner{max-width:1120px;margin:0 auto}
 .testi-h{text-align:center;margin-bottom:60px}
@@ -434,7 +414,6 @@ body::before{content:'';position:fixed;inset:0;
 .car-dot{width:6px;height:6px;border-radius:50%;background:var(--faint);transition:all .3s;cursor:none}
 .car-dot.a{background:var(--blue);width:20px;border-radius:3px}
 
-/* FOOTER */
 footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep);position:relative;z-index:3}
 
 @keyframes statusPulse{0%,100%{opacity:1}50%{opacity:.45}}
@@ -446,7 +425,6 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
 ::-webkit-scrollbar-thumb{background:var(--faint);border-radius:3px}
 ::-webkit-scrollbar-thumb:hover{background:var(--blue)}
 
-/* ORDER SECTION LIGHT MODE TOGGLE */
 .lm-toggle{position:absolute;top:28px;right:5%;z-index:10;
   display:inline-flex;align-items:center;gap:8px;
   background:var(--glass2);border:1px solid var(--border);border-radius:100px;
@@ -460,7 +438,6 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
 #order-form.light .lm-toggle{color:#52525B;background:rgba(0,0,0,.06);border-color:rgba(0,0,0,.12)}
 #order-form.light .lm-toggle:hover{color:#0f0f1a}
 
-/* ORDER SECTION: LIGHT */
 #order-form.light{background:#EEF1F8;--off:#78787F}
 #order-form.light .buy-card{background:#fff;border-color:rgba(0,0,0,.09);backdrop-filter:none}
 #order-form.light .buy-block{border-bottom-color:rgba(0,0,0,.08)}
@@ -526,7 +503,6 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
 #order-form.light .tbody{color:#52525B}
 #order-form.light .cancelled-banner{background:rgba(255,180,60,.08);border-color:rgba(255,180,60,.3)}
 
-/* RESPONSIVE */
 @media(max-width:1024px){.app-layout{grid-template-columns:1fr 270px;gap:32px}}
 @media(max-width:768px){
   .page-hero{padding:100px 5% 50px}
@@ -551,7 +527,6 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
   .sub-niche-grid{grid-template-columns:1fr}
 }
 
-/* FAQ */
 .faq-section{padding:100px 5%}
 .faq-list{margin-top:52px}
 .faq-item{border-top:1px solid var(--border)}
@@ -563,7 +538,6 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
 .faq-item.open .faq-qi{transform:rotate(45deg)}
 .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .3s;font-size:.88rem;color:var(--muted);line-height:1.8}
 .faq-item.open .faq-a{max-height:800px;padding-bottom:28px}
-/* FINAL CTA */
 .si{max-width:1120px;margin:0 auto}
 .ey{display:inline-flex;align-items:center;gap:10px;font-size:.7rem;font-weight:700;
   letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:20px}
@@ -638,7 +612,6 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
   padding:14px 28px;border-radius:100px;text-decoration:none;transition:all .25s;cursor:none}
 .btn-ghost:hover{border-color:var(--faint);color:var(--white)}
 
-/* ── Step-by-step order form + weekly limit slider ───────────────────── */
 #buyCard{scroll-margin-top:96px}
 .wz-progress{padding:24px 36px 0}
 .wz-meta{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:10px}
@@ -678,7 +651,6 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
 .cov-toggle-btn{white-space:nowrap}
 .app-layout>*{min-width:0}
 .wz-nav-end{margin-top:20px}
-/* Stripe's embedded checkout, in a popup over the order page */
 .pay-modal{position:fixed;inset:0;z-index:10000;display:none;align-items:center;justify-content:center;padding:24px 16px;background:rgba(4,4,12,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);cursor:auto}
 .pay-modal *{cursor:auto}
 .pay-modal button,.pay-modal a{cursor:pointer}
@@ -1198,7 +1170,6 @@ body.pay-open #cur,body.pay-open #curR{display:none}
 <script>
 const SUPABASE_URL = 'https://wjadekgptkstfdootuol.supabase.co';
 
-// ─── STATE ──────────────────────────────────────────────
 const order = {
   niche: null,
   sub_niche: null,
@@ -1215,14 +1186,10 @@ const order = {
   maxByNiche: {}         // per-order cap per niche / "niche:sub" (null/undefined = unlimited)
 };
 
-// Weekly limit per area: up to 50 for a radius, postcode list or whole state.
-// The checkout enforces the same caps (ppl-areas.ts, PPL_WEEKLY_CAP_MAX).
 const BL_HARD_MAX = 50;
 const BL_STATE_MAX = 50;
 let sumQuoteTimer = null, sumQuoteSeq = 0;
 
-// Effective per-order cap for the current selection (sub-niche cap wins, then
-// niche limit; missing means unlimited, so fall back to the maximum).
 function activeMax() {
   let cap = null;
   if (order.niche && order.sub_niche && order.maxByNiche[order.niche + ':' + order.sub_niche] != null) cap = order.maxByNiche[order.niche + ':' + order.sub_niche];
@@ -1231,20 +1198,14 @@ function activeMax() {
   return cap == null ? typeMax : Math.min(cap, typeMax);
 }
 
-// ─── SUB-NICHE CONFIG ────────────────────────────────────
 const SUB_NICHE_OPTIONS = {
   hvac: [
     { key: 'split_ducted',              label: 'Split & Ducted' },
   ],
 };
 
-// HVAC is sold as one lead type, split & ducted installs, so it is set
-// automatically and the lead type step is never shown.
 const FIXED_SUB_NICHE = { hvac: 'split_ducted' };
 
-// ─── PACK GRID ────────────────────────────────────────────
-// Pay as you go: the choices are a weekly limit per area (5 or more), not a
-// pack size, and there is no volume discount.
 const WEEKLY_MIN = 5;
 const FALLBACK_TIERS = [
   { min_quantity: 5,  discount_percent: 0, label: '5 a week',  is_popular: false },
@@ -1255,7 +1216,6 @@ const FALLBACK_TIERS = [
 let currentTiers = [...FALLBACK_TIERS];
 
 function renderPackGrid() {
-  // The weekly limit is a slider now (5 up to the area's maximum).
   const s = document.getElementById('capSlider');
   setCap(order.quantity || (s ? parseInt(s.value, 10) : 10));
   const cap = activeMax();
@@ -1298,7 +1258,6 @@ function setCap(v) {
 }
 function onCapSlider(el) { setCap(parseInt(el.value, 10)); }
 
-// "At most $X a week": the weekly limit at the current price, across areas.
 function capCost() {
   const el = document.getElementById('capCost');
   if (!el) return;
@@ -1313,9 +1272,6 @@ function capCost() {
   }
 }
 
-// ─── STEP-BY-STEP FORM ───────────────────────────────────
-// Blocks carry data-step; blocks with the same step show together. Continue
-// checks the step before moving on; the last step is details and payment.
 const WZ = { steps: [], i: 0 };
 const WZ_TITLES = { trade: 'Lead type', coverage: 'Where', weekly: 'Leads a week', details: 'Your details' };
 function wzInit() {
@@ -1341,8 +1297,6 @@ function wzInit() {
   });
   wzShow(0, false);
 }
-// The step's last block that can show (the sub-niche block only shows for
-// some trades, so the buttons never go in it).
 function wzLast(i) {
   const grp = WZ.steps[i].filter(b => b.id !== 'blockSubNiche');
   return grp[grp.length - 1];
@@ -1374,7 +1328,6 @@ function wzGo(d) {
   }
   wzShow(Math.max(0, Math.min(WZ.steps.length - 1, WZ.i + d)));
 }
-// What stops a step, or '' when it's complete.
 function wzCheck(i) {
   const key = WZ.steps[i] && WZ.steps[i][0].dataset.step;
   if (key === 'trade') {
@@ -1402,13 +1355,11 @@ function wzCheck(i) {
 renderPackGrid();
 wzInit();
 
-// Load tiers on page load - not city-dependent
 (async function loadTiersEarly(){
   try {
     const res = await fetch(`${SUPABASE_URL}/functions/v1/get-ppl-pricing?niche=solar-and-battery&area=Sydney`);
     if (!res.ok) return;
     const data = await res.json();
-    // Pack tiers no longer apply: the weekly choices above are fixed.
   } catch(e) {}
 })();
 
@@ -1446,10 +1397,6 @@ if (new URLSearchParams(location.search).get('cancelled') === 'true') {
   document.getElementById('cancelledBanner').style.display = 'flex';
 }
 
-// ─── CITY CHANGE ────────────────────────────────────────
-// "From $X" on each lead type before an area is picked: the lowest price
-// anywhere for it (get-ppl-pricing from_price).
-// Every lead type on sale, as get-ppl-pricing names them.
 const PPL_TRADES = ['solar-and-battery','battery-retrofit','roofing','hvac','kitchen-renovation','bathroom-renovation'];
 const FROM_PRICES = {};
 let FROM_LOADING = true;
@@ -1468,8 +1415,6 @@ async function loadFromPrices() {
 }
 loadFromPrices();
 
-// The city a suburb is priced at: the nearest one on the list (the checkout
-// prices each suburb the same way).
 function covNearestCity(lat, lng) {
   let best = null, bestD = Infinity;
   for (const [c, [la, ln]] of Object.entries(COV_CITIES)) {
@@ -1478,7 +1423,6 @@ function covNearestCity(lat, lng) {
   }
   return best;
 }
-// Suburbs mode: the price follows the first suburb picked.
 function covAutoCity() {
   if (covMode !== 'radius') return;
   const v = covValid();
@@ -1490,7 +1434,6 @@ function covAutoCity() {
   if (city && city !== order.area_city) { order.area_city = city; order.statewide = false; loadPrices(city); }
 }
 
-// The dropdown, for a postcode list (the nearest city) or a whole state.
 async function onCityChange() {
   const sel  = document.getElementById('area_city');
   const city = sel.value;
@@ -1515,10 +1458,8 @@ async function loadPrices(city) {
     return;
   }
 
-  // Show loading spinners on all trade cards
   PPL_TRADES.forEach(n => setPriceLabel(n, 'loading'));
 
-  // Fetch all trade prices in parallel from Supabase
   const trades = PPL_TRADES;
   const results = await Promise.allSettled(
     trades.map(niche =>
@@ -1548,15 +1489,12 @@ async function loadPrices(city) {
     }
   });
 
-  // Re-render pack grid from DB tiers if API returned them
   const firstOk = results.find(r => r.status === 'fulfilled' && r.value?.discount_tiers?.length);
   if (firstOk) renderPackGrid(firstOk.value.discount_tiers);
 
   order.soldOut = order.soldOutByNiche[order.niche] === true;
 
   if (order.soldOut) {
-    // Their lead type isn't available in this area: the Where step says so
-    // and won't continue.
     order.pricePerLead = null;
   } else if (order.niche && order.prices[order.niche]) {
     if (order.sub_niche) {
@@ -1575,7 +1513,6 @@ function setPriceLabel(niche, val) {
   if (!el) return;
   if (val === null) {
     el.className = FROM_PRICES[niche] ? 'trade-price' : 'trade-price dim';
-    // Starting prices still on their way: a loading bar, not a blank line.
     el.innerHTML = FROM_PRICES[niche] ? `From $${FROM_PRICES[niche]} / lead` : (FROM_LOADING ? '<span class="price-skel" aria-label="Loading price"></span>' : '&nbsp;');
     card?.classList.remove('sold-out');
   } else if (val === 'loading') {
@@ -1597,7 +1534,6 @@ function setPriceLabel(niche, val) {
   }
 }
 
-// ─── TRADE SELECT ────────────────────────────────────────
 function selectTrade(el) {
   if (order.area_city && order.soldOutByNiche[el.dataset.niche]) return;
   document.querySelectorAll('.trade-card').forEach(c => c.classList.remove('sel'));
@@ -1614,7 +1550,6 @@ function selectTrade(el) {
   updateSummary();
 }
 
-// ─── SUB-NICHE ───────────────────────────────────────────
 function renderSubNicheGrid(niche) {
   const opts = SUB_NICHE_OPTIONS[niche] || [];
   const grid = document.getElementById('subNicheGrid');
@@ -1721,7 +1656,6 @@ async function fetchSubNichePrice() {
     if (!res.ok) return;
     const data = await res.json();
     if (data.sold_out === true) {
-      // Selected sub-niche went sold out for this city - drop it.
       if (order.sub_niche) order.soldOutByNiche[order.niche + ':' + order.sub_niche] = true;
       document.querySelectorAll('.sub-niche-card').forEach(c => c.classList.remove('sel'));
       if (!FIXED_SUB_NICHE[order.niche]) order.sub_niche = null;
@@ -1736,9 +1670,6 @@ async function fetchSubNichePrice() {
   updateSummary();
 }
 
-// ─── COVERAGE MODE ───────────────────────────────────────
-// Remembers the radius/postcodes preference so it can be restored
-// when switching back from a state-wide selection to a specific city.
 let covMode = 'radius';
 
 function setCovMode(mode) {
@@ -1751,8 +1682,6 @@ function setCovMode(mode) {
   document.getElementById('panelRadius').style.display = mode === 'radius' ? '' : 'none';
   document.getElementById('panelPostcodes').style.display = mode === 'postcodes' ? '' : 'none';
   document.getElementById('panelStatewide').style.display = mode === 'statewide' ? '' : 'none';
-  // The dropdown: the nearest city for a postcode list, the state for a whole
-  // state. Each shows only the options that make sense.
   const sel = document.getElementById('area_city');
   document.getElementById('panelCity').style.display = mode === 'radius' ? 'none' : '';
   document.getElementById('cityLbl').textContent = mode === 'statewide' ? 'Which state?' : 'Which city are your postcodes near?';
@@ -1766,9 +1695,6 @@ function setCovMode(mode) {
   onCityChange();
 }
 
-// Locks coverage to "state-wide" when a whole state is selected,
-// and unlocks the Radius / Postcode controls for a specific city
-// (or when nothing is selected yet).
 function applyCoverageMode() {
   return renderPackGrid();
 }
@@ -1795,9 +1721,6 @@ function applyCoverageModeOld() {
   renderPackGrid(currentTiers);
 }
 
-// ─── COVERAGE MAP ────────────────────────────────────────
-// Visual only: what is sent to checkout is still area_city + radius_km
-// (or the postcode list / state-wide), exactly as before.
 const COV_CITIES = {
   'Brisbane':[-27.4698,153.0251],'Gold Coast':[-28.0167,153.4000],'Sunshine Coast':[-26.6500,153.0667],
   'Toowoomba':[-27.5598,151.9507],'Cairns':[-16.9186,145.7781],'Rockhampton':[-23.3781,150.5136],
@@ -1817,7 +1740,6 @@ const COV_STATES = {
   'South Australia':[[-38.1,129.0],[-26.0,141.0]],'Australian Capital Territory':[[-35.93,148.76],[-35.12,149.40]]
 };
 const COV_AU = [[-43.7,113.0],[-10.6,153.7]];
-// Full-colour street map (roads, parks, water and labels in one layer).
 const COV_TILES = { dark:['World_Street_Map'], light:['World_Street_Map'] };
 let covMap = null, covLayers = [], covTileTheme = null;
 
@@ -1840,20 +1762,12 @@ function covInitMap(){
   covMap.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
   covSetTiles();
   covMap.fitBounds(COV_AU);
-  // The map is built while its step is hidden (no size), so fitting Australia
-  // then does nothing and Leaflet shows the whole world. Re-fit the moment it
-  // gets a real size, and whenever it is resized.
   const el = document.getElementById('covMap');
   let sized = el.offsetWidth > 0;
   const refit = () => { covMap.invalidateSize(); if (el.offsetWidth > 0) { const first = !sized; sized = true; covRender(true); if (first && !covShapes.length) covMap.fitBounds(COV_AU); } else sized = false; };
   if ('ResizeObserver' in window) new ResizeObserver(refit).observe(el);
 }
 
-// Suburbs on a radius order. The first row starts as the chosen city's centre
-// at 50 km, which is exactly the old single-radius order; buyers can move it,
-// widen it, or add more suburbs (up to 5), each with its own 50/75/100 km.
-// Suburb search uses Esri's geocoder; if it is unreachable the city-centre
-// row still works.
 const COV_GEO = 'https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/';
 const COV_MAX = 5;
 var covAreas = [], covSeq = 0, covShapes = [];
@@ -1977,8 +1891,6 @@ function covRemove(id){
   covChanged(true);
 }
 
-// When the city changes, the auto city-centre row follows it. Suburbs the
-// buyer typed are left alone.
 function covSyncCity(){
   if (!covAreas.length) covAddRow({});
 }
@@ -2019,9 +1931,6 @@ function covChanged(refit){
   covRender(refit);
 }
 
-// What goes to checkout for a radius order. Only sent when it says more than
-// the old single city-centre circle did, so a buyer who changes nothing
-// produces exactly the old payload.
 function covPayload(){
   const v = covValid();
   const radius_km = v.length ? Math.max(...v.map(a => a.radius_km)) : 50;
@@ -2088,7 +1997,6 @@ function covRender(refit = true){
 try { covInitMap(); } catch (e) { console.error('map init', e); }
 try { covSyncCity(); covRender(); } catch (e) { console.error('coverage init', e); }
 
-// ─── PACK SELECT ─────────────────────────────────────────
 function selectPack(el) {
   document.querySelectorAll('.pack-btn').forEach(b => b.classList.remove('sel'));
   el.classList.add('sel');
@@ -2101,7 +2009,6 @@ function selectPack(el) {
   updateSummary();
 }
 
-// ─── SUMMARY UPDATE ──────────────────────────────────────
 const nicheLabels = { 'solar-and-battery': 'Solar + Battery', 'battery-retrofit': 'Batteries', roofing: 'Roofing', hvac: 'HVAC', 'kitchen-renovation': 'Kitchens', 'bathroom-renovation': 'Bathrooms' };
 
 function updateSummary() {
@@ -2162,9 +2069,6 @@ function updateSummary() {
     }
   }
 
-  // Each suburb is its own order of order.quantity leads at its own nearest
-  // city's price. This estimate shows at once; sumQuote swaps in the exact
-  // per-suburb prices from the checkout.
   const areaCount = (order.location_type === 'radius' && !order.statewide && typeof covValid === 'function')
     ? Math.max(1, covValid().length) : 1;
   const areasEl = document.getElementById('sum-areas');
@@ -2183,7 +2087,6 @@ function updateSummary() {
   }
 
   if (order.pricePerLead && order.quantity) {
-    // Pay as you go: today is one lead; the rest are charged as they arrive.
     discRow.style.display = 'none';
     totalEl.className = 'sum-total-amt';
     totalEl.textContent = `$${Number(order.pricePerLead).toLocaleString()}`;
@@ -2195,8 +2098,6 @@ function updateSummary() {
   sumQuoteSoon();
 }
 
-// The order as the checkout will charge it: one line per area, each at its
-// own price. Debounced; a stale answer never overwrites a newer one.
 function sumQuoteSoon() {
   clearTimeout(sumQuoteTimer);
   sumQuoteTimer = setTimeout(sumQuote, 400);
@@ -2242,22 +2143,17 @@ async function sumQuote() {
   } catch (e) {}
 }
 
-// ─── CONSENT LABEL ───────────────────────────────────────
 function updateConsentLabel() {
   const val = document.getElementById('company').value.trim();
   document.getElementById('consentBizLabel').textContent = val || 'my business';
 }
 
-// ─── VALIDATION ──────────────────────────────────────────
 function flashErr(el) {
   el.classList.add('err');
   el.focus();
   setTimeout(() => el.classList.remove('err'), 2000);
 }
 
-// ─── SUBMIT ──────────────────────────────────────────────
-// Pay-per-lead orders can be paused with platform_settings.ppl_orders_paused
-// in ql-hq, the one switch this page, the dashboard and the checkout all read.
 let PPL_PAUSED = false;
 fetch(`${SUPABASE_URL}/functions/v1/get-ppl-pricing?status=1`)
   .then(r => r.json())
@@ -2271,10 +2167,6 @@ fetch(`${SUPABASE_URL}/functions/v1/get-ppl-pricing?status=1`)
   })
   .catch(() => {}); // the checkout still refuses while paused
 
-// ─── PAYMENT POPUP ──────────────────────────────────────
-// Stripe's embedded checkout: the same checkout session as before, shown in
-// a popup on this page instead of a redirect to stripe.com. Once paid,
-// Stripe sends the buyer to the welcome page.
 const STRIPE_PK = 'pk_live_51R8lfGGDfpSvNOmBPSXrD7uHeR9Xu5VE26lKzkpBb2PImwmdrj1ckqujXM6chUqPLFzwYp4HVJmRAj0qPTfiS9wW00jqLkG1S4';
 let _stripeJs = null, _payCheckout = null;
 function loadStripeJs() {
@@ -2339,7 +2231,6 @@ async function submitOrder() {
   }
 
   if (order.location_type === 'radius') {
-    // A suburb typed but never matched would silently drop out of the order.
     const unmatched = covAreas.find(a => a.label && a.lat === null);
     if (unmatched) {
       const inp = document.querySelector('#covRow' + unmatched.id + ' input[type=text]');
@@ -2385,7 +2276,6 @@ async function submitOrder() {
     return;
   }
 
-  // Hide form blocks, show loading
   document.querySelectorAll('.buy-block').forEach(b => b.style.display = 'none');
   document.getElementById('stateLoading').style.display = 'block';
   document.getElementById('stateLoading').classList.add('active');
@@ -2421,9 +2311,7 @@ async function submitOrder() {
   } else if (order.location_type === 'postcodes') {
     payload.postcode_list = document.getElementById('postcode_list').value.trim();
   }
-  // location_type === 'statewide': no radius or postcode list - the whole state is covered
 
-  // The popup needs Stripe.js; if it won't load, fall back to Stripe's page.
   try { await loadStripeJs(); payload.embedded = true; } catch (e) {}
 
   try {
@@ -2460,7 +2348,6 @@ function resetToForm() {
   wzShow(WZ.i, false);
 }
 
-// ─── PARTICLES ───────────────────────────────────────────
 const W = () => window.innerWidth, H = () => window.innerHeight;
 const canvas = document.getElementById('particles');
 const ctx = canvas.getContext('2d');
@@ -2489,7 +2376,6 @@ const pts = Array.from({ length: 80 }, () => new P());
 function animP() { ctx.clearRect(0, 0, W(), H()); pts.forEach(p => { p.update(); p.draw() }); requestAnimationFrame(animP) }
 animP();
 
-// ─── CURSOR ──────────────────────────────────────────────
 const cur = document.getElementById('cur'), curR = document.getElementById('curR'), aura = document.getElementById('aura');
 let mx = 0, my = 0, rx = 0, ry = 0;
 document.addEventListener('mousemove', e => {
@@ -2511,7 +2397,6 @@ document.querySelectorAll('.btn-submit,.btn-mag').forEach(btn => {
   });
 });
 
-// ─── HEADER SCROLL ───────────────────────────────────────
 const hdr = document.getElementById('siteHeader');
 window.addEventListener('scroll', () => {
   hdr.classList.toggle('sc', window.scrollY > 20);
@@ -2519,7 +2404,6 @@ window.addEventListener('scroll', () => {
     `scaleX(${window.scrollY / (document.body.scrollHeight - window.innerHeight)})`;
 }, { passive: true });
 
-// ─── MOBILE NAV ──────────────────────────────────────────
 document.getElementById('mobBtn').addEventListener('click', function () {
   const m = document.getElementById('mobMenu');
   m.classList.toggle('open');
@@ -2533,11 +2417,9 @@ document.getElementById('mobBtn').addEventListener('click', function () {
   }
 });
 
-// ─── SCROLL REVEAL ───────────────────────────────────────
 const obs = new IntersectionObserver(e => e.forEach(e => { if (e.isIntersecting) e.target.classList.add('in') }), { threshold: .1 });
 document.querySelectorAll('.rv').forEach(el => obs.observe(el));
 
-// ─── CONSENT CHECKBOX ────────────────────────────────────
 document.getElementById('consentBizCheck').addEventListener('change', function () {
   if (this.checked) document.getElementById('consentAck').classList.remove('err-hi');
 });
@@ -2552,7 +2434,6 @@ function toggleOrderLight(){
 }
 function toggleFaq(btn){const item=btn.closest('.faq-item');const isOpen=item.classList.contains('open');document.querySelectorAll('.faq-item.open').forEach(i=>i.classList.remove('open'));if(!isOpen)item.classList.add('open')}
 
-// See It Live
 (function(){
   var phases=4,cur=0,timer,DURATION=4400;
   var tabs=document.querySelectorAll('#silTabs .sil-tab');

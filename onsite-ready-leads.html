@@ -55,7 +55,6 @@ body{background:var(--void);color:var(--white);font-family:var(--body);overflow-
 img{max-width:100%;display:block}
 a{color:inherit}
 
-/* HEADER (same markup as the rest of the site) */
 .site-header{position:fixed;top:0;left:0;right:0;z-index:200;padding:0 5%}
 .header-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:var(--nh)}
 .logo{display:flex;align-items:center;text-decoration:none}
@@ -71,7 +70,6 @@ a{color:inherit}
 .mob-cta-dark{background:linear-gradient(180deg,#6FADFF 0%,#4797FF 46%,#2F82F0 100%)!important;color:#fff!important;font-weight:600;border-radius:100px;text-align:center;margin-top:12px;border-bottom:none!important}
 @media(max-width:860px){.nav-links{display:none}.mob-btn{display:flex}}
 
-/* LAYOUT */
 .wrap{max-width:1120px;margin:0 auto;padding:0 5%}
 section{position:relative;padding:96px 0}
 .ey{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:#cdcdcd;padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.015));margin-bottom:22px}
@@ -85,7 +83,6 @@ h2 em{font-style:normal;color:#7d7d7d}
 .btn svg{width:14px;height:14px}
 .card{background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015));border:1px solid var(--bmid);border-radius:22px}
 
-/* HERO */
 .hero{padding:calc(var(--nh) + 90px) 0 70px;text-align:center;overflow:hidden}
 .hero::before{content:"";position:absolute;left:50%;top:10%;width:900px;height:600px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(71,151,255,.18),transparent);pointer-events:none}
 .hero h1{font-size:clamp(2.4rem,5.6vw,4.4rem);font-weight:600;line-height:1.02;max-width:980px;margin:0 auto 22px;position:relative}
@@ -100,21 +97,18 @@ h2 em{font-style:normal;color:#7d7d7d}
 @media(max-width:700px){.hero-shot{margin-top:40px;border-radius:12px}.hero-shot::after{height:22%}}
 .hero-shot::after{content:"";position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(180deg,transparent,var(--void))}
 
-/* STEPS */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
 .step{padding:30px 28px}
 .step .n{width:40px;height:40px;border-radius:12px;background:var(--bdim);border:1px solid rgba(71,151,255,.35);color:var(--sky);display:flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:20px}
 .step h3{font-size:1.35rem;font-weight:600;margin-bottom:10px}
 .step p{color:var(--muted);font-weight:300;line-height:1.6}
 
-/* NOT LIST */
 .split{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
 .nots{display:flex;flex-direction:column;gap:14px}
 .nots div{font-family:var(--display);font-size:clamp(1.5rem,3vw,2.2rem);font-weight:600;letter-spacing:-.03em;color:#8a8a92;text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:4px}
 .nots div.yes{text-decoration:none;color:var(--white)}
 .nots div.yes span{color:var(--blue)}
 
-/* PAY */
 .pay{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:44px}
 .pay .card:last-child:nth-child(odd){grid-column:1/-1}
 .pay .card{padding:26px 26px;display:flex;gap:18px;align-items:flex-start}
@@ -123,7 +117,6 @@ h2 em{font-style:normal;color:#7d7d7d}
 .pay h3{font-size:1.12rem;font-weight:600;margin-bottom:6px;letter-spacing:-.015em}
 .pay p{color:var(--muted);font-weight:300;font-size:.96rem;line-height:1.55}
 
-/* GUARANTEE */
 .guar{padding:56px 52px;border-radius:28px;background:radial-gradient(120% 140% at 0% 0%,rgba(71,151,255,.22),rgba(71,151,255,.04) 55%,rgba(255,255,255,.02));border:1px solid rgba(71,151,255,.35);display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:start}
 .guar h2{font-weight:600}
 .guar h2 span{color:var(--blue)}
@@ -134,13 +127,11 @@ h2 em{font-style:normal;color:#7d7d7d}
 .terms li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--blue);margin-top:9px}
 .terms h4{font-size:.82rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-weight:600;margin-bottom:6px}
 
-/* TRADES */
 .trades{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:40px}
 .trade{padding:22px 12px;text-align:center;text-decoration:none}
 .trade img{width:72px;height:72px;margin:0 auto 12px;object-fit:contain}
 .trade b{font-weight:500;font-size:.95rem}
 
-/* NOT FOR */
 .notfor{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px;text-align:left}
 .notfor .card{padding:26px;display:flex;gap:16px;align-items:flex-start}
 .notfor .x{flex:none;width:34px;height:34px;border-radius:50%;background:rgba(244,63,94,.12);border:1px solid rgba(244,63,94,.35);display:flex;align-items:center;justify-content:center}
@@ -155,7 +146,6 @@ h2 em{font-style:normal;color:#7d7d7d}
 @media(max-width:700px){.def{padding:28px 22px}.def ul{grid-template-columns:1fr}}
 .notfor p{color:var(--muted);font-weight:300;font-size:.95rem;line-height:1.55}
 
-/* FAQ */
 .faq{max-width:820px;margin:40px auto 0;display:flex;flex-direction:column;gap:12px}
 .faq details{padding:0 24px}
 .faq summary{list-style:none;cursor:pointer;padding:22px 0;font-weight:500;font-size:1.05rem;display:flex;justify-content:space-between;gap:20px}
@@ -164,7 +154,6 @@ h2 em{font-style:normal;color:#7d7d7d}
 .faq details[open] summary::after{transform:rotate(45deg)}
 .faq details p{color:var(--muted);font-weight:300;line-height:1.65;padding-bottom:22px}
 
-/* FINAL */
 .final{text-align:center;padding:110px 0 120px}
 .final h2{font-weight:600;max-width:860px;margin:0 auto 18px}
 .final h2 span{color:var(--blue)}

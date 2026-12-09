@@ -51,31 +51,25 @@
 html{scroll-behavior:smooth}
 body{background:var(--void);color:var(--white);font-family:var(--body);overflow-x:hidden;cursor:none;-webkit-font-smoothing:antialiased;font-feature-settings:'cv11','ss01','ss03'}
 
-/* CURSOR */
 #cur{position:fixed;width:8px;height:8px;background:var(--blue);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);transition:width .15s,height .15s;mix-blend-mode:normal}
 #curR{position:fixed;width:32px;height:32px;border:1px solid rgba(71,151,255,.45);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .2s,height .2s}
 body.hov #cur{width:18px;height:18px}
 body.hov #curR{width:54px;height:54px;border-color:rgba(71,151,255,.7)}
 
-/* AURA */
 #aura{position:fixed;width:600px;height:600px;border-radius:50%;pointer-events:none;z-index:0;
   background:radial-gradient(circle,rgba(71,151,255,.035) 0%,transparent 65%);
   transform:translate(-50%,-50%);transition:left .5s ease,top .5s ease}
 
-/* PARTICLES */
 #particles{position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.6}
 
-/* GRAIN */
 body::before{content:'';position:fixed;inset:0;
   background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.025'/%3E%3C/svg%3E");
   background-size:200px;pointer-events:none;z-index:2;opacity:.4}
 
-/* SCROLL PROGRESS */
 .scroll-prog{position:fixed;top:0;left:0;width:100%;height:2px;z-index:500;
   transform-origin:left center;transform:scaleX(0);
   background:linear-gradient(90deg,var(--blue),var(--sky))}
 
-/* HEADER */
 .site-header{position:fixed;top:0;left:0;right:0;z-index:200;padding:0 5%;
   background:rgba(4,4,10,0);border-bottom:1px solid transparent;
   transition:background .4s,border-color .4s,backdrop-filter .4s}
@@ -101,7 +95,6 @@ body::before{content:'';position:fixed;inset:0;
 .mob-menu.open{display:flex;flex-direction:column;gap:0}
 .mob-menu a{padding:14px 0;font-size:1rem;color:var(--off);text-decoration:none;border-bottom:1px solid var(--border)}
 
-/* PAGE HERO */
 .page-hero{position:relative;z-index:3;padding:140px 5% 60px;border-top:none;text-align:center;background:var(--void)}
 .page-hero-inner{max-width:720px;margin:0 auto;position:relative;z-index:3}
 .hero-eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.7rem;font-weight:700;
@@ -118,10 +111,8 @@ body::before{content:'';position:fixed;inset:0;
 .page-hero-meta span::before{content:'';width:4px;height:4px;background:var(--blue);border-radius:50%;flex-shrink:0}
 @keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
 
-/* SECTIONS */
 section{position:relative;z-index:3;padding:80px 5%}
 
-/* APP LAYOUT */
 .app-section{background:var(--surf)}
 .app-layout{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1fr 300px;gap:60px;align-items:start}
 .app-sidebar{position:sticky;top:100px;display:flex;flex-direction:column;gap:20px}
@@ -133,12 +124,10 @@ section{position:relative;z-index:3;padding:80px 5%}
 .checklist li::before{content:'✓';color:var(--blue);font-size:.75rem;flex-shrink:0;margin-top:2px;font-weight:700}
 .ai-opt{display:inline-flex;align-items:center;font-size:.56rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#4797FF;background:rgba(71,151,255,0.12);border:1px solid rgba(71,151,255,.2);padding:2px 8px;border-radius:20px;margin-left:6px;vertical-align:middle;white-space:nowrap;line-height:1.6}
 
-/* FORM CARD */
 .form-card{background:linear-gradient(145deg,rgba(255,255,255,.05),rgba(255,255,255,.02));
   border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;
   backdrop-filter:blur(12px)}
 
-/* PROGRESS */
 .form-progress{padding:20px 40px 0}
 .progress-track{height:3px;background:var(--border);border-radius:2px;overflow:hidden}
 .progress-fill{height:100%;background:linear-gradient(90deg,var(--blue),var(--sky));border-radius:2px;transition:width 0.4s ease;width:0%}
@@ -146,7 +135,6 @@ section{position:relative;z-index:3;padding:80px 5%}
 .progress-step-lbl{font-size:.68rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--faint)}
 .progress-pct{font-size:.68rem;color:var(--blue)}
 
-/* FORM BODY */
 .form-body{padding:36px 40px 40px}
 @keyframes stepIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
 .form-step{display:none;animation:stepIn 0.35s ease}
@@ -154,7 +142,6 @@ section{position:relative;z-index:3;padding:80px 5%}
 .step-q{font-family:var(--display);font-size:clamp(18px,2.5vw,24px);font-weight:600;line-height:1.25;color:var(--white);margin-bottom:8px}
 .step-hint{font-size:.82rem;color:var(--faint);margin-bottom:28px;line-height:1.5}
 
-/* OPTION CARDS */
 .opt-grid{display:grid;gap:10px;margin-bottom:28px}
 .opt-grid.cols-2{grid-template-columns:1fr 1fr}
 
@@ -167,12 +154,10 @@ section{position:relative;z-index:3;padding:80px 5%}
 .opt-card.selected .opt-label::before{background:var(--blue);border-color:var(--blue)}
 .opt-sub{font-size:.75rem;color:var(--faint);margin-top:3px;padding-left:24px;line-height:1.4}
 
-/* MULTI SELECT */
 .opt-card.multi.selected{border-color:var(--blue);background:var(--bdim)}
 .opt-card.multi.selected .opt-label::before{background:var(--blue);border-color:var(--blue);border-radius:3px}
 .opt-card.multi .opt-label::before{border-radius:3px}
 
-/* FIELD GROUP */
 .field-group{margin-bottom:18px}
 .field-group label{display:block;font-size:.72rem;letter-spacing:0.05em;text-transform:uppercase;color:var(--faint);margin-bottom:8px}
 .field-group input,.field-group select,.field-group textarea{width:100%;padding:12px 16px;background:var(--glass2);border:1px solid var(--border);border-radius:12px;color:var(--white);font-family:var(--body);font-size:.88rem;transition:border-color 0.2s;outline:none}
@@ -183,16 +168,13 @@ section{position:relative;z-index:3;padding:80px 5%}
 .field-group select option{background:var(--deep);color:var(--white)}
 .field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 
-/* INLINE NOTE */
 .inline-note{padding:14px 16px;background:rgba(71,151,255,.06);border:1px solid rgba(71,151,255,.18);border-radius:10px;font-size:.78rem;color:var(--sky);line-height:1.6;margin-bottom:20px;display:flex;align-items:flex-start;gap:10px}
 .inline-note svg{flex-shrink:0;margin-top:1px;opacity:.8}
 .inline-note strong{color:var(--blue);font-weight:500}
 
-/* CONDITIONAL FIELD */
 .cond-field{display:none;margin-top:12px;padding-top:12px;border-top:1px solid var(--border)}
 .cond-field.show{display:block}
 
-/* GOOGLE DRIVE SHARE BOX */
 .drive-box{background:linear-gradient(135deg,rgba(71,151,255,.08),rgba(71,151,255,.03));border:1px solid rgba(71,151,255,.25);border-radius:12px;padding:18px 18px 16px}
 .drive-box .db-eyebrow{font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:9px;display:flex;align-items:center;gap:8px}
 .drive-box p{font-size:.8rem;color:var(--muted);line-height:1.6;margin-bottom:13px}
@@ -207,7 +189,6 @@ section{position:relative;z-index:3;padding:80px 5%}
   .btn-copy{width:100%;padding:9px 13px}
 }
 
-/* MEDIA UPLOAD (success screen) */
 .up-row{display:grid;grid-template-columns:150px 1fr;gap:10px;margin-bottom:12px}
 .up-drop{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:4px;min-height:96px;padding:14px;border:1.5px dashed var(--bblue);border-radius:12px;background:rgba(71,151,255,.05);cursor:none;transition:all .2s}
 .up-drop:hover,.up-drop.over{border-color:var(--blue);background:rgba(71,151,255,.1)}
@@ -231,7 +212,6 @@ section{position:relative;z-index:3;padding:80px 5%}
 .up-alt a{color:var(--sky)}
 @media(max-width:520px){.up-row{grid-template-columns:1fr}}
 
-/* COVERAGE MAP (step 3) */
 .cov-card{border:1px solid var(--border);border-radius:16px;overflow:hidden;background:var(--glass);margin-bottom:14px}
 .cov-map{height:300px;background:#1b1b1f;isolation:isolate;cursor:none}
 
@@ -270,7 +250,6 @@ section{position:relative;z-index:3;padding:80px 5%}
   .cov-travel{margin-left:0}
 }
 
-/* BTN ROW */
 .btn-row{display:flex;gap:10px;margin-top:8px}
 .btn-back{background:none;border:1px solid var(--border);color:var(--muted);padding:13px 22px;border-radius:100px;font-family:var(--body);font-size:.88rem;cursor:none;transition:all 0.2s}
 .btn-back:hover{border-color:var(--bmid);color:var(--white)}
@@ -280,14 +259,12 @@ section{position:relative;z-index:3;padding:80px 5%}
 .disclaimer-txt{font-size:.68rem;line-height:1.55;color:var(--faint);margin-top:14px}
 .disclaimer-txt a{color:var(--blue);text-decoration:none}
 
-/* LOADING */
 .form-loading{display:none;padding:72px 40px;text-align:center}
 .form-loading.active{display:flex;flex-direction:column;align-items:center;gap:20px}
 .spinner{width:36px;height:36px;border:2px solid var(--border);border-top-color:var(--blue);border-radius:50%;animation:spin 0.8s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 .form-loading p{font-size:.88rem;color:var(--muted)}
 
-/* SUCCESS SCREEN */
 .success-screen{display:none;padding:48px 40px}
 .success-screen.active{display:block}
 .success-icon{width:52px;height:52px;border-radius:50%;background:rgba(71,151,255,.1);border:1px solid rgba(71,151,255,.3);display:flex;align-items:center;justify-content:center;margin:0 auto 24px}
@@ -304,30 +281,24 @@ section{position:relative;z-index:3;padding:80px 5%}
 .btn-meta svg{width:15px;height:15px}
 .success-note{font-size:.75rem;color:var(--faint);text-align:center;line-height:1.6;margin-top:16px}
 
-/* BPULSE */
 @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(71,151,255,.6)}50%{box-shadow:0 0 0 6px rgba(71,151,255,0)}}
 .bpulse{width:6px;height:6px;background:var(--blue);border-radius:50%;animation:pulse 2s ease infinite;display:inline-block}
 
-/* SCROLLBAR */
 ::-webkit-scrollbar{width:5px}
 ::-webkit-scrollbar-track{background:var(--void)}
 ::-webkit-scrollbar-thumb{background:var(--faint);border-radius:3px}
 ::-webkit-scrollbar-thumb:hover{background:var(--blue)}
 
-/* REVEAL */
 .rv{opacity:0;transform:translateY(28px);transition:opacity .75s ease,transform .75s ease}
 .rv.in{opacity:1;transform:translateY(0)}
 
-/* FOOTER */
 footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep);position:relative;z-index:3}
 
 @keyframes statusPulse{0%,100%{opacity:1}50%{opacity:.45}}
 
-/* STEP COUNTER BADGE */
 .step-counter{display:inline-flex;align-items:center;gap:8px;margin-bottom:12px}
 .sc-badge{font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);background:var(--bdim);border:1px solid rgba(71,151,255,.2);padding:4px 12px;border-radius:20px}
 
-/* RESPONSIVE */
 @media(max-width:1024px){
   .app-layout{grid-template-columns:1fr 260px;gap:40px}
 }
@@ -824,7 +795,6 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
 
 <!-- ── SCRIPTS ── -->
 <script>
-// ── CANVAS PARTICLES ──
 const W=()=>window.innerWidth,H=()=>window.innerHeight;
 const canvas=document.getElementById('particles');
 const ctx=canvas.getContext('2d');
@@ -856,7 +826,6 @@ const pts=Array.from({length:80},()=>new P());
 function animP(){ctx.clearRect(0,0,W(),H());pts.forEach(p=>{p.update();p.draw()});requestAnimationFrame(animP)}
 animP();
 
-// ── CURSOR ──
 const cur=document.getElementById('cur'),curR=document.getElementById('curR'),aura=document.getElementById('aura');
 let mx=0,my=0,rx=0,ry=0;
 document.addEventListener('mousemove',e=>{
@@ -870,32 +839,27 @@ document.querySelectorAll('a,button,.opt-card,.sidebar-card').forEach(el=>{
   el.addEventListener('mouseleave',()=>document.body.classList.remove('hov'));
 });
 
-// ── HEADER SCROLL ──
 const hdr=document.getElementById('siteHeader');
 window.addEventListener('scroll',()=>hdr.classList.toggle('sc',window.scrollY>20));
 
-// ── SCROLL PROGRESS ──
 const sp=document.getElementById('scrollProg');
 window.addEventListener('scroll',()=>{
   const d=document.documentElement;
   sp.style.transform='scaleX('+(d.scrollTop/(d.scrollHeight-d.clientHeight))+')';
 },{passive:true});
 
-// ── SCROLL REVEAL ──
 const rvEls=document.querySelectorAll('.rv');
 if(rvEls.length){
   const ro=new IntersectionObserver(ents=>{ents.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}})},{threshold:.1});
   rvEls.forEach(el=>ro.observe(el));
 }
 
-// ── MOBILE MENU ──
 const mobBtn=document.getElementById('mobBtn'),mobMenu=document.getElementById('mobMenu');
 if(mobBtn&&mobMenu){
   mobBtn.addEventListener('click',()=>mobMenu.classList.toggle('open'));
   mobMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mobMenu.classList.remove('open')));
 }
 
-// ── FORM STATE ──
 var TOTAL = 10;
 var currentStep = 1;
 var formData = {
@@ -911,7 +875,6 @@ var formData = {
   use_crm:''
 };
 
-// ── PROGRESS ──
 function updateProgress(){
   var pct = Math.round(((currentStep-1)/TOTAL)*100);
   document.getElementById('progressFill').style.width = pct+'%';
@@ -935,7 +898,6 @@ function goPrev(from){
   showStep(from-1);
 }
 
-// ── SINGLE-SELECT OPT CARDS ──
 document.querySelectorAll('.opt-card:not(.multi)').forEach(function(card){
   card.addEventListener('click',function(){
     var field=this.getAttribute('data-field');
@@ -943,13 +905,11 @@ document.querySelectorAll('.opt-card:not(.multi)').forEach(function(card){
     this.classList.add('selected');
     formData[field]=this.getAttribute('data-value');
 
-    // Industry "other" field
     if(field==='industry'){
       var oi=document.getElementById('otherIndustryField');
       oi.classList.toggle('show', formData.industry==='Other');
     }
 
-    // Google Drive share instructions
     if(field==='provide_assets'){
       document.getElementById('driveShareBox')
         .classList.toggle('show', formData.provide_assets.indexOf('Yes')===0);
@@ -963,7 +923,6 @@ document.querySelectorAll('.opt-card:not(.multi)').forEach(function(card){
   });
 });
 
-// ── MULTI-SELECT OPT CARDS ──
 var deliveryMethods = new Set();
 var industrySelections = new Set();
 document.querySelectorAll('.opt-card.multi').forEach(function(card){
@@ -979,7 +938,6 @@ document.querySelectorAll('.opt-card.multi').forEach(function(card){
         industrySelections.add(val);
         this.classList.add('selected');
       }
-      // Show "Other" text input if Other is selected
       var oi=document.getElementById('otherIndustryField');
       oi.classList.toggle('show', industrySelections.has('Other'));
       formData.industry=Array.from(industrySelections).join(', ');
@@ -998,26 +956,19 @@ document.querySelectorAll('.opt-card.multi').forEach(function(card){
   });
 });
 
-// ── STEP 1: Contact validation ──
 ['first_name','last_name','company','phone','email'].forEach(function(id){
   document.getElementById(id).addEventListener('input',checkContact);
 });
 
-// Buyers arrive from the welcome email with their checkout details in the
-// link. Filling them in saves retyping, and keeps the email the same as the
-// one they paid with, which is what the spam gate matches on.
 (function(){
   var q=new URLSearchParams(location.search);
   ['first_name','last_name','company','phone','email'].forEach(function(id){
     var v=q.get(id);
     if(v) document.getElementById(id).value=v.slice(0,200);
   });
-  // Straight from paying for a system on /buy-system.
   if(q.get('sid')) formData.stripe_session_id=q.get('sid').slice(0,200);
   if(q.get('paid')==='1'){
     document.getElementById('heroEyebrow').textContent='Payment received. One last step';
-    // The email is what ties this form to their payment, so it stays the one
-    // they paid with.
     var em=document.getElementById('email');
     if(em.value){ em.readOnly=true; em.title='The email you paid with'; em.style.opacity='.7'; }
   }
@@ -1040,22 +991,16 @@ function validateContact(){
   goNext(1);
 }
 
-// Step 2: industry next - handle "Other" text input
 document.getElementById('next2').addEventListener('click',function(){
   if(industrySelections.has('Other')){
     var v=document.getElementById('otherIndustryInput').value.trim();
     if(!v){document.getElementById('otherIndustryInput').focus();return;}
-    // Replace "Other" with the typed value in the final string
     var parts=Array.from(industrySelections).map(function(s){return s==='Other'?v:s;});
     formData.industry=parts.join(', ');
   }
   goNext(2);
 },true);
 
-// ── STEP 3: Coverage area (map + suburbs + travel radius) ──
-// Each suburb is geocoded with Esri's World Geocoder (suggest -> candidate) and
-// drawn as a circle. If geocoding is unreachable the typed text is still kept,
-// it just isn't drawn, so the step never blocks on a third-party service.
 var COV_MAX = 5, COV_DEFAULT_KM = 25;
 var COV_GEO = 'https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/';
 var COV_AU_BOUNDS = [[-43.7,113.0],[-10.6,153.7]];
@@ -1151,7 +1096,6 @@ function covAddRow(){
     else if(e.key==='Escape'){items=[];renderSugg();}
   });
   input.addEventListener('blur',function(){
-    // Typed a name and moved on without choosing: take the top suggestion.
     if(items.length && area.lat===null) pick(active<0?0:active);
     else { items=[]; renderSugg(); }
   });
@@ -1250,8 +1194,6 @@ function checkStep3(){
   document.getElementById('next3').disabled = !(hasArea || covWide==='Nationwide');
 }
 
-// Keep the original two text fields (the pipeline and Make both read them) and
-// add the structured list alongside for anything that wants coordinates.
 function covCollect(){
   var list = covAreas.filter(function(a){return a.label;}).map(function(a){
     return {label:a.label,lat:a.lat,lng:a.lng,radius_km:a.radius_km};
@@ -1275,7 +1217,6 @@ document.getElementById('next3').addEventListener('click',function(e){
   goNext(3);
 },true);
 
-// The map can only measure itself once step 3 is visible.
 var _showStep = showStep;
 showStep = function(n){
   _showStep(n);
@@ -1286,7 +1227,6 @@ showStep = function(n){
 };
 covAddRow();
 
-// ── STEP 4: Lead delivery ──
 function checkStep4(){
   var ph=document.getElementById('delivery_phone').value.trim();
   var em=document.getElementById('delivery_email').value.trim();
@@ -1302,7 +1242,6 @@ document.getElementById('next4').addEventListener('click',function(e){
   goNext(4);
 },true);
 
-// ── STEP 5: Ad spend manual input ──
 function checkStep5(){
   var val=document.getElementById('max_daily_spend_input').value.trim();
   document.getElementById('next5').disabled=!(val&&parseFloat(val)>0);
@@ -1313,7 +1252,6 @@ document.getElementById('next5').addEventListener('click',function(e){
   goNext(5);
 },true);
 
-// ── STEP 8: the logo is required; it's held here and uploads on submit ──
 var LOGO_FILE = null;
 function checkStep8(){
   document.getElementById('next8').disabled = !(LOGO_FILE && formData.provide_assets);
@@ -1335,13 +1273,11 @@ document.getElementById('logoInput').addEventListener('change', function(){
   checkStep8();
 });
 
-// ── STEP 10: Capture optional textarea values on submit ──
 function submitForm(){
   formData.special_offers=document.getElementById('special_offers').value.trim();
   formData.products_brands=document.getElementById('products_brands').value.trim();
   formData.additional_info=document.getElementById('additional_info').value.trim();
 
-  // Show loading
   document.getElementById('formBody').style.display='none';
   document.getElementById('formProgress').style.display='none';
   document.getElementById('formLoading').classList.add('active');
@@ -1349,27 +1285,10 @@ function submitForm(){
   sendToWebhook(formData);
 }
 
-// The form posts to BOTH destinations.
-//
-//   1. growth-onboarding in ql-hq is now the real pipeline: it captures the
-//      submission, runs the spam gate against the ql-mc sales pipeline, and - if
-//      this person is someone we have actually spoken to - creates their account
-//      and sends the welcome email with no manual step. If they match nobody it
-//      holds the signup for review instead of creating anything.
-//
-//   2. The Make webhook stays live so nothing already wired downstream of it
-//      breaks. Retire it once the new flow has been running a while; this is the
-//      only line that needs deleting.
-//
-// Both are fire-and-forget with keepalive, because the success screen shows on a
-// timer and must not wait on either. Neither can block the other: a failure in
-// one is caught on its own.
 var QL_HQ_ONBOARDING_URL = 'https://wjadekgptkstfdootuol.supabase.co/functions/v1/growth-onboarding';
 var QL_HQ_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndqYWRla2dwdGtzdGZkb290dW9sIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ5OTc3NzQsImV4cCI6MjA5MDU3Mzc3NH0.g45wqe_F9KHh3TVzkq8LimxxT4UiuTZpJZcWkzzD7IM';
 
 function sendToWebhook(payload){
-  // ── 1. The pipeline. Its answer carries the upload token for the media
-  // step, so the success screen waits for it (briefly: never more than 8s).
   var pipeline = fetch(QL_HQ_ONBOARDING_URL,{
     method:'POST',
     headers:{'Content-Type':'application/json','apikey':QL_HQ_ANON_KEY,'Authorization':'Bearer '+QL_HQ_ANON_KEY},
@@ -1378,7 +1297,6 @@ function sendToWebhook(payload){
   }).then(function(r){ return r.json(); }).then(function(d){ return (d && d.upload_token) || null; })
     .catch(function(e){ console.error('Onboarding pipeline error:',e); return null; });
 
-  // ── 2. Make, kept so existing downstream automation is unaffected ──
   fetch('https://hook.eu2.make.com/0ztjovwevxcf57cywtp4h2xld3mvavln',{
     method:'POST',
     headers:{'Content-Type':'application/json'},
@@ -1391,8 +1309,6 @@ function sendToWebhook(payload){
   Promise.all([minWait, Promise.race([pipeline, maxWait])]).then(function(r){
     document.getElementById('formLoading').classList.remove('active');
     document.getElementById('successScreen').classList.add('active');
-    // The logo always uploads (it's required); photos and videos only if
-    // they said they'd provide them.
     UP.wantsMedia = (formData.provide_assets||'').indexOf('Yes')===0;
     if(!UP.wantsMedia){
       var mz=document.querySelector('#upReady .up-drop:not(.up-logo)');
@@ -1405,10 +1321,6 @@ function sendToWebhook(payload){
   });
 }
 
-// ── Media upload (success screen) ──
-// Files go straight from the browser to our media storage (Cloudflare R2)
-// with a signed link from onboarding-assets, so big videos never pass through
-// a server. Two at a time; each shows its own progress.
 var QL_ASSETS_URL = 'https://wjadekgptkstfdootuol.supabase.co/functions/v1/onboarding-assets';
 var UP = { token:null, items:[], queue:[], running:0, limits:null };
 
@@ -1512,10 +1424,8 @@ function upStatus(){
   var done=UP.items.filter(function(x){ return x.state==='done'; }).length;
   var going=UP.items.filter(function(x){ return x.state==='waiting'||x.state==='uploading'; }).length;
   document.getElementById('upCount').textContent = going ? ('Uploading '+going+' file'+(going===1?'':'s')+'…') : (done ? done+' uploaded' : '');
-  // The logo is required: nothing is finished without it.
   document.getElementById('upDone').disabled = !logoDone() || going>0;
   if(logoDone()) document.getElementById('upTitle').textContent = UP.wantsMedia ? 'Logo uploaded. Add your photos & video' : 'Logo uploaded';
-  // No photos to add: finish as soon as the logo is in.
   if(!UP.wantsMedia && logoDone() && !going && !UP.finishing) upFinish();
 }
 
@@ -1563,7 +1473,6 @@ function upRemove(it){
   else { it.state='removed'; finish(); }
 }
 
-// ── Copy the Drive address to the clipboard ──
 function copyDriveEmail(btnId){
   var btn=document.getElementById(btnId||'copyDriveEmail');
   var addr='quoteleadsau@gmail.com';
@@ -1589,7 +1498,6 @@ function copyDriveEmail(btnId){
   }
 }
 
-// Init
 updateProgress();
 </script>
 

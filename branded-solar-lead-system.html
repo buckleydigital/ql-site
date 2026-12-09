@@ -48,30 +48,24 @@ a{color:inherit;text-decoration:none}
 .center{text-align:center}
 em{font-style:normal;color:var(--blue)}
 
-/* AMBIENT GRADIENT - matched to the home page hero */
 .glow{position:fixed;inset:0;z-index:0;pointer-events:none;
   background:none}
 .page{position:relative;z-index:1}
 
-/* SCROLL PROGRESS */
 .sprog{position:fixed;top:0;left:0;height:2px;width:100%;z-index:600;transform-origin:left center;transform:scaleX(0);
   background:linear-gradient(90deg,var(--blue),var(--sky))}
 
-/* SECTION RHYTHM */
 section+section{border-top:1px solid var(--border)}
 
-/* INCLUDED ROW HOVER */
 .inc{transition:background .25s,padding-left .25s;border-radius:10px;margin:0 -12px;padding-left:12px;padding-right:12px}
 .inc:hover{background:rgba(71,151,255,.045)}
 
 @keyframes shine{0%,100%{background-position:180% 0}50%{background-position:0 0}}
 
-/* TRUST ROW */
 .trust-row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 20px;margin-top:18px}
 .trust-row span{display:inline-flex;align-items:center;gap:7px;color:var(--faint);font-size:.78rem}
 .trust-row span::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--blue);opacity:.75}
 
-/* STICKY MOBILE CTA */
 .sticky{position:fixed;left:0;right:0;bottom:0;z-index:500;padding:12px 16px calc(12px + env(safe-area-inset-bottom));
   background:linear-gradient(180deg,rgba(4,4,10,.82),rgba(4,4,10,.97));backdrop-filter:blur(14px);
   border-top:1px solid var(--bmid);transform:translateY(110%);transition:transform .35s cubic-bezier(.22,1,.36,1)}
@@ -81,18 +75,15 @@ section+section{border-top:1px solid var(--border)}
 @media(max-width:780px){body.has-sticky{padding-bottom:96px}}
 @media(prefers-reduced-motion:reduce){.sticky{transition:none}}
 
-/* TOP BAR */
 .topbar{padding:22px 0 0;text-align:center}
 .topbar img{height:30px;width:auto;opacity:.9}
 
-/* PILL */
 .pill{display:inline-flex;align-items:center;gap:9px;font-family:var(--display);font-size:.72rem;font-weight:600;
   letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--bblue);border-radius:100px;padding:9px 18px;
   color:var(--mist);background:linear-gradient(180deg,rgba(71,151,255,.16),rgba(71,151,255,.05));
   box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 8px 22px -12px rgba(71,151,255,.5)}
 .pill .dot{width:7px;height:7px;border-radius:50%;background:var(--blue);box-shadow:0 0 12px var(--blue)}
 
-/* BUTTONS - matched to the site's premium treatment */
 .btn{position:relative;display:inline-flex;text-decoration:none;align-items:center;justify-content:center;gap:10px;width:100%;
   font-family:var(--body);font-weight:600;font-size:1rem;padding:18px 26px;border-radius:100px;border:none;
   cursor:pointer;transition:transform .2s,box-shadow .3s,filter .2s;overflow:hidden}
@@ -113,27 +104,23 @@ section+section{border-top:1px solid var(--border)}
 .cta-hint{font-size:.78rem;color:var(--faint);line-height:1.6;text-align:center;margin-top:12px}
 @media(max-width:520px){.cta-pair{grid-template-columns:1fr}}
 
-/* SECTIONS */
 section{padding:56px 0;position:relative}
 .card{background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.015));
   border:1px solid var(--bmid);border-radius:22px;padding:30px;backdrop-filter:blur(14px);
   box-shadow:0 30px 70px -40px rgba(0,0,0,.9),inset 0 1px 0 rgba(255,255,255,.05)}
 
-/* HERO */
 .hero{padding:30px 0 8px}
 .hero h1{font-size:clamp(2rem,7.6vw,3.05rem);margin:22px 0 0;text-align:center;font-weight:600}
 .hero .sub{color:var(--muted);text-align:center;font-size:1.02rem;line-height:1.72;margin:18px auto 0;max-width:38ch}
 .hero .sub b{color:var(--off);font-weight:500}
 .hrule{width:52px;height:1px;background:linear-gradient(90deg,transparent,var(--blue),transparent);margin:26px auto 0}
 
-/* PRODUCT SHOT */
 .shot{margin:34px auto 0;max-width:400px;position:relative}
 .shot::before{content:'';position:absolute;inset:8% 12% 4%;border-radius:50%;
   background:radial-gradient(circle,rgba(71,151,255,.28),transparent 68%);filter:blur(34px);z-index:0}
 .shot img{position:relative;z-index:1;width:100%;height:auto;display:block;
   filter:drop-shadow(0 30px 50px rgba(0,0,0,.6))}
 
-/* VSL */
 .vsl{margin:30px auto 0;max-width:820px;padding:0 20px;position:relative}
 .vsl::before{content:'';position:absolute;inset:6% 10%;border-radius:50%;
   background:radial-gradient(circle,rgba(71,151,255,.22),transparent 70%);filter:blur(40px);z-index:0}
@@ -141,7 +128,6 @@ section{padding:56px 0;position:relative}
   box-shadow:0 30px 70px -30px rgba(0,0,0,.9)}
 .vsl-frame video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--deep)}
 
-/* INCLUDED */
 .inc{display:flex;gap:14px;padding:19px 0;border-bottom:1px solid var(--border)}
 .inc:last-child{border-bottom:none}
 .tick{flex-shrink:0;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;
@@ -150,7 +136,6 @@ section{padding:56px 0;position:relative}
 .inc h4{font-size:.83rem;letter-spacing:.08em;text-transform:uppercase;color:var(--white);margin-bottom:5px;font-weight:600}
 .inc p{color:var(--muted);font-size:.95rem;line-height:1.68}
 
-/* LEAD EXAMPLE */
 .lead-card{background:var(--deep);border:1px solid var(--bmid);border-radius:18px;overflow:hidden;margin-top:24px}
 .cam-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}
 .cam-grid .cam:last-child:nth-child(odd){grid-column:1/-1}
@@ -176,7 +161,6 @@ section{padding:56px 0;position:relative}
 .lead-note{margin-top:14px;padding:14px 16px;border-radius:12px;background:var(--bdim);border:1px solid var(--bblue);
   color:var(--mist);font-size:.85rem;line-height:1.65}
 
-/* PRICE */
 .tiers{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}.tiers .tier:nth-child(3){grid-column:1/-1}.tier-talk{font-size:1.6rem!important}
 .tier{background:var(--deep);border:1px solid var(--bmid);border-radius:18px;padding:24px 22px;display:flex;flex-direction:column}
 .tier.lead{border-color:var(--bblue);background:linear-gradient(180deg,rgba(71,151,255,.07),var(--deep) 60%)}
@@ -190,7 +174,6 @@ section{padding:56px 0;position:relative}
 
 .price-note{text-align:center;color:var(--muted);font-size:.88rem;line-height:1.7;margin-top:16px}
 
-/* FORM */
 .field{width:100%;background:var(--glass);border:1px solid var(--bmid);border-radius:12px;padding:15px 16px;
   font-family:var(--body);font-size:1rem;color:var(--white);margin-bottom:11px;transition:border-color .2s}
 .field::placeholder{color:var(--faint)}
@@ -211,7 +194,6 @@ section{padding:56px 0;position:relative}
 .ts-wrap{margin:0 0 16px;min-height:0}
 .formmsg{min-height:20px;margin-top:12px;text-align:center;font-size:.88rem;color:#f87171}
 
-/* THANK YOU */
 .thanks{display:none;text-align:center;padding:14px 0}
 .thanks.on{display:block}
 .thanks-ico{width:62px;height:62px;border-radius:50%;margin:0 auto 20px;display:flex;align-items:center;justify-content:center;
@@ -221,13 +203,11 @@ section{padding:56px 0;position:relative}
 .thanks p{color:var(--muted);font-size:.98rem;line-height:1.72;max-width:38ch;margin:0 auto}
 .thanks .mail{display:inline-block;margin-top:20px;color:var(--blue);font-size:.92rem}
 
-/* TESTIMONIALS */
 .quote{background:var(--glass);border:1px solid var(--border);border-radius:18px;padding:24px;margin-top:12px}
 .qstars{color:var(--blue);letter-spacing:3px;font-size:.82rem}
 .quote p{font-size:1rem;line-height:1.7;margin:12px 0 12px;color:var(--off)}
 .who{color:var(--faint);font-size:.78rem;font-family:var(--display);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
 
-/* TICKER */
 .ticker{margin-top:48px}
 .ticker-inner{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .ticker-inner span{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;
@@ -241,13 +221,10 @@ section{padding:56px 0;position:relative}
 @media(max-width:560px){.ticker-inner{grid-template-columns:1fr}
   .ticker-inner span{flex-direction:row;justify-content:flex-start;text-align:left;padding:15px 18px}}
 
-/* FOOTER */
 footer{border-top:1px solid var(--border);padding:38px 0;text-align:center}
 
-/* Wide container, for the showcase only */
 .ad-hold{position:relative;width:min(400px,100%);margin:0 auto}
 
-/* Stats bar */
 .statbar{margin-top:44px;border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:var(--deep)}
   .statrow{display:grid;grid-template-columns:repeat(5,1fr);max-width:980px;margin:0 auto}
   .statc{padding:30px 18px;border-right:1px solid var(--border);text-align:center}
@@ -272,7 +249,6 @@ footer{border-top:1px solid var(--border);padding:38px 0;text-align:center}
     .statc{border-right:none;border-bottom:1px solid var(--border)}
     .statc:last-child{border-bottom:none}}
 
-/* Showcase */
 .show{margin-top:34px}
 .show + .show{margin-top:52px}
 .show-lbl{font-family:var(--display);font-size:.7rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
@@ -280,7 +256,6 @@ footer{border-top:1px solid var(--border);padding:38px 0;text-align:center}
 .show-h{font-family:var(--display);font-size:1.15rem;font-weight:600;text-align:center;margin-bottom:8px}
 .show-p{font-size:.87rem;color:var(--muted);line-height:1.7;text-align:center;max-width:52ch;margin:0 auto 22px}
 
-/* Next steps timeline */
 .tl{list-style:none;counter-reset:tl;margin:30px 0 0;padding:0}
 .tl li{counter-increment:tl;position:relative;padding:0 0 26px 46px;border-left:1px solid var(--bmid);margin-left:13px}
 .tl li:last-child{border-left-color:transparent;padding-bottom:0}
@@ -292,7 +267,6 @@ footer{border-top:1px solid var(--border);padding:38px 0;text-align:center}
 .tl h4{font-family:var(--display);font-size:1rem;font-weight:600;margin-bottom:7px}
 .tl p{font-size:.88rem;color:var(--muted);line-height:1.72;margin:0}
 
-/* FAQ */
 .faq{margin-top:18px;border-top:1px solid var(--border)}
 .faqi:first-child .faqq{padding-top:13px}
 .faqi{border-bottom:1px solid var(--border)}
@@ -388,7 +362,6 @@ footer{border-top:1px solid var(--border);padding:38px 0;text-align:center}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}html{scroll-behavior:auto}.btn:hover{transform:none}}
 @media(max-width:520px){section{padding:44px 0}.card{padding:24px 20px}}
 
-/* MOCKUPS: one shell for the ad, landing page, lead and SMS cards */
 .fb-post,.mk-mockup,.preview-card{background:#0B0B13;border:1px solid rgba(255,255,255,.09);border-radius:18px;padding:0;overflow:hidden;backdrop-filter:none;box-shadow:0 30px 70px -24px rgba(0,0,0,.75),inset 0 1px 0 rgba(255,255,255,.05);font-family:var(--body)}
 .mk-mockup::before{display:none}
 .mk-bar{display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid rgba(255,255,255,.07);background:rgba(255,255,255,.02)}
@@ -397,7 +370,6 @@ footer{border-top:1px solid var(--border);padding:38px 0;text-align:center}
 .mock-app::before{display:none}
 .mk-mockup .mk-body{border:none;border-radius:0;background:transparent}
 
-/* Light, real-installer-style funnel mockup (landing-page example). */
 .mk-mockup.mk-light{background:#F4F5F7;border-color:rgba(255,255,255,.18);--ml-acc:#4797FF;--ml-acc-soft:#EDF4FF;--ml-ink:#16181D;--ml-mute:#5B6170;--ml-line:#E7E8EC}
 .mk-mockup.mk-light .mk-bar{background:#EEF0F3;border-radius:10px 10px 0 0}
 .mk-mockup.mk-light .mk-url{background:#fff;border-color:#DADDE3;color:#4B5160}
@@ -426,7 +398,6 @@ footer{border-top:1px solid var(--border);padding:38px 0;text-align:center}
 .mk-mockup.mk-light .mk-bar{border-bottom-color:#DADDE3}
 .mk-mockup.mk-light .mk-dot.r{background:#FF5F57}.mk-mockup.mk-light .mk-dot.y{background:#FEBC2E}.mk-mockup.mk-light .mk-dot.g{background:#28C840}
 
-/* Leadshook-style: the campaign question first, the details form only once it is answered. */
 .ls-form{display:none}
 .ls-wrap.ls-go .ls-q{display:none}
 .ls-wrap.ls-go .ls-form{display:block;animation:lsIn .35s ease both}
@@ -440,14 +411,12 @@ footer{border-top:1px solid var(--border);padding:38px 0;text-align:center}
 .ls-chosen button{background:none;border:0;color:var(--blue,#4797ff);font:inherit;font-size:.82rem;cursor:pointer;padding:0}
 .ls-form-h{font-family:var(--display);font-size:1.05rem;font-weight:600;margin-bottom:14px;text-align:center}
 
-/* Consent line on the example lead: the wording the client's form records. */
 .lead-consent{margin-top:12px;padding:12px 14px;border-radius:12px;background:rgba(71,151,255,.08);border:1px solid rgba(71,151,255,.3)}
 .lead-consent-k{display:flex;align-items:center;gap:6px;font-size:.68rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#4797FF;margin-bottom:5px}
 .lead-consent-k svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .lead-consent-v{font-size:.8rem;line-height:1.5;color:var(--off,#CACAD0)}
 .lead-consent-v b{color:var(--white,#F2F2F2);font-weight:600}
 
-/* {{business_name}} placeholder in example consent lines */
 .biz-ph{display:inline-block;padding:0 6px;border-radius:5px;background:rgba(71,151,255,.14);border:1px dashed rgba(124,185,255,.55);color:#B8D4FF;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.9em;font-weight:500;white-space:nowrap}
 </style>
 <link rel="stylesheet" href="/examples.css">
@@ -926,8 +895,6 @@ footer{border-top:1px solid var(--border);padding:38px 0;text-align:center}
 (function(){
   var SUPABASE_URL = 'https://wjadekgptkstfdootuol.supabase.co';
 
-  // Cloudflare Turnstile, the same check as the rest of the site. 'interaction-only'
-  // keeps it invisible for most visitors; the token is verified by callback-request.
   var turnstileToken = '';
   var tsTimer = setInterval(function(){
     if(typeof turnstile === 'undefined') return;
@@ -962,8 +929,6 @@ footer{border-top:1px solid var(--border);padding:38px 0;text-align:center}
     thanks: document.getElementById('thanks')
   };
 
-  // Campaign choice. Deliberately not pre-selected: a default would just be
-  // echoed back by most buyers and tell us nothing on the onboarding call.
   var selectedNiche = null;
   Array.prototype.forEach.call(els.nicheWrap.querySelectorAll('.nsel-opt'), function(btn){
     btn.addEventListener('click', function(){
@@ -1029,13 +994,11 @@ footer{border-top:1px solid var(--border);padding:38px 0;text-align:center}
       if(!r.ok) throw new Error('bad response');
       els.offer.style.display = 'none';
       els.thanks.classList.add('on');
-      // Tell Meta a lead came in, only once the enquiry has actually been accepted.
       try{if(window.fbq)fbq('track','Lead');if(window.gtag)gtag('event','generate_lead');}catch(e){}
       els.thanks.scrollIntoView({ behavior: 'smooth', block: 'center' });
     }).catch(function(){
       els.call.disabled = false;
       els.call.textContent = 'Request a callback';
-      // A security-check token works once; get a fresh one for the retry.
       turnstileToken = ''; try { if(window.turnstile) turnstile.reset('#turnstile-container'); } catch(_){}
       els.msg.textContent = 'That did not send. Email contact@quoteleads.com.au and we will call you straight back.';
     });
@@ -1053,9 +1016,6 @@ footer{border-top:1px solid var(--border);padding:38px 0;text-align:center}
   }, { threshold: 0.08 });
   document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
 
-  // The ad creative is a 1080x1080 iframe scaled down to fit its holder.
-  // Without this it overflows an overflow:hidden box and shows only its
-  // top-left corner, which is exactly how it looked before this existed.
   function scaleAdIframe(){
     var wrap = document.querySelector('.ad-iframe-wrap');
     if(!wrap) return;
@@ -1069,7 +1029,6 @@ footer{border-top:1px solid var(--border);padding:38px 0;text-align:center}
   window.addEventListener('load', scaleAdIframe);
   scaleAdIframe();
 
-  // FAQ accordion. One open at a time.
   Array.prototype.forEach.call(document.querySelectorAll('.faqq'), function(btn){
     btn.addEventListener('click', function(){
       var item = btn.parentElement, wasOpen = item.classList.contains('on');
@@ -1081,7 +1040,6 @@ footer{border-top:1px solid var(--border);padding:38px 0;text-align:center}
     });
   });
 
-  // Scroll progress
   var sprog = document.getElementById('sprog');
   function onScroll(){
     var h = document.documentElement.scrollHeight - window.innerHeight;
@@ -1090,7 +1048,6 @@ footer{border-top:1px solid var(--border);padding:38px 0;text-align:center}
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  // Sticky CTA appears once the hero is behind you, hides over the order form
   var sticky = document.getElementById('sticky');
   var orderEl = document.getElementById('order');
   document.body.classList.add('has-sticky');
@@ -1106,7 +1063,6 @@ footer{border-top:1px solid var(--border);padding:38px 0;text-align:center}
 })();
 </script>
 <script>
-// Leadshook-style survey: answer the question, then the details form appears.
 (function(){
   var wrap = document.getElementById('lsWrap'); if (!wrap) return;
   var q = document.getElementById('fNicheWrap');
