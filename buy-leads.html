@@ -943,7 +943,7 @@ body.pay-open #cur,body.pay-open #curR{display:none}
             <span class="block-num">05</span>
             <div>
               <div class="block-title">How many leads a week?</div>
-              <div class="block-sub">Pay as you go. You pay for your first lead today and your card is saved; each lead after that is charged as it arrives, up to this many a week in each area. Pause or change it any time.</div>
+              <div class="block-sub">Pay as you go. You pay for your first lead today and your card is saved. After that your next lead is always paid for in advance: each time a lead arrives, we charge for the next one, up to this many a week in each area. Pause, stop or change it any time.</div>
             </div>
           </div>
           <div class="cap-readout">
@@ -1086,7 +1086,7 @@ body.pay-open #cur,body.pay-open #curR{display:none}
         <div class="sum-trust">
           <div class="sum-trust-item">
             <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            First leads in 24-48 hours · charged only as leads arrive
+            First leads in 24-48 hours · one lead paid at a time
           </div>
           <div class="sum-trust-item">
             <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
@@ -2184,8 +2184,8 @@ function payNoteHtml() {
   const trade = nicheLabels[order.niche] || 'lead';
   const price = order.pricePerLead ? `$${order.pricePerLead}` : 'your area price';
   return `You pay for <b>your first ${trade} lead now</b> (${price} + GST) and your card is saved. ` +
-    `After that each lead is charged to this card as we send it to you, <b>up to ${order.quantity} a week</b> per area. ` +
-    `Pause or change your limit any time.`;
+    `After that your next lead is always paid in advance: each time a lead arrives, we charge this card for the next one, <b>up to ${order.quantity} a week</b> per area. ` +
+    `Pause, stop or change your limit any time. If you stop, the lead you've paid for is still delivered.`;
 }
 async function openPayModal(clientSecret) {
   document.getElementById('payNote').innerHTML = payNoteHtml();
