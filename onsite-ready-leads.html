@@ -167,10 +167,91 @@ h2 em{font-style:normal;color:#7d7d7d}
   .notfor{grid-template-columns:1fr}
   section{padding:72px 0}
 }
+
+/* ---- In-page survey (fit survey) ---- */
+#survey{scroll-margin-top:calc(var(--nh) + 16px);max-width:620px;margin:8px auto 0;text-align:left;position:relative}
+.sv-card{background:linear-gradient(180deg,rgba(18,18,32,.96),rgba(10,10,20,.96));border:1px solid rgba(124,185,255,.28);border-radius:22px;padding:28px 26px;box-shadow:0 40px 80px -30px #000,0 0 0 6px rgba(71,151,255,.06)}
+.sv-head{font-family:var(--display);font-weight:600;font-size:1.05rem;letter-spacing:-.01em;margin-bottom:4px;text-align:center}
+.sv-sub{color:var(--muted);font-size:.9rem;text-align:center;margin-bottom:20px}
+.fld{margin-bottom:18px}
+.fld-label{display:block;font-size:.78rem;font-weight:600;letter-spacing:.02em;color:var(--off);margin-bottom:8px}
+.fld-label .req{color:var(--blue)}
+#survey input[type=text],#survey input[type=email],#survey input[type=tel]{width:100%;background:var(--void);border:1px solid var(--bmid);border-radius:12px;color:var(--white);font-family:var(--body);font-size:1rem;padding:13px 15px;transition:border-color .2s;outline:none}
+#survey input:focus{border-color:var(--blue)}
+#survey ::placeholder{color:var(--faint)}
+.fit-q{padding:0}
+.fit-opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fit-big .goal-box{padding:20px 14px;text-align:center}
+.fit-big .goal-vol{font-size:1.1rem}
+.dq{display:none;text-align:center;padding:12px 4px 6px}
+.dq.on{display:block}
+.dq p{color:var(--muted);line-height:1.6;margin:0 0 22px}
+#gsCard.dq-on .gs-step,#gsCard.dq-on .wz-progress{display:none}
+.goal-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.goal-opt{position:relative;cursor:pointer}
+.goal-opt input{position:absolute;opacity:0;pointer-events:none}
+.goal-box{border:1.5px solid var(--bmid);border-radius:14px;padding:16px;background:var(--void);transition:border-color .15s,background .15s,transform .15s;height:100%}
+.goal-opt:hover .goal-box{border-color:rgba(124,185,255,.45)}
+.goal-opt input:checked + .goal-box{border-color:var(--blue);background:var(--bdim)}
+.goal-vol{font-family:var(--display);font-size:1rem;font-weight:500;color:var(--white)}
+.trade-grid{grid-template-columns:repeat(3,1fr)}
+.trade-grid .goal-box{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;padding:16px 10px 14px}
+.trade-grid .goal-opt:hover .goal-box{transform:translateY(-2px)}
+.trade-ic{width:56px;height:56px;object-fit:contain;filter:drop-shadow(0 6px 14px rgba(71,151,255,.25))}
+.trade-grid .goal-vol{font-size:.92rem}
+.goal-wide{grid-column:1/-1}
+.trade-grid .goal-wide .goal-box{flex-direction:row;padding:13px 16px}
+.area-wrap{position:relative}
+.area-sugg{display:none;position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:20;background:var(--deep);border:1px solid var(--bmid);border-radius:12px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.5)}
+.area-sugg.show{display:block}
+.area-sugg div{padding:11px 14px;font-size:.88rem;color:var(--off);cursor:pointer;border-bottom:1px solid var(--border)}
+.area-sugg div:last-child{border-bottom:none}
+.area-sugg div:hover,.area-sugg div.act{background:var(--bdim);color:var(--white)}
+.btn-submit{width:100%;background:linear-gradient(180deg,#6FADFF 0%,#4797FF 46%,#2F82F0 100%);color:#fff;padding:16px;border-radius:100px;font-family:var(--body);font-size:1rem;font-weight:600;cursor:pointer;transition:opacity .2s,transform .2s;box-shadow:inset 0 1px 0 rgba(255,255,255,.38),0 10px 30px rgba(71,151,255,.35);border:1px solid rgba(255,255,255,.16)}
+.btn-submit:hover:not(:disabled){transform:translateY(-1px)}
+.btn-submit:disabled{opacity:.4;cursor:not-allowed}
+.callback-hint{font-size:.76rem;color:var(--faint);text-align:center;margin-top:8px}
+.callback-hint.todo{color:var(--off)}
+.form-note{font-size:.76rem;color:var(--faint);line-height:1.6;margin-top:14px;text-align:center}
+.form-err{color:#f87171;font-size:.82rem;margin-top:12px;text-align:center;display:none}
+.fld-err{display:none;color:#f87171;font-size:.74rem;margin-top:6px;line-height:1.45}
+.fld-err.on{display:block}
+#survey input.invalid{border-color:rgba(248,113,113,.55)}
+.success{display:none;text-align:center;padding:40px 26px}
+.success .badge{display:inline-flex;align-items:center;gap:8px;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green);background:rgba(34,197,94,.1);border:1px solid rgba(34,197,94,.3);border-radius:100px;padding:6px 14px;margin-bottom:20px}
+.success h2{font-size:2rem;font-weight:600;margin-bottom:12px}
+.success p{color:var(--muted);line-height:1.7;max-width:420px;margin:0 auto}
+.wz-progress{margin-bottom:22px}
+.wz-meta{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:10px}
+.wz-meta #wzLabel{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);font-weight:700}
+.wz-meta #wzTitle{font-size:.8rem;color:var(--muted)}
+.wz-bar{height:4px;border-radius:4px;background:rgba(255,255,255,.08);overflow:hidden}
+#wzFill{height:100%;width:0;background:var(--blue);border-radius:4px;transition:width .35s ease}
+.gs-step{display:none;animation:gsIn .25s ease}
+.gs-step.on{display:block}
+@keyframes gsIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.gs-q{font-family:var(--display);font-size:1.3rem;font-weight:600;color:var(--white);line-height:1.3;margin-bottom:18px;letter-spacing:-.015em}
+.wz-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:20px}
+.wz-next,.wz-back{font:inherit;font-size:.92rem;font-weight:600;border-radius:100px;padding:13px 24px;cursor:pointer;transition:background .15s,color .15s,border-color .15s,filter .15s}
+.wz-next{background:var(--blue);color:#fff;border:none;margin-left:auto}
+.wz-next:hover{filter:brightness(1.08)}
+.wz-back{background:transparent;color:var(--muted);border:1px solid var(--bmid)}
+.wz-back:hover{color:var(--white)}
+.wz-err{font-size:.82rem;color:#f87171;margin-top:10px;min-height:1.2em}
+.turnstile-wrap{margin:0}
+@media(max-width:600px){
+  .sv-card{padding:22px 16px;border-radius:18px}
+  .trade-grid{grid-template-columns:1fr 1fr}
+  .trade-ic{width:46px;height:46px}
+  .gs-q{font-size:1.15rem}
+  .wz-next,.wz-back{padding:13px 18px}
+  .hero .promise{margin-bottom:22px}
+}
 </style>
 <link rel="stylesheet" href="/footer.css">
 <link rel="stylesheet" href="/theme.css">
 <script src="/nav.js" defer></script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
 </head>
 <body>
 
@@ -178,7 +259,7 @@ h2 em{font-style:normal;color:#7d7d7d}
 <header class="site-header lp-header" id="siteHeader">
   <div class="header-inner">
     <span class="logo"><img width="810" height="285" src="/quoteleads-logo-white.png" alt="QuoteLeads" style="height:40px;width:auto;display:block"></span>
-    <a href="/get-started-onsite-ready" class="nav-cta-dark">Book a call</a>
+    <a href="#survey" class="nav-cta-dark">Request a callback</a>
   </div>
 </header>
 
@@ -189,9 +270,143 @@ h2 em{font-style:normal;color:#7d7d7d}
     <div class="ey">Onsite-Ready Leads</div>
     <h1>We run your ads and send you <span class="hl">10 <span style="white-space:nowrap">onsite-ready</span> leads</span> in your first 30 days.</h1>
     <div class="promise">Or we refund your setup.</div>
-    <p class="lede">Exclusive enquiries from homeowners in your area, qualified by our funnel and AI SMS, then sent straight to your phone or CRM for you to call and book.</p>
-    <a href="/get-started-onsite-ready" class="btn">Book a call <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0L6.6 1.4 12.2 7H0v2h12.2l-5.6 5.6L8 16l8-8z"/></svg></a>
-    <div class="ticks"><span>One-off setup</span><span>No lock-in</span><span>You keep your ad accounts &amp; data</span></div>
+    <div id="survey">
+  <div id="formView">
+    <div class="sv-head">See if you qualify, then we'll call you back</div>
+    <p class="sv-sub">A few quick questions, about 30 seconds.</p>
+    <div class="sv-card" id="gsCard">
+      <div class="wz-progress"><div class="wz-meta"><span id="wzLabel"></span><span id="wzTitle"></span></div><div class="wz-bar"><div id="wzFill"></div></div></div>
+
+      <!-- 1. Trade -->
+      <div class="gs-step" data-title="Your trade">
+        <div class="gs-q">What trade are you in?</div>
+        <input type="hidden" id="trade" value="">
+        <div class="goal-grid trade-grid">
+          <label class="goal-opt"><input type="radio" name="tradePick" value="Solar + Battery">
+            <div class="goal-box"><img class="trade-ic" src="/trade-icons/solar-battery.webp" alt="" width="60" height="60"><div class="goal-vol">Solar + Battery</div></div></label>
+          <label class="goal-opt"><input type="radio" name="tradePick" value="Batteries">
+            <div class="goal-box"><img class="trade-ic" src="/trade-icons/batteries.webp" alt="" width="60" height="60"><div class="goal-vol">Batteries</div></div></label>
+          <label class="goal-opt"><input type="radio" name="tradePick" value="Roofing">
+            <div class="goal-box"><img class="trade-ic" src="/trade-icons/roofing.webp" alt="" width="60" height="60"><div class="goal-vol">Roofing</div></div></label>
+          <label class="goal-opt"><input type="radio" name="tradePick" value="HVAC">
+            <div class="goal-box"><img class="trade-ic" src="/trade-icons/hvac.webp" alt="" width="60" height="60"><div class="goal-vol">HVAC</div></div></label>
+          <label class="goal-opt"><input type="radio" name="tradePick" value="Kitchens">
+            <div class="goal-box"><img class="trade-ic" src="/trade-icons/kitchens.webp" alt="" width="60" height="60"><div class="goal-vol">Kitchens</div></div></label>
+          <label class="goal-opt"><input type="radio" name="tradePick" value="Bathrooms">
+            <div class="goal-box"><img class="trade-ic" src="/trade-icons/bathrooms.webp" alt="" width="60" height="60"><div class="goal-vol">Bathrooms</div></div></label>
+          <label class="goal-opt goal-wide"><input type="radio" name="tradePick" value="Other">
+            <div class="goal-box"><div class="goal-vol">Other</div></div></label>
+        </div>
+        <div class="wz-err"></div>
+      </div>
+
+      <!-- Fit question 1 of 4 -->
+      <div class="gs-step" data-title="Quick fit check">
+        <div class="fit-q" data-q="Do you have capacity to quote at least 10-20 new jobs in the next 30 days?">
+          <div class="gs-q">Do you have capacity to quote at least 10-20 new jobs in the next 30 days?</div>
+          <div class="fit-opts fit-big">
+            <label class="goal-opt"><input type="radio" name="fit_capacity" value="Yes"><div class="goal-box"><div class="goal-vol">Yes</div></div></label>
+            <label class="goal-opt"><input type="radio" name="fit_capacity" value="No"><div class="goal-box"><div class="goal-vol">No</div></div></label>
+          </div>
+        </div>
+        <div class="wz-nav"><button type="button" class="wz-back" onclick="gsGo(-1)">&larr; Back</button><span></span></div>
+        <div class="wz-err"></div>
+      </div>
+
+      <!-- Fit question 2 of 4 -->
+      <div class="gs-step" data-title="Quick fit check">
+        <div class="fit-q" data-q="This is not pay per lead. Are you OK paying an upfront setup fee and funding your ads directly with Meta?">
+          <div class="gs-q">This is not pay per lead. Are you OK paying an upfront setup fee and funding your ads directly with Meta?</div>
+          <div class="fit-opts fit-big">
+            <label class="goal-opt"><input type="radio" name="fit_pricing" value="Yes"><div class="goal-box"><div class="goal-vol">Yes</div></div></label>
+            <label class="goal-opt"><input type="radio" name="fit_pricing" value="No"><div class="goal-box"><div class="goal-vol">No</div></div></label>
+          </div>
+        </div>
+        <div class="wz-nav"><button type="button" class="wz-back" onclick="gsGo(-1)">&larr; Back</button><span></span></div>
+        <div class="wz-err"></div>
+      </div>
+
+      <!-- Fit question 3 of 4 -->
+      <div class="gs-step" data-title="Quick fit check">
+        <div class="fit-q" data-q="Can you call new leads back the same day to book the quote?">
+          <div class="gs-q">Can you call new leads back the same day to book the quote?</div>
+          <div class="fit-opts fit-big">
+            <label class="goal-opt"><input type="radio" name="fit_callback" value="Yes"><div class="goal-box"><div class="goal-vol">Yes</div></div></label>
+            <label class="goal-opt"><input type="radio" name="fit_callback" value="No"><div class="goal-box"><div class="goal-vol">No</div></div></label>
+          </div>
+        </div>
+        <div class="wz-nav"><button type="button" class="wz-back" onclick="gsGo(-1)">&larr; Back</button><span></span></div>
+        <div class="wz-err"></div>
+      </div>
+
+      <!-- Fit question 4 of 4 -->
+      <div class="gs-step" data-title="Quick fit check">
+        <div class="fit-q" data-q="Do you service at least a 50km radius?">
+          <div class="gs-q">Do you service at least a 50km radius?</div>
+          <div class="fit-opts fit-big">
+            <label class="goal-opt"><input type="radio" name="fit_radius" value="Yes"><div class="goal-box"><div class="goal-vol">Yes</div></div></label>
+            <label class="goal-opt"><input type="radio" name="fit_radius" value="No"><div class="goal-box"><div class="goal-vol">No</div></div></label>
+          </div>
+        </div>
+        <div class="wz-nav"><button type="button" class="wz-back" onclick="gsGo(-1)">&larr; Back</button><span></span></div>
+        <div class="wz-err"></div>
+      </div>
+
+      <!-- Not a fit: shown instead of the steps when any answer is No. Nothing is sent. -->
+      <div class="dq" id="dqView">
+        <div class="gs-q">Thanks for being upfront.</div>
+        <p>Based on that answer, we're not the right fit right now, so we can't take this further.</p>
+        <button type="button" class="wz-back" onclick="dqBack()">&larr; Change my answer</button>
+      </div>
+
+      <!-- 3. Who -->
+      <div class="gs-step" data-title="About you">
+        <div class="gs-q">Who are we talking to?</div>
+        <div class="fld"><label class="fld-label" for="name">Your name <span class="req">*</span></label>
+          <input type="text" id="name" autocomplete="name" placeholder="Full name"></div>
+        <div class="fld"><label class="fld-label" for="company">Company name <span class="req">*</span></label>
+          <input type="text" id="company" autocomplete="organization" placeholder="Business name"></div>
+        <div class="wz-nav"><button type="button" class="wz-back" onclick="gsGo(-1)">&larr; Back</button><button type="button" class="wz-next" onclick="gsGo(1)">Continue &rarr;</button></div>
+        <div class="wz-err"></div>
+      </div>
+
+      <!-- 4. Contact -->
+      <div class="gs-step" data-title="How to reach you">
+        <div class="gs-q">Where should we call you?</div>
+        <div class="fld"><label class="fld-label" for="phone">Phone <span class="req">*</span></label>
+          <input type="tel" id="phone" autocomplete="tel" placeholder="04XX XXX XXX"><div class="fld-err" id="phoneErr">Enter an Australian mobile or landline, for example 0412 345 678.</div></div>
+        <div class="fld"><label class="fld-label" for="email">Email <span class="req">*</span></label>
+          <input type="email" id="email" autocomplete="email" placeholder="you@business.com.au"><div class="fld-err" id="emailErr">That email does not look right - check for a typo.</div></div>
+        <div class="wz-nav"><button type="button" class="wz-back" onclick="gsGo(-1)">&larr; Back</button><button type="button" class="wz-next" onclick="gsGo(1)">Continue &rarr;</button></div>
+        <div class="wz-err"></div>
+      </div>
+
+      <!-- 5. Area + send -->
+      <div class="gs-step" data-title="Last one">
+        <div class="gs-q">Where are you based?</div>
+        <div class="fld">
+          <div class="area-wrap">
+            <input type="text" id="area" autocomplete="off" placeholder="Suburb or postcode, e.g. Carindale or 4152">
+            <div class="area-sugg" id="areaSugg"></div>
+          </div>
+        </div>
+        <button class="btn-submit" id="callbackBtn" type="button" disabled onclick="submitGetStarted()">Request a callback</button>
+        <p class="callback-hint" id="callbackHint">We'll ring you during business hours (AEST).</p>
+        <div class="form-err" id="formErr"></div>
+        <div class="wz-nav"><button type="button" class="wz-back" onclick="gsGo(-1)">&larr; Back</button><span></span></div>
+        <p class="form-note">By continuing you agree to receive communications from QuoteLeads. View our <a href="/privacy" style="color:var(--muted)">Privacy Policy</a>.</p>
+      </div>
+
+      <div class="turnstile-wrap"><div id="turnstile-container"></div></div>
+    </div>
+  </div>
+  <div class="success" id="successView">
+    <div class="badge"><span>✓</span> Request received</div>
+    <h2>Thanks, we'll call you shortly.</h2>
+    <p>We've got your details. Someone from our team will ring you during business hours (AEST) to talk it through and answer any questions. Keep an eye on your phone.</p>
+  </div>
+    </div>
+    <div class="ticks"><span>Free callback, no obligation</span><span>One-off setup</span><span>No lock-in</span><span>You keep your ad accounts &amp; data</span></div>
     <div class="hero-shot"><img src="/assets/img/hq-pipeline-dark.webp" width="1190" height="445" alt="QuoteLeads HQ pipeline showing leads moving from new lead to quoted"></div>
   </div>
 </section>
@@ -316,7 +531,7 @@ h2 em{font-style:normal;color:#7d7d7d}
       <details class="card"><summary>What if you send fewer than 10 in 30 days?</summary><p>We refund your setup fee in full, as long as the guarantee conditions were met. Ad spend paid to Meta isn't refunded.</p></details>
       <details class="card"><summary>Is there a monthly fee?</summary><p>Setup is a one-off fee. After your first 30 days, monthly management is optional. Your ad spend is paid directly to Meta.</p></details>
       <details class="card"><summary>Who owns the ad account and the leads?</summary><p>You do. The ads run in your own ad account and the leads and data are yours. There's no lock-in, and if you stop, you keep everything.</p></details>
-      <details class="card"><summary>How fast can we start?</summary><p>Book a call and we'll check your trade and service area are a fit, then walk you through setup. Your 30 days start once your ads are live.</p></details>
+      <details class="card"><summary>How fast can we start?</summary><p>Request a callback and we'll check your trade and service area are a fit, then walk you through setup. Your 30 days start once your ads are live.</p></details>
     </div>
   </div>
 </section>
@@ -325,8 +540,8 @@ h2 em{font-style:normal;color:#7d7d7d}
 <section class="final">
   <div class="wrap">
     <h2>10 <span style="white-space:nowrap">onsite-ready</span> leads in 30 days, <span>or your setup back.</span></h2>
-    <p class="lede" style="margin:0 auto 34px">Book a quick call and we'll tell you straight whether it'll work for your trade and area.</p>
-    <a href="/get-started-onsite-ready" class="btn">Book a call <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0L6.6 1.4 12.2 7H0v2h12.2l-5.6 5.6L8 16l8-8z"/></svg></a>
+    <p class="lede" style="margin:0 auto 34px">Request a callback and we'll tell you straight whether it'll work for your trade and area.</p>
+    <a href="#survey" class="btn">Request a callback <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0L6.6 1.4 12.2 7H0v2h12.2l-5.6 5.6L8 16l8-8z"/></svg></a>
     <p class="fine">Full terms in the agreement. Ad spend paid directly to Meta. No lock-in.</p>
   </div>
 </section>
@@ -390,6 +605,263 @@ if(mobBtn&&mobMenu){
   mobMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mobMenu.classList.remove('open')));
 }
 document.querySelectorAll('.faq details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)document.querySelectorAll('.faq details[open]').forEach(o=>{if(o!==d)o.open=false})}));
+
+var turnstileToken='',turnstileRendered=false;
+function renderTurnstile(){
+  if(turnstileRendered||typeof turnstile==='undefined')return;
+  turnstileRendered=true;
+  turnstile.render('#turnstile-container',{
+    sitekey:'0x4AAAAAABj4xsGpuNPXeW_7',
+    theme:'dark',appearance:'interaction-only',
+    callback:function(token){turnstileToken=token;refreshSubmit();},
+    'expired-callback':function(){turnstileToken='';refreshSubmit();}
+  });
+}
+var _tsTimer=setInterval(function(){if(typeof turnstile!=='undefined'){clearInterval(_tsTimer);renderTurnstile();}},200);
+
+var FIT=[].slice.call(document.querySelectorAll('.fit-q'));
+function fitAnswers(){
+  return FIT.map(function(el){
+    var c=el.querySelector('input:checked');
+    return {q:el.dataset.q,a:c?c.value:''};
+  });
+}
+function fitDone(){return fitAnswers().every(function(x){return !!x.a;});}
+function fitFailed(){return fitAnswers().some(function(x){return x.a==='No';});}
+var NICHE_MAP={'All Solar':'solar','Solar + Battery':'solar_and_battery','Batteries':'battery_retrofit','Battery Retrofit':'battery_retrofit','HVAC':'hvac','Roofing':'roofing','Kitchens':'kitchen_renovation','Bathrooms':'bathroom_renovation','Renovation':'renovation','Other':''};
+function fields(){
+  return {
+    trade:document.getElementById('trade').value,
+    fit:fitAnswers(),
+    name:document.getElementById('name').value.trim(),
+    company:document.getElementById('company').value.trim(),
+    email:document.getElementById('email').value.trim(),
+    phone:document.getElementById('phone').value.trim(),
+    area:document.getElementById('area').value.trim()
+  };
+}
+var EMAIL_RE=/^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/;
+function emailOk(v){return EMAIL_RE.test(v);}
+function phoneOk(v){
+  var d=v.replace(/[\s()\-.]/g,'').replace(/^\+?61/,'0');
+  return /^0[2-478]\d{8}$/.test(d)||/^1[38]00\d{6}$/.test(d)||/^13\d{4}$/.test(d);
+}
+function coreValid(){
+  var f=fields();
+  return !!(f.trade&&f.name&&f.company&&emailOk(f.email)&&phoneOk(f.phone)&&f.area);
+}
+function callbackValid(){return coreValid()&&fitDone()&&!fitFailed()&&!!turnstileToken;}
+
+function missingBits(){
+  var f=fields(),m=[];
+  if(!f.trade)m.push('your trade');
+  if(!fitDone())m.push('answers to the fit questions');
+  if(!f.name)m.push('your name');
+  if(!f.company)m.push('your company name');
+  if(!emailOk(f.email))m.push('a valid email');
+  if(!phoneOk(f.phone))m.push('a valid phone number');
+  if(!f.area)m.push('your suburb or postcode');
+  if(!turnstileToken)m.push('the security check to finish');
+  return m;
+}
+function refreshSubmit(){
+  var ok=callbackValid();
+  document.getElementById('callbackBtn').disabled=!ok;
+  var hint=document.getElementById('callbackHint');
+  if(!hint)return;
+  if(ok){
+    hint.textContent="We'll ring you during business hours (AEST).";
+    hint.classList.remove('todo');
+  }else{
+    var m=missingBits(),txt;
+    if(m.length===1&&!turnstileToken){txt='Finishing a quick security check\u2026';}
+    else if(m.length===1){txt='Just add '+m[0]+' to continue.';}
+    else if(m.length===2){txt='Add '+m[0]+' and '+m[1]+' to continue.';}
+    else{txt='Add '+m.slice(0,-1).join(', ')+' and '+m[m.length-1]+' to continue.';}
+    hint.textContent=txt;
+    hint.classList.add('todo');
+  }
+}
+function markField(id,errId,valid){
+  var el=document.getElementById(id),err=document.getElementById(errId);
+  if(!el||!err)return;
+  var show=el.value.trim()!==''&&!valid;
+  err.classList.toggle('on',show);
+  el.classList.toggle('invalid',show);
+}
+['email','phone'].forEach(function(id){
+  var el=document.getElementById(id);
+  if(!el)return;
+  el.addEventListener('blur',function(){
+    if(id==='email')markField('email','emailErr',emailOk(el.value.trim()));
+    else markField('phone','phoneErr',phoneOk(el.value.trim()));
+  });
+  el.addEventListener('input',function(){
+    var err=document.getElementById(id+'Err');
+    if(err&&err.classList.contains('on')){
+      var good=id==='email'?emailOk(el.value.trim()):phoneOk(el.value.trim());
+      if(good){err.classList.remove('on');el.classList.remove('invalid');}
+    }
+  });
+});
+document.querySelectorAll('#formView input').forEach(function(el){
+  el.addEventListener('input',refreshSubmit);el.addEventListener('change',refreshSubmit);
+});
+refreshSubmit();
+
+var GS={steps:[].slice.call(document.querySelectorAll('.gs-step')),i:0};
+function gsShow(i,scroll){
+  GS.i=i;
+  GS.steps.forEach(function(el,j){el.classList.toggle('on',j===i);});
+  var n=GS.steps.length;
+  document.getElementById('wzLabel').textContent='Step '+(i+1)+' of '+n;
+  document.getElementById('wzTitle').textContent=GS.steps[i].dataset.title||'';
+  document.getElementById('wzFill').style.width=((i+1)/n*100)+'%';
+  document.querySelectorAll('.gs-step .wz-err').forEach(function(e){e.textContent='';});
+  refreshSubmit();
+  var first=GS.steps[i].querySelector('input[type=text],input[type=tel],input[type=email]');
+  if(first&&window.matchMedia('(min-width:700px)').matches)setTimeout(function(){first.focus();},60);
+  if(scroll!==false){var c=document.getElementById('gsCard');if(c.getBoundingClientRect().top<70)c.scrollIntoView({behavior:'smooth',block:'start'});}
+}
+function gsCheck(i){
+  var f=fields();
+  if(i===0&&!f.trade)return 'Pick your trade to continue.';
+  if(i>=1&&i<=4){var a=fitAnswers()[i-1].a;if(!a)return 'Pick Yes or No to continue.';if(a==='No')return 'We can only continue if every answer is Yes.';}
+  if(i===5){if(!f.name)return 'Add your name to continue.';if(!f.company)return 'Add your company name to continue.';}
+  if(i===6){
+    if(!phoneOk(f.phone)){markField('phone','phoneErr',false);return 'Add a valid Australian phone number.';}
+    if(!emailOk(f.email)){markField('email','emailErr',false);return 'Add a valid email address.';}
+  }
+  return '';
+}
+function dqBack(){
+  document.getElementById('gsCard').classList.remove('dq-on');document.getElementById('dqView').classList.remove('on');
+  gsShow(GS.i);
+}
+function gsGo(d){
+  if(d>0){var m=gsCheck(GS.i);if(m){GS.steps[GS.i].querySelector('.wz-err').textContent=m;return;}}
+  gsShow(Math.max(0,Math.min(GS.steps.length-1,GS.i+d)));
+}
+document.querySelectorAll('input[name="tradePick"]').forEach(function(r){
+  r.addEventListener('change',function(){document.getElementById('trade').value=r.value;refreshSubmit();setTimeout(function(){gsGo(1);},180);});
+});
+document.querySelectorAll('.fit-q input').forEach(function(r){
+  r.addEventListener('click',function(){
+    refreshSubmit();
+    if(r.value==='Yes')setTimeout(function(){gsGo(1);},180);
+    else setTimeout(function(){document.getElementById('gsCard').classList.add('dq-on');document.getElementById('dqView').classList.add('on');},180);
+  });
+});
+['name','company','phone','email'].forEach(function(id){
+  document.getElementById(id).addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();gsGo(1);}});
+});
+(function(){
+  var start=0;
+  try{var t=new URLSearchParams(location.search).get('trade');
+    var r=t&&[].filter.call(document.querySelectorAll('input[name="tradePick"]'),function(x){return x.value===t;})[0];
+    if(r){r.checked=true;document.getElementById('trade').value=t;start=1;}}catch(e){}
+  gsShow(start,false);
+})();
+
+function basePayload(){
+  var f=fields();
+  var parts=f.name.split(/\s+/);
+  return {
+    source:'onsite-ready-leads',
+    offer:'Onsite-Ready Leads',
+    trade:f.trade,
+    niche:NICHE_MAP[f.trade]||'',
+    fit_answers:f.fit,
+    name:f.name,
+    first_name:parts[0]||'',
+    last_name:parts.slice(1).join(' '),
+    company:f.company,
+    email:f.email,
+    phone:f.phone,
+    service_area:document.getElementById('area').value.trim(),
+    submitted_at:new Date().toISOString(),
+    page_url:location.href
+  };
+}
+
+(function(){
+  var GEO='https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/suggest';
+  var input=document.getElementById('area'),box=document.getElementById('areaSugg');
+  var items=[],active=-1,timer=null,req=0;
+  function render(){
+    box.innerHTML='';
+    items.forEach(function(t,i){
+      var d=document.createElement('div');d.textContent=t;if(i===active)d.className='act';
+      d.addEventListener('mousedown',function(e){e.preventDefault();pick(i);});
+      box.appendChild(d);
+    });
+    box.classList.toggle('show',items.length>0);
+  }
+  function pick(i){if(items[i])input.value=items[i];items=[];active=-1;render();refreshSubmit();}
+  input.addEventListener('input',function(){
+    clearTimeout(timer);var q=input.value.trim();
+    if(q.length<2){items=[];render();return;}
+    timer=setTimeout(function(){
+      var my=++req;
+      fetch(GEO+'?f=json&countryCode=AUS&maxSuggestions=6&category='+encodeURIComponent('Postal,City,Neighborhood,District,Populated Place')+'&text='+encodeURIComponent(q))
+        .then(function(r){return r.json();})
+        .then(function(d){
+          if(my!==req)return;
+          items=(d.suggestions||[]).filter(function(x){return !x.isCollection;}).map(function(x){return x.text.replace(/,\s*AUS$/,'');});
+          active=-1;render();
+        }).catch(function(){items=[];render();});
+    },220);
+  });
+  input.addEventListener('keydown',function(e){
+    if(!items.length)return;
+    if(e.key==='ArrowDown'){e.preventDefault();active=(active+1)%items.length;render();}
+    else if(e.key==='ArrowUp'){e.preventDefault();active=(active-1+items.length)%items.length;render();}
+    else if(e.key==='Enter'&&active>=0){e.preventDefault();pick(active);}
+    else if(e.key==='Escape'){items=[];render();}
+  });
+  input.addEventListener('blur',function(){items=[];render();});
+})();
+
+var PIPELINE_URL='https://wjadekgptkstfdootuol.supabase.co/functions/v1/callback-request';
+var WEBHOOK='https://hook.eu2.make.com/yshzuyu34mjslnmrufh3krwrcyyl8my8';
+async function submitGetStarted(){
+  if(!callbackValid())return;
+  var btn=document.getElementById('callbackBtn'),err=document.getElementById('formErr');
+  err.style.display='none';btn.disabled=true;btn.textContent='Sending…';
+  var base=basePayload();
+  var payload=Object.assign({},base,{request_type:'callback',callback_window:'business hours (AEST)',turnstile_token:turnstileToken});
+  try{
+    var res=await fetch(PIPELINE_URL,{
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({
+        name:base.name,
+        company:base.company,
+        email:base.email,
+        phone:base.phone,
+        niche:base.niche,                 // the slug this page already maps to
+        trade:base.trade||'',             // the label they actually picked
+        offer:'Onsite-Ready Leads',
+        answers:base.fit_answers,
+        postcode:base.service_area||'',   // shown as "Service area" on the card and email
+        turnstile_token:turnstileToken,   // verified server-side
+        source:'quoteleads.com.au/onsite-ready-leads',
+        channel:(new URLSearchParams(location.search).get('utm_source'))||'meta'
+      })
+    });
+    if(!res.ok)throw new Error('HTTP '+res.status);
+    fetch(WEBHOOK,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),keepalive:true}).catch(function(e){console.error('Make webhook error:',e);});
+    try{if(window.fbq)fbq('track','Lead');if(window.gtag)gtag('event','generate_lead');}catch(e){}
+    document.getElementById('formView').style.display='none';
+    document.getElementById('successView').style.display='block';
+    document.getElementById('survey').scrollIntoView({behavior:'smooth',block:'start'});
+  }catch(e){
+    turnstileToken='';try{if(window.turnstile)turnstile.reset('#turnstile-container');}catch(_){}
+    err.textContent='Something went wrong sending your request. Please try again, or email contact@quoteleads.com.au.';
+    err.style.display='block';btn.disabled=false;btn.textContent='Request a callback';
+  }
+}
+
 </script>
 
 </body>
