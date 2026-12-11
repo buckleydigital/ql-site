@@ -764,28 +764,6 @@ body.pay-open #cur,body.pay-open #curR{display:none}
               <div class="trade-check"><svg viewBox="0 0 10 8"><path d="M1 4l3 3 5-6" stroke-width="1.8"/></svg></div>
             </button>
 
-            <button class="trade-card" data-niche="battery-retrofit" onclick="selectTrade(this)">
-              <div class="trade-ico">
-                <img src="/battery-retrofit-leads-au.png" alt="" width="263" height="263" decoding="async">
-              </div>
-              <div class="trade-info">
-                <div class="trade-name">Batteries</div>
-                <div class="trade-price dim" id="price-battery-retrofit">&nbsp;</div>
-              </div>
-              <div class="trade-check"><svg viewBox="0 0 10 8"><path d="M1 4l3 3 5-6" stroke-width="1.8"/></svg></div>
-            </button>
-
-            <button class="trade-card" data-niche="roofing" onclick="selectTrade(this)">
-              <div class="trade-ico">
-                <img src="/roofing-leads-au.png" alt="" width="263" height="263" decoding="async">
-              </div>
-              <div class="trade-info">
-                <div class="trade-name">Roofing</div>
-                <div class="trade-price dim" id="price-roofing">&nbsp;</div>
-              </div>
-              <div class="trade-check"><svg viewBox="0 0 10 8"><path d="M1 4l3 3 5-6" stroke-width="1.8"/></svg></div>
-            </button>
-
             <button class="trade-card" data-niche="hvac" onclick="selectTrade(this)">
               <div class="trade-ico">
                 <img src="/hvac-leads-au.png" alt="" width="263" height="263" decoding="async">
@@ -793,28 +771,6 @@ body.pay-open #cur,body.pay-open #curR{display:none}
               <div class="trade-info">
                 <div class="trade-name">HVAC</div>
                 <div class="trade-price dim" id="price-hvac">&nbsp;</div>
-              </div>
-              <div class="trade-check"><svg viewBox="0 0 10 8"><path d="M1 4l3 3 5-6" stroke-width="1.8"/></svg></div>
-            </button>
-
-            <button class="trade-card" data-niche="kitchen-renovation" onclick="selectTrade(this)">
-              <div class="trade-ico">
-                <img src="/kitchen-renovation-leads-au.png" alt="" width="263" height="263" decoding="async">
-              </div>
-              <div class="trade-info">
-                <div class="trade-name">Kitchens</div>
-                <div class="trade-price dim" id="price-kitchen-renovation">&nbsp;</div>
-              </div>
-              <div class="trade-check"><svg viewBox="0 0 10 8"><path d="M1 4l3 3 5-6" stroke-width="1.8"/></svg></div>
-            </button>
-
-            <button class="trade-card" data-niche="bathroom-renovation" onclick="selectTrade(this)">
-              <div class="trade-ico">
-                <img src="/renovation-leads-au.png" alt="" width="263" height="263" decoding="async">
-              </div>
-              <div class="trade-info">
-                <div class="trade-name">Bathrooms</div>
-                <div class="trade-price dim" id="price-bathroom-renovation">&nbsp;</div>
               </div>
               <div class="trade-check"><svg viewBox="0 0 10 8"><path d="M1 4l3 3 5-6" stroke-width="1.8"/></svg></div>
             </button>
@@ -1397,7 +1353,7 @@ if (new URLSearchParams(location.search).get('cancelled') === 'true') {
   document.getElementById('cancelledBanner').style.display = 'flex';
 }
 
-const PPL_TRADES = ['solar-and-battery','battery-retrofit','roofing','hvac','kitchen-renovation','bathroom-renovation'];
+const PPL_TRADES = ['solar-and-battery','hvac'];
 const FROM_PRICES = {};
 let FROM_LOADING = true;
 async function loadFromPrices() {
