@@ -13,10 +13,10 @@
     ['HVAC', '/hvac-leads', '/hvac-leads-au.png'],
     ['Kitchens', '/kitchen-renovation-leads', '/kitchen-renovation-leads-au.png'],
     ['Bathrooms', '/bathroom-renovation-leads', '/renovation-leads-au.png'],
-    ['Decks, Pergolas and Patios', '/get-started?trade=Decks%2C+Pergolas+and+Patios', '/trade-icons/decking.webp'],
-    ['Painting', '/get-started?trade=Painting', '/trade-icons/painting.webp'],
-    ['Pools', '/get-started?trade=Pools', '/trade-icons/pools.webp'],
-    ['Landscaping', '/get-started?trade=Landscaping', '/trade-icons/landscaping.webp']
+    ['Decks, Pergolas and Patios', '/decking-leads', '/trade-icons/decking.webp'],
+    ['Painting', '/painting-leads', '/trade-icons/painting.webp'],
+    ['Pools', '/pool-leads', '/trade-icons/pools.webp'],
+    ['Landscaping', '/landscaping-leads', '/trade-icons/landscaping.webp']
   ];
   var chev = '<svg class="dd-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg>';
   var arrow = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg>';
