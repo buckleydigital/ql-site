@@ -126,32 +126,6 @@
         timeframe: { k: 'Almost done', h: 'When do you want to start?',
           o: [['ASAP', 'As soon as possible'], ['1 to 3 months', 'Within 1 to 3 months'], ['3 to 6 months', '3 to 6 months'], ['Researching', 'Just researching for now']] }
       } }),
-    painting: ext(QUOTE, {
-      order: ['what', 'property', 'storeys', 'budget', 'ownership', 'timeframe'],
-      q: {
-        what: { k: "Let's get started", h: 'What needs painting?',
-          o: [['Exterior', 'Exterior', 'walls, trims, eaves'], ['Interior', 'Interior', 'walls and ceilings'], ['Both', 'Inside and out', 'the whole home'], ['Roof', 'Roof', 'restoration and recoat']] },
-        property: { k: 'Your property', h: 'What type of property is it?', o: [['House', 'House'], ['Townhouse', 'Townhouse'], ['Apartment', 'Apartment'], ['Commercial', 'Commercial']] },
-        storeys: { k: 'Your property', h: 'How many storeys?', o: [['Single', 'Single storey'], ['Double', 'Double storey'], ['Three+', 'Three or more']] },
-        budget: { k: 'Your budget', h: "What's your budget?", o: [['Under $5k', 'Under $5k'], ['$5k to $10k', '$5k to $10k'], ['$10k to $20k', '$10k to $20k'], ['$20k+', '$20k+']] },
-        ownership: OWN,
-        timeframe: { k: 'Almost done', h: 'When do you want to start?',
-          o: [['ASAP', 'As soon as possible'], ['1 to 3 months', 'Within 1 to 3 months'], ['3 to 6 months', '3 to 6 months'], ['Researching', 'Just researching for now']] }
-      } }),
-    pools: ext(QUOTE, {
-      contactH: 'Great, you qualify for a free site assessment. Where should we reach you?',
-      cta: 'Book My Free Assessment', upload: ', can upload photos of the yard', uploadField: 'Upload photos of your yard (optional)',
-      order: ['what', 'type', 'access', 'budget', 'ownership', 'timeframe'],
-      q: {
-        what: { k: "Let's get started", h: 'What are you looking for?',
-          o: [['New pool', 'New pool', 'in-ground'], ['Renovation', 'Renovation', 'resurface or retile'], ['Plunge pool', 'Plunge pool', 'small yard'], ['Not sure', 'Not sure', 'help me decide']] },
-        type: { k: 'The job', h: 'What type of pool?', when: when('what', 'New pool')(), o: [['Concrete', 'Concrete'], ['Fibreglass', 'Fibreglass'], ['Not sure', 'Not sure yet']] },
-        access: { k: 'Your yard', h: 'How is access to the backyard?', o: [['Good', 'Good, side access'], ['Tight', 'Tight, narrow side'], ['Not sure', 'Not sure']] },
-        budget: { k: 'Your budget', h: "What's your budget?", o: [['Under $50k', 'Under $50k'], ['$50k to $80k', '$50k to $80k'], ['$80k to $120k', '$80k to $120k'], ['$120k+', '$120k+']] },
-        ownership: OWN,
-        timeframe: { k: 'Almost done', h: 'When do you want to start?',
-          o: [['ASAP', 'As soon as possible'], ['1 to 3 months', 'Within 1 to 3 months'], ['3 to 6 months', '3 to 6 months'], ['Researching', 'Just researching for now']] }
-      } }),
     landscaping: ext(QUOTE, {
       contactH: 'Great, you qualify for a free site visit. Where should we reach you?',
       cta: 'Book My Free Site Visit', upload: ', can upload photos of the yard', uploadField: 'Upload photos of your yard (optional)',

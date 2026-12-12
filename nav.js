@@ -14,8 +14,6 @@
     ['Kitchens', '/kitchen-renovation-leads', '/kitchen-renovation-leads-au.png'],
     ['Bathrooms', '/bathroom-renovation-leads', '/renovation-leads-au.png'],
     ['Decks, Pergolas and Patios', '/decking-leads', '/decking-leads-au.png'],
-    ['Painting', '/painting-leads', '/painting-leads-au.png'],
-    ['Pools', '/pool-leads', '/pool-leads-au.png'],
     ['Landscaping', '/landscaping-leads', '/landscaping-leads-au.png']
   ];
   var chev = '<svg class="dd-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg>';

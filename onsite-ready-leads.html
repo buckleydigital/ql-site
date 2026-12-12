@@ -296,10 +296,6 @@ h2 em{font-style:normal;color:#7d7d7d}
             <div class="goal-box"><img class="trade-ic" src="/trade-icons/bathrooms.webp" alt="" width="60" height="60"><div class="goal-vol">Bathrooms</div></div></label>
           <label class="goal-opt"><input type="radio" name="tradePick" value="Decks, Pergolas and Patios">
             <div class="goal-box"><img class="trade-ic" src="/trade-icons/decking.webp" alt="" width="60" height="60"><div class="goal-vol">Decks, Pergolas and Patios</div></div></label>
-          <label class="goal-opt"><input type="radio" name="tradePick" value="Painting">
-            <div class="goal-box"><img class="trade-ic" src="/trade-icons/painting.webp" alt="" width="60" height="60"><div class="goal-vol">Painting</div></div></label>
-          <label class="goal-opt"><input type="radio" name="tradePick" value="Pools">
-            <div class="goal-box"><img class="trade-ic" src="/trade-icons/pools.webp" alt="" width="60" height="60"><div class="goal-vol">Pools</div></div></label>
           <label class="goal-opt"><input type="radio" name="tradePick" value="Landscaping">
             <div class="goal-box"><img class="trade-ic" src="/trade-icons/landscaping.webp" alt="" width="60" height="60"><div class="goal-vol">Landscaping</div></div></label>
           <label class="goal-opt goal-wide"><input type="radio" name="tradePick" value="Other">
@@ -511,8 +507,6 @@ h2 em{font-style:normal;color:#7d7d7d}
       <div class="card trade"><img src="/kitchen-renovation-leads-au.png" alt="" width="350" height="350"><b>Kitchens</b></div>
       <div class="card trade"><img src="/renovation-leads-au.png" alt="" width="263" height="263"><b>Bathrooms</b></div>
       <div class="card trade"><img src="/decking-leads-au.png" alt="" width="263" height="263"><b>Decks, Pergolas and Patios</b></div>
-      <div class="card trade"><img src="/painting-leads-au.png" alt="" width="263" height="263"><b>Painting</b></div>
-      <div class="card trade"><img src="/pool-leads-au.png" alt="" width="263" height="263"><b>Pools</b></div>
       <div class="card trade"><img src="/landscaping-leads-au.png" alt="" width="263" height="263"><b>Landscaping</b></div>
     </div>
   </div>
@@ -581,8 +575,6 @@ h2 em{font-style:normal;color:#7d7d7d}
           <li><a href="/kitchen-renovation-leads">Kitchens</a></li>
           <li><a href="/bathroom-renovation-leads">Bathrooms</a></li>
           <li><a href="/decking-leads">Decks, Pergolas and Patios</a></li>
-          <li><a href="/painting-leads">Painting</a></li>
-          <li><a href="/pool-leads">Pools</a></li>
           <li><a href="/landscaping-leads">Landscaping</a></li>
         </ul>
       </nav>
@@ -644,7 +636,7 @@ function fitAnswers(){
 }
 function fitDone(){return fitAnswers().every(function(x){return !!x.a;});}
 function fitFailed(){return fitAnswers().some(function(x){return x.a==='No';});}
-var NICHE_MAP={'All Solar':'solar','Solar + Battery':'solar_and_battery','Batteries':'battery_retrofit','Battery Retrofit':'battery_retrofit','HVAC':'hvac','Roofing':'roofing','Kitchens':'kitchen_renovation','Bathrooms':'bathroom_renovation','Renovation':'renovation','Decks, Pergolas and Patios':'decking','Painting':'painting','Pools':'pools','Landscaping':'landscaping','Other':''};
+var NICHE_MAP={'All Solar':'solar','Solar + Battery':'solar_and_battery','Batteries':'battery_retrofit','Battery Retrofit':'battery_retrofit','HVAC':'hvac','Roofing':'roofing','Kitchens':'kitchen_renovation','Bathrooms':'bathroom_renovation','Renovation':'renovation','Decks, Pergolas and Patios':'decking','Landscaping':'landscaping','Other':''};
 function fields(){
   return {
     trade:document.getElementById('trade').value,
