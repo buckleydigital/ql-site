@@ -310,3 +310,4 @@ p a:not([class]):hover,section li a:not([class]):hover,.faq-a a:not([class]):hov
 .ql-foot-logo img{height:38px!important;width:auto!important;margin-left:-10px} /* image has ~27% clear space on the left; pull it back so the icon lines up with the text */
 /* no grain overlay */
 body::after,body::before{display:none!important}
+@media(max-width:600px){.cmp-tbl.cmp-tbl4{grid-template-columns:1.1fr 1fr 1fr 1fr!important}.cmp-tbl.cmp-tbl4>div{padding-left:6px!important;padding-right:6px!important;font-size:.78rem!important;overflow-wrap:anywhere}.cmp-tbl.cmp-tbl4>div:nth-child(14),.cmp-tbl.cmp-tbl4>div:nth-child(15){font-size:1.4rem!important}.cmp-tbl.cmp-tbl4>div:nth-child(13){font-size:.78rem!important;overflow-wrap:normal;word-break:normal;hyphens:auto}}
