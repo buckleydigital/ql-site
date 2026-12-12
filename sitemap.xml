@@ -305,4 +305,12 @@
     <priority>0.6</priority>
   </url>
 
+  <!-- Hiring -->
+  <url>
+    <loc>https://quoteleads.com.au/hiring</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
 </urlset>
