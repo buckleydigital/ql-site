@@ -158,6 +158,19 @@ section{position:relative;z-index:3;padding:80px 5%}
 .opt-card.multi.selected .opt-label::before{background:var(--blue);border-color:var(--blue);border-radius:3px}
 .opt-card.multi .opt-label::before{border-radius:3px}
 
+.bk-req{color:var(--faint);font-size:.7em;text-transform:none;letter-spacing:0}
+.bk-on .bk-req{color:var(--blue)}
+.av-note{font-size:.84rem;color:var(--muted);line-height:1.55;margin:-2px 0 12px}
+.av-note b{color:var(--white);font-weight:600}
+.av-grid{display:grid;gap:8px}
+.av-row{display:grid;grid-template-columns:110px 1fr auto 1fr;gap:8px;align-items:center;padding:8px 12px;border:1px solid var(--border);border-radius:12px;background:var(--glass)}
+.av-row.on{border-color:var(--blue);background:var(--bdim)}
+.field-group .av-day{display:flex;align-items:center;gap:8px;font-size:.88rem;color:var(--off);cursor:pointer;text-transform:none;letter-spacing:0;margin:0}
+.field-group .av-day input{width:16px;height:16px;padding:0;accent-color:var(--blue);flex-shrink:0}
+.field-group .av-row select{padding:8px 28px 8px 10px;font-size:.84rem}
+.av-row select:disabled{opacity:.35}
+.av-to{font-size:.78rem;color:var(--faint)}
+@media(max-width:520px){.av-row{grid-template-columns:1fr 1fr auto 1fr}.av-day{grid-column:1/-1}}
 .field-group{margin-bottom:18px}
 .field-group label{display:block;font-size:.72rem;letter-spacing:0.05em;text-transform:uppercase;color:var(--faint);margin-bottom:8px}
 .field-group input,.field-group select,.field-group textarea{width:100%;padding:12px 16px;background:var(--glass2);border:1px solid var(--border);border-radius:12px;color:var(--white);font-family:var(--body);font-size:.88rem;transition:border-color 0.2s;outline:none}
@@ -386,7 +399,7 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
         <div class="form-progress" id="formProgress">
           <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
           <div class="progress-meta">
-            <span class="progress-step-lbl" id="stepLbl">Step 1 of 10</span>
+            <span class="progress-step-lbl" id="stepLbl">Step 1 of 11</span>
             <span class="progress-pct" id="stepPct">0%</span>
           </div>
         </div>
@@ -396,7 +409,7 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
 
           <!-- ── STEP 1: Contact details ── -->
           <div class="form-step active" id="step1">
-            <div class="step-counter"><span class="sc-badge">Step 1 of 10</span></div>
+            <div class="step-counter"><span class="sc-badge">Step 1 of 11</span></div>
             <div class="step-q">Your details.</div>
             <div class="step-hint">Used to set up your system.</div>
             <div class="field-row">
@@ -430,7 +443,7 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
 
           <!-- ── STEP 2: Industry ── -->
           <div class="form-step" id="step2">
-            <div class="step-counter"><span class="sc-badge">Step 2 of 10</span></div>
+            <div class="step-counter"><span class="sc-badge">Step 2 of 11</span></div>
             <div class="step-q">What industry are you in?</div>
             <div class="step-hint">Select all that apply.</div>
             <div class="opt-grid cols-2">
@@ -479,7 +492,7 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
 
           <!-- ── STEP 3: Coverage area ── -->
           <div class="form-step" id="step3">
-            <div class="step-counter"><span class="sc-badge">Step 3 of 10</span></div>
+            <div class="step-counter"><span class="sc-badge">Step 3 of 11</span></div>
             <div class="step-q">What is your coverage area?</div>
             <div class="step-hint">Add the suburbs you work from, then set how far you'll travel from each. Every circle is where your leads will come from.</div>
             <div class="cov-card">
@@ -502,8 +515,52 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
           </div>
 
           <!-- ── STEP 4: Lead delivery method ── -->
+          <!-- STEP 4: JOBS & AVAILABILITY -->
           <div class="form-step" id="step4">
-            <div class="step-counter"><span class="sc-badge">Step 4 of 10</span></div>
+            <div class="step-counter"><span class="sc-badge">Step 4 of 11</span></div>
+            <div class="step-q">Your jobs and availability.</div>
+            <div class="step-hint">This tells us which jobs to go after and, on the Booked plan, which homeowners to book in and when.</div>
+            <div class="field-group"><label>Which plan are you on?</label></div>
+            <div class="opt-grid cols-2">
+              <div class="opt-card" data-field="service_plan" data-value="booked">
+                <div class="opt-label">Booked</div>
+                <div class="opt-sub">We call your leads and book site visits for you</div>
+              </div>
+              <div class="opt-card" data-field="service_plan" data-value="leads">
+                <div class="opt-label">Lead plan</div>
+                <div class="opt-sub">Leads are sent to your team to call</div>
+              </div>
+            </div>
+            <div class="field-group">
+              <label>Job types you want</label>
+              <textarea id="job_types" placeholder="e.g. Full re-roofs and tile-to-Colorbond conversions. No small repairs or gutter cleans." oninput="checkStep4b()"></textarea>
+            </div>
+            <div class="field-group">
+              <label>Minimum job size <span class="bk-req">(required for Booked)</span></label>
+              <input type="text" id="min_job_size" placeholder="e.g. $8,000" oninput="checkStep4b()">
+            </div>
+            <div class="field-group">
+              <label>Typical price ranges <span class="bk-req">(required for Booked)</span></label>
+              <textarea id="price_ranges" placeholder="e.g. Re-roofs $15k&ndash;$35k, roof restorations $6k&ndash;$12k" oninput="checkStep4b()"></textarea>
+            </div>
+            <div class="field-group">
+              <label>Available calendar times <span style="color:var(--faint);font-size:.7em;text-transform:none;letter-spacing:0">(optional)</span></label>
+              <div class="av-note"><b>Required for the Booked plan.</b> We only book site visits into these times. You can skip this for now and add or change it any time in QuoteLeadsHQ.</div>
+              <div class="av-grid" id="avGrid"></div>
+            </div>
+            <div class="field-group">
+              <label>Availability notes <span style="color:var(--faint);font-size:.7em;text-transform:none;letter-spacing:0">(optional)</span></label>
+              <input type="text" id="availability_notes" placeholder="e.g. No visits on public holidays. Allow 1 hour per visit.">
+            </div>
+            <p class="up-msg" id="step4Msg" role="alert"></p>
+            <div class="btn-row">
+              <button class="btn-back" onclick="goPrev(4)">Back</button>
+              <button class="btn-next" id="next4b" disabled onclick="saveStep4b()">Continue</button>
+            </div>
+          </div>
+
+          <div class="form-step" id="step5">
+            <div class="step-counter"><span class="sc-badge">Step 5 of 11</span></div>
             <div class="step-q">How do you want leads delivered?</div>
             <div class="step-hint">Select all that apply. Leads will be sent to you in real time as they come in.</div>
             <div class="opt-grid cols-2">
@@ -525,14 +582,14 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
               <input type="email" id="delivery_email" placeholder="leads@yourbusiness.com.au" oninput="checkStep4()">
             </div>
             <div class="btn-row">
-              <button class="btn-back" onclick="goPrev(4)">Back</button>
-              <button class="btn-next" id="next4" disabled onclick="goNext(4)">Continue</button>
+              <button class="btn-back" onclick="goPrev(5)">Back</button>
+              <button class="btn-next" id="next4" disabled onclick="goNext(5)">Continue</button>
             </div>
           </div>
 
           <!-- ── STEP 5: Ad spend ── -->
-          <div class="form-step" id="step5">
-            <div class="step-counter"><span class="sc-badge">Step 5 of 10</span></div>
+          <div class="form-step" id="step6">
+            <div class="step-counter"><span class="sc-badge">Step 6 of 11</span></div>
             <div class="step-q">What's your maximum daily ad spend?</div>
             <div class="step-hint">This is your Meta/Facebook ad budget - paid directly to Meta, not to QuoteLeads.</div>
             <div class="field-group">
@@ -544,14 +601,14 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
               <span>We recommend starting at <strong>$50/day</strong> ($1,500/mo). Ad spend is paid directly to Meta by you - not to QuoteLeads. You'll add a payment method to your own Meta ad account after granting us access.</span>
             </div>
             <div class="btn-row">
-              <button class="btn-back" onclick="goPrev(5)">Back</button>
-              <button class="btn-next" id="next5" disabled onclick="goNext(5)">Continue</button>
+              <button class="btn-back" onclick="goPrev(6)">Back</button>
+              <button class="btn-next" id="next5" disabled onclick="goNext(6)">Continue</button>
             </div>
           </div>
 
           <!-- ── STEP 6: Special offers ── -->
-          <div class="form-step" id="step6">
-            <div class="step-counter"><span class="sc-badge">Step 6 of 10</span></div>
+          <div class="form-step" id="step7">
+            <div class="step-counter"><span class="sc-badge">Step 7 of 11</span></div>
             <div class="step-q">Any special offers to include in the ads?</div>
             <div class="step-hint">Promotions, discounts, guarantees, or seasonal offers perform well. Leave blank if none.</div>
             <div class="field-group">
@@ -559,14 +616,14 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
               <textarea id="special_offers" placeholder="e.g. Free quote + $500 off installation this month, 10-year workmanship guarantee, Same-day service available…"></textarea>
             </div>
             <div class="btn-row">
-              <button class="btn-back" onclick="goPrev(6)">Back</button>
-              <button class="btn-next" onclick="goNext(6)">Continue</button>
+              <button class="btn-back" onclick="goPrev(7)">Back</button>
+              <button class="btn-next" onclick="goNext(7)">Continue</button>
             </div>
           </div>
 
           <!-- ── STEP 7: Products / Brands ── -->
-          <div class="form-step" id="step7">
-            <div class="step-counter"><span class="sc-badge">Step 7 of 10</span></div>
+          <div class="form-step" id="step8">
+            <div class="step-counter"><span class="sc-badge">Step 8 of 11</span></div>
             <div class="step-q">Any specific products or brands to feature?</div>
             <div class="step-hint">If you carry or install particular brands that your customers recognise and trust, list them here. Leave blank if not applicable.</div>
             <div class="field-group">
@@ -574,14 +631,14 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
               <textarea id="products_brands" placeholder="e.g. LG, Daikin, SunPower panels, Colorbond roofing, Mitsubishi Electric…"></textarea>
             </div>
             <div class="btn-row">
-              <button class="btn-back" onclick="goPrev(7)">Back</button>
-              <button class="btn-next" onclick="goNext(7)">Continue</button>
+              <button class="btn-back" onclick="goPrev(8)">Back</button>
+              <button class="btn-next" onclick="goNext(8)">Continue</button>
             </div>
           </div>
 
           <!-- ── STEP 8: Logo (required) and photo / video assets (optional) ── -->
-          <div class="form-step" id="step8">
-            <div class="step-counter"><span class="sc-badge">Step 8 of 10</span></div>
+          <div class="form-step" id="step9">
+            <div class="step-counter"><span class="sc-badge">Step 9 of 11</span></div>
             <div class="step-q">Your logo.</div>
             <div class="step-hint">Your ads and landing page carry your branding, so we need your logo before we can start. A PNG with a transparent background is best; a clear photo or screenshot of it works too.</div>
             <label class="up-drop up-logo" id="logoPick">
@@ -611,14 +668,14 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
             </div>
 
             <div class="btn-row">
-              <button class="btn-back" onclick="goPrev(8)">Back</button>
-              <button class="btn-next" id="next8" disabled onclick="goNext(8)">Continue</button>
+              <button class="btn-back" onclick="goPrev(9)">Back</button>
+              <button class="btn-next" id="next8" disabled onclick="goNext(9)">Continue</button>
             </div>
           </div>
 
           <!-- ── STEP 9: Anything else ── -->
-          <div class="form-step" id="step9">
-            <div class="step-counter"><span class="sc-badge">Step 9 of 10</span></div>
+          <div class="form-step" id="step10">
+            <div class="step-counter"><span class="sc-badge">Step 10 of 11</span></div>
             <div class="step-q">Anything else we should know?</div>
             <div class="step-hint">Tell us about your business, sales process, typical job size, or anything that helps us build a better-targeted system. Leave blank if nothing comes to mind.</div>
             <div class="field-group">
@@ -626,14 +683,14 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
               <textarea id="additional_info" placeholder="e.g. Our average job is $8K-$15K. We do commercial and residential. Our team follows up within 30 minutes…" style="min-height:120px"></textarea>
             </div>
             <div class="btn-row">
-              <button class="btn-back" onclick="goPrev(9)">Back</button>
-              <button class="btn-next" onclick="goNext(9)">Continue</button>
+              <button class="btn-back" onclick="goPrev(10)">Back</button>
+              <button class="btn-next" onclick="goNext(10)">Continue</button>
             </div>
           </div>
 
           <!-- ── STEP 10: CRM ── -->
-          <div class="form-step" id="step10">
-            <div class="step-counter"><span class="sc-badge">Step 10 of 10</span></div>
+          <div class="form-step" id="step11">
+            <div class="step-counter"><span class="sc-badge">Step 11 of 11</span></div>
             <div class="step-q">Will you use the QuoteLeadsHQ CRM to manage your leads?</div>
             <div class="step-hint">QuoteLeadsHQ is our dedicated pipeline and lead tracking platform. All leads are visible there regardless - this tells us if you want to actively use it as your primary CRM.</div>
             <div class="opt-grid cols-2">
@@ -647,7 +704,7 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
               </div>
             </div>
             <div class="btn-row">
-              <button class="btn-back" onclick="goPrev(10)">Back</button>
+              <button class="btn-back" onclick="goPrev(11)">Back</button>
               <button class="btn-submit" id="submitBtn" disabled onclick="submitForm()">Submit &amp; Continue</button>
             </div>
             <p class="disclaimer-txt">By submitting, you agree to receive communications from QuoteLeads regarding your account build. View our <a href="/privacy">Privacy Policy</a>.</p>
@@ -876,7 +933,7 @@ if(mobBtn&&mobMenu){
   mobMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mobMenu.classList.remove('open')));
 }
 
-var TOTAL = 10;
+var TOTAL = 11;
 var currentStep = 1;
 var formData = {
   first_name:'',last_name:'',company:'',phone:'',email:'',
@@ -888,7 +945,9 @@ var formData = {
   products_brands:'',
   provide_assets:'',
   additional_info:'',
-  use_crm:''
+  use_crm:'',
+  service_plan:'',
+  booking:null
 };
 
 function updateProgress(){
@@ -1255,7 +1314,7 @@ document.getElementById('next4').addEventListener('click',function(e){
   e.stopImmediatePropagation();
   formData.delivery_phone=document.getElementById('delivery_phone').value.trim();
   formData.delivery_email=document.getElementById('delivery_email').value.trim();
-  goNext(4);
+  goNext(5);
 },true);
 
 function checkStep5(){
@@ -1265,7 +1324,7 @@ function checkStep5(){
 document.getElementById('next5').addEventListener('click',function(e){
   e.stopImmediatePropagation();
   formData.max_daily_spend='$'+document.getElementById('max_daily_spend_input').value.trim()+'/day';
-  goNext(5);
+  goNext(6);
 },true);
 
 var LOGO_FILE = null;
@@ -1288,6 +1347,71 @@ document.getElementById('logoInput').addEventListener('change', function(){
   zone.querySelector('.up-drop-s').textContent = f.name+'. Tap to change';
   checkStep8();
 });
+
+// ── Step 4: jobs and availability ──────────────────────────────────────────
+var AV_DAYS=[['mon','Monday'],['tue','Tuesday'],['wed','Wednesday'],['thu','Thursday'],['fri','Friday'],['sat','Saturday'],['sun','Sunday']];
+(function(){
+  var opts='';
+  for(var h=6;h<=20;h++){for(var m=0;m<60;m+=30){if(h===20&&m)continue;
+    var v=(h<10?'0':'')+h+':'+(m?'30':'00');
+    var lbl=((h+11)%12+1)+':'+(m?'30':'00')+(h<12?'am':'pm');
+    opts+='<option value="'+v+'">'+lbl+'</option>';}}
+  document.getElementById('avGrid').innerHTML=AV_DAYS.map(function(d){
+    return '<div class="av-row" data-day="'+d[0]+'"><label class="av-day"><input type="checkbox"> '+d[1]+'</label>'+
+      '<select class="av-s" disabled>'+opts+'</select><span class="av-to">to</span><select class="av-e" disabled>'+opts+'</select></div>';
+  }).join('');
+  document.querySelectorAll('#avGrid .av-row').forEach(function(row){
+    var cb=row.querySelector('input'),s=row.querySelector('.av-s'),e=row.querySelector('.av-e');
+    s.value='08:00'; e.value='16:00';
+    cb.addEventListener('change',function(){ row.classList.toggle('on',cb.checked); s.disabled=e.disabled=!cb.checked; checkStep4b(); });
+    s.addEventListener('change',checkStep4b); e.addEventListener('change',checkStep4b);
+  });
+  var q=new URLSearchParams(location.search).get('plan');
+  if(q==='booked'||q==='leads'){
+    var c=document.querySelector('.opt-card[data-field="service_plan"][data-value="'+q+'"]');
+    if(c){ c.classList.add('selected'); formData.service_plan=q; }
+  }
+  checkStep4b();
+})();
+document.querySelectorAll('.opt-card[data-field="service_plan"]').forEach(function(c){
+  c.addEventListener('click',function(){ setTimeout(checkStep4b,0); });
+});
+function avCollect(){
+  var out={},bad=false;
+  document.querySelectorAll('#avGrid .av-row').forEach(function(row){
+    if(!row.querySelector('input').checked) return;
+    var s=row.querySelector('.av-s').value,e=row.querySelector('.av-e').value;
+    if(e<=s){ bad=true; return; }
+    out[row.dataset.day]={start:s,end:e};
+  });
+  return {days:out,bad:bad};
+}
+function checkStep4b(){
+  var booked=formData.service_plan==='booked';
+  document.getElementById('step4').classList.toggle('bk-on',booked);
+  var jt=document.getElementById('job_types').value.trim();
+  var mj=document.getElementById('min_job_size').value.trim();
+  var pr=document.getElementById('price_ranges').value.trim();
+  var av=avCollect();
+  var ok=!!formData.service_plan && !!jt && (!booked||(mj&&pr)) && !av.bad;
+  var msg='';
+  if(av.bad) msg='Each day\'s finish time needs to be after its start time.';
+  else if(booked&&!Object.keys(av.days).length) msg='No calendar times yet. We need these before we can book site visits, so add them now or in QuoteLeadsHQ after setup.';
+  document.getElementById('step4Msg').textContent=msg;
+  document.getElementById('next4b').disabled=!ok;
+}
+function saveStep4b(){
+  var av=avCollect();
+  formData.booking={
+    plan:formData.service_plan||'',
+    job_types:document.getElementById('job_types').value.trim(),
+    min_job_size:document.getElementById('min_job_size').value.trim(),
+    price_ranges:document.getElementById('price_ranges').value.trim(),
+    availability:av.days,
+    availability_notes:document.getElementById('availability_notes').value.trim()
+  };
+  goNext(4);
+}
 
 function submitForm(){
   formData.special_offers=document.getElementById('special_offers').value.trim();
