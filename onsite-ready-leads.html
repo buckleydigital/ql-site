@@ -363,37 +363,15 @@ h2 em{font-style:normal;color:#7d7d7d}
         <button type="button" class="wz-back" onclick="dqBack()">&larr; Change my answer</button>
       </div>
 
-      <!-- 3. Who -->
-      <div class="gs-step" data-title="About you">
-        <div class="gs-q">Who are we talking to?</div>
-        <div class="fld"><label class="fld-label" for="name">Your name <span class="req">*</span></label>
-          <input type="text" id="name" autocomplete="name" placeholder="Full name"></div>
-        <div class="fld"><label class="fld-label" for="company">Company name <span class="req">*</span></label>
-          <input type="text" id="company" autocomplete="organization" placeholder="Business name"></div>
-        <div class="wz-nav"><button type="button" class="wz-back" onclick="gsGo(-1)">&larr; Back</button><button type="button" class="wz-next" onclick="gsGo(1)">Continue &rarr;</button></div>
-        <div class="wz-err"></div>
-      </div>
-
-      <!-- 4. Contact -->
+      <!-- 3. Contact + send -->
       <div class="gs-step" data-title="How to reach you">
         <div class="gs-q">Where should we call you?</div>
+        <div class="fld"><label class="fld-label" for="name">Your name <span class="req">*</span></label>
+          <input type="text" id="name" autocomplete="name" placeholder="Full name"></div>
         <div class="fld"><label class="fld-label" for="phone">Phone <span class="req">*</span></label>
           <input type="tel" id="phone" autocomplete="tel" placeholder="04XX XXX XXX"><div class="fld-err" id="phoneErr">Enter an Australian mobile or landline, for example 0412 345 678.</div></div>
         <div class="fld"><label class="fld-label" for="email">Email <span class="req">*</span></label>
           <input type="email" id="email" autocomplete="email" placeholder="you@business.com.au"><div class="fld-err" id="emailErr">That email does not look right - check for a typo.</div></div>
-        <div class="wz-nav"><button type="button" class="wz-back" onclick="gsGo(-1)">&larr; Back</button><button type="button" class="wz-next" onclick="gsGo(1)">Continue &rarr;</button></div>
-        <div class="wz-err"></div>
-      </div>
-
-      <!-- 5. Area + send -->
-      <div class="gs-step" data-title="Last one">
-        <div class="gs-q">Where are you based?</div>
-        <div class="fld">
-          <div class="area-wrap">
-            <input type="text" id="area" autocomplete="off" placeholder="Suburb or postcode, e.g. Carindale or 4152">
-            <div class="area-sugg" id="areaSugg"></div>
-          </div>
-        </div>
         <button class="btn-submit" id="callbackBtn" type="button" disabled onclick="submitGetStarted()">Request a callback</button>
         <p class="callback-hint" id="callbackHint">We'll ring you during business hours (AEST).</p>
         <div class="form-err" id="formErr"></div>
@@ -642,10 +620,8 @@ function fields(){
     trade:document.getElementById('trade').value,
     fit:fitAnswers(),
     name:document.getElementById('name').value.trim(),
-    company:document.getElementById('company').value.trim(),
     email:document.getElementById('email').value.trim(),
-    phone:document.getElementById('phone').value.trim(),
-    area:document.getElementById('area').value.trim()
+    phone:document.getElementById('phone').value.trim()
   };
 }
 var EMAIL_RE=/^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/;
@@ -656,7 +632,7 @@ function phoneOk(v){
 }
 function coreValid(){
   var f=fields();
-  return !!(f.trade&&f.name&&f.company&&emailOk(f.email)&&phoneOk(f.phone)&&f.area);
+  return !!(f.trade&&f.name&&emailOk(f.email)&&phoneOk(f.phone));
 }
 function callbackValid(){return coreValid()&&fitDone()&&!fitFailed()&&!!turnstileToken;}
 
@@ -665,10 +641,8 @@ function missingBits(){
   if(!f.trade)m.push('your trade');
   if(!fitDone())m.push('answers to the fit questions');
   if(!f.name)m.push('your name');
-  if(!f.company)m.push('your company name');
   if(!emailOk(f.email))m.push('a valid email');
   if(!phoneOk(f.phone))m.push('a valid phone number');
-  if(!f.area)m.push('your suburb or postcode');
   if(!turnstileToken)m.push('the security check to finish');
   return m;
 }
@@ -735,7 +709,7 @@ function gsCheck(i){
   var f=fields();
   if(i===0&&!f.trade)return 'Pick your trade to continue.';
   if(i>=1&&i<=4){var a=fitAnswers()[i-1].a;if(!a)return 'Pick Yes or No to continue.';if(a==='No')return 'We can only continue if every answer is Yes.';}
-  if(i===5){if(!f.name)return 'Add your name to continue.';if(!f.company)return 'Add your company name to continue.';}
+  if(i===5){if(!f.name)return 'Add your name to continue.';}
   if(i===6){
     if(!phoneOk(f.phone)){markField('phone','phoneErr',false);return 'Add a valid Australian phone number.';}
     if(!emailOk(f.email)){markField('email','emailErr',false);return 'Add a valid email address.';}
@@ -760,8 +734,8 @@ document.querySelectorAll('.fit-q input').forEach(function(r){
     else setTimeout(function(){document.getElementById('gsCard').classList.add('dq-on');document.getElementById('dqView').classList.add('on');},180);
   });
 });
-['name','company','phone','email'].forEach(function(id){
-  document.getElementById(id).addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();gsGo(1);}});
+['name','phone','email'].forEach(function(id){
+  document.getElementById(id).addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();if(callbackValid())submitGetStarted();else gsGo(1);}});
 });
 (function(){
   var start=0;
@@ -783,52 +757,13 @@ function basePayload(){
     name:f.name,
     first_name:parts[0]||'',
     last_name:parts.slice(1).join(' '),
-    company:f.company,
     email:f.email,
     phone:f.phone,
-    service_area:document.getElementById('area').value.trim(),
     submitted_at:new Date().toISOString(),
     page_url:location.href
   };
 }
 
-(function(){
-  var GEO='https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/suggest';
-  var input=document.getElementById('area'),box=document.getElementById('areaSugg');
-  var items=[],active=-1,timer=null,req=0;
-  function render(){
-    box.innerHTML='';
-    items.forEach(function(t,i){
-      var d=document.createElement('div');d.textContent=t;if(i===active)d.className='act';
-      d.addEventListener('mousedown',function(e){e.preventDefault();pick(i);});
-      box.appendChild(d);
-    });
-    box.classList.toggle('show',items.length>0);
-  }
-  function pick(i){if(items[i])input.value=items[i];items=[];active=-1;render();refreshSubmit();}
-  input.addEventListener('input',function(){
-    clearTimeout(timer);var q=input.value.trim();
-    if(q.length<2){items=[];render();return;}
-    timer=setTimeout(function(){
-      var my=++req;
-      fetch(GEO+'?f=json&countryCode=AUS&maxSuggestions=6&category='+encodeURIComponent('Postal,City,Neighborhood,District,Populated Place')+'&text='+encodeURIComponent(q))
-        .then(function(r){return r.json();})
-        .then(function(d){
-          if(my!==req)return;
-          items=(d.suggestions||[]).filter(function(x){return !x.isCollection;}).map(function(x){return x.text.replace(/,\s*AUS$/,'');});
-          active=-1;render();
-        }).catch(function(){items=[];render();});
-    },220);
-  });
-  input.addEventListener('keydown',function(e){
-    if(!items.length)return;
-    if(e.key==='ArrowDown'){e.preventDefault();active=(active+1)%items.length;render();}
-    else if(e.key==='ArrowUp'){e.preventDefault();active=(active-1+items.length)%items.length;render();}
-    else if(e.key==='Enter'&&active>=0){e.preventDefault();pick(active);}
-    else if(e.key==='Escape'){items=[];render();}
-  });
-  input.addEventListener('blur',function(){items=[];render();});
-})();
 
 var PIPELINE_URL='https://wjadekgptkstfdootuol.supabase.co/functions/v1/callback-request';
 var WEBHOOK='https://hook.eu2.make.com/yshzuyu34mjslnmrufh3krwrcyyl8my8';
@@ -844,14 +779,12 @@ async function submitGetStarted(){
       headers:{'Content-Type':'application/json'},
       body:JSON.stringify({
         name:base.name,
-        company:base.company,
         email:base.email,
         phone:base.phone,
         niche:base.niche,                 // the slug this page already maps to
         trade:base.trade||'',             // the label they actually picked
         offer:'Onsite-Ready Leads',
         answers:base.fit_answers,
-        postcode:base.service_area||'',   // shown as "Service area" on the card and email
         turnstile_token:turnstileToken,   // verified server-side
         source:'quoteleads.com.au/onsite-ready-leads',
         channel:(new URLSearchParams(location.search).get('utm_source'))||'meta'

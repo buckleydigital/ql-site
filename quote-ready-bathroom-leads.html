@@ -584,10 +584,8 @@ footer{border-top:1px solid var(--border);padding:38px 0;text-align:center}
           <h2 class="center" style="font-family:var(--display);font-size:1.25rem;font-weight:600;margin-bottom:6px">Great. Where should we call you?</h2>
           <p class="price-note center" style="margin-bottom:18px">We'll ring you, confirm your service area and ad budget, and get your build started.</p>
           <input class="field" id="fName" type="text" placeholder="Full name" autocomplete="name">
-          <input class="field" id="fCompany" type="text" placeholder="Business name" autocomplete="organization">
           <input class="field" id="fEmail" type="email" placeholder="Email address" autocomplete="email">
           <input class="field" id="fPhone" type="tel" placeholder="Phone number" autocomplete="tel">
-          <input class="field" id="fPostcode" inputmode="numeric" placeholder="Main service area or postcode">
           <label class="consent">
             <input type="checkbox" id="fConsent">
             <span>I agree to be contacted by QuoteLeads about setting up my system, and confirm my details are correct.</span>
@@ -1057,10 +1055,8 @@ footer{border-top:1px solid var(--border);padding:38px 0;text-align:center}
 
   var els = {
     name: document.getElementById('fName'),
-    company: document.getElementById('fCompany'),
     email: document.getElementById('fEmail'),
     phone: document.getElementById('fPhone'),
-    postcode: document.getElementById('fPostcode'),
     nicheWrap: document.getElementById('fNicheWrap'),
     consent: document.getElementById('fConsent'),
     msg: document.getElementById('formMsg'),
@@ -1127,10 +1123,8 @@ footer{border-top:1px solid var(--border);padding:38px 0;text-align:center}
   function collect(){
     return {
       name: els.name.value.trim(),
-      company: els.company.value.trim(),
       email: els.email.value.trim(),
       phone: els.phone.value.trim(),
-      postcode: els.postcode.value.trim(),
       niche: 'Bathroom renovations',
       goal: selectedNiche ? 'Wants more: ' + selectedNiche : '',
       installs: answers.installs,
@@ -1141,7 +1135,7 @@ footer{border-top:1px solid var(--border);padding:38px 0;text-align:center}
 
   function validate(){
     var d = collect(), missing = [], bad = [];
-    [['name','Full name'],['company','Business name'],['email','Email'],['phone','Phone'],['postcode','Service area']].forEach(function(p){
+    [['name','Full name'],['email','Email'],['phone','Phone']].forEach(function(p){
       var el = els[p[0]];
       el.classList.remove('err');
       if(!d[p[0]]){ missing.push(p[1]); el.classList.add('err'); }
@@ -1168,7 +1162,7 @@ footer{border-top:1px solid var(--border);padding:38px 0;text-align:center}
     return d;
   }
 
-  ['name','company','email','phone','postcode'].forEach(function(k){ if (els[k]) els[k].addEventListener('input', function(){ qrTrack('details_started'); }); });
+  ['name','email','phone'].forEach(function(k){ if (els[k]) els[k].addEventListener('input', function(){ qrTrack('details_started'); }); });
   els.call.addEventListener('click', function(){
     qrTrack('submit_click');
     var d = validate(); if(!d) { qrTrack('submit_blocked', { reason: (els.msg.textContent || '').slice(0, 90) }); return; }
