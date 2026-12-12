@@ -277,6 +277,8 @@ section.hero-section{background:var(--void);border-top:none;padding:0}
 @media(max-width:960px){.pc-grid{grid-template-columns:1fr;max-width:480px;margin:0 auto;width:100%}.pc+.pc{margin-top:18px}}
 .pc-new{position:absolute;top:18px;right:18px;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#0b1d3d;background:#6ee7b7;padding:4px 10px;border-radius:100px}
 .pc-kind{font-family:var(--body);font-size:.72rem;font-weight:500;opacity:.75;margin-left:8px;padding-left:8px;border-left:1px solid currentColor}
+.pc-gst{font-size:.36em;font-weight:500;letter-spacing:0;color:var(--muted);margin-left:8px;vertical-align:.5em}
+.pc-pack{display:block;margin-top:4px;font-size:.84rem;color:var(--muted)}
 .pc-note{font-size:.78rem;color:var(--muted);line-height:1.55;margin-top:14px}
 .cmp{max-width:900px;margin:40px auto 0}
 .cmp-h{font-family:var(--display);font-size:clamp(1.25rem,2.4vw,1.6rem);font-weight:600;color:var(--white);text-align:center;margin-bottom:18px}
@@ -568,12 +570,12 @@ footer{background:var(--void);border-top:1px solid var(--border);padding:48px 5%
         <div class="pc pc-std rv">
           <span class="pc-new">New</span>
           <div class="pc-pill">Booked</div>
-          <div class="pc-price"><span class="pc-cur">$</span>0</div>
-          <div class="pc-per">setup<span class="pc-month">$150 + GST per booked site visit</span></div>
+          <div class="pc-price"><span class="pc-cur">$</span>150<span class="pc-gst">+ GST</span></div>
+          <div class="pc-per">per booked site visit<span class="pc-month">$0 setup &middot; No monthly fee</span><span class="pc-pack">Prepaid in packs of 20 ($3,000 + GST)</span></div>
           <div class="pc-spend"><b>+ ad spend from $50/day</b><span class="pc-direct">Paid by you, directly to Meta. Never through us.</span></div>
           <p class="pc-for">We run your ads, call every lead and book site visits into your calendar.</p>
           <a href="/get-started" class="btn-ghost pc-btn">Book a Call <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0L6.6 1.4 12.2 7H0v2h12.2l-5.6 5.6L8 16l8-8z"/></svg></a>
-          <div class="pc-mo">Prepaid in packs of 20 ($3,000 + GST). No monthly fee.</div>
+          <div class="pc-mo">Unused bookings stay on your account until they&rsquo;re used.</div>
           <div>
           <ul class="pc-list">
             <li><svg class="pc-ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Branded ads, landing page and qualifier funnel built for you</span></li>
