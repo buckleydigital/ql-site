@@ -513,11 +513,11 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
           <div class="form-step" id="step4">
             <div class="step-counter"><span class="sc-badge">Step 4 of 11</span></div>
             <div class="step-q">Your jobs and availability.</div>
-            <div class="step-hint">This tells us which jobs to go after and, on the Booked plan, which homeowners to book in and when.</div>
+            <div class="step-hint">This tells us which jobs to go after and, with the booking add-on, which homeowners to book in and when.</div>
             <div class="field-group"><label>Which plan are you on?</label></div>
             <div class="opt-grid cols-2">
               <div class="opt-card" data-field="service_plan" data-value="booked">
-                <div class="opt-label">Booked</div>
+                <div class="opt-label">Lead plan + booking add-on</div>
                 <div class="opt-sub">We call your leads and book appointments for you</div>
               </div>
               <div class="opt-card" data-field="service_plan" data-value="leads">
@@ -529,7 +529,7 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
               <label>Job types you want</label>
               <textarea id="job_types" placeholder="e.g. Full re-roofs and tile-to-Colorbond conversions. No small repairs or gutter cleans." oninput="checkStep4b()"></textarea>
             </div>
-            <div class="field-group"><label>What should we book? <span class="bk-req">(Booked plan)</span></label></div>
+            <div class="field-group"><label>What should we book? <span class="bk-req">(booking add-on)</span></label></div>
             <div class="opt-grid cols-2">
               <div class="opt-card" data-field="appointment_type" data-value="site_visit">
                 <div class="opt-label">Onsite quote</div>
@@ -541,16 +541,16 @@ footer{padding:56px 5%;border-top:1px solid var(--border);background:var(--deep)
               </div>
             </div>
             <div class="field-group">
-              <label>Minimum job size <span class="bk-req">(required for Booked)</span></label>
+              <label>Minimum job size <span class="bk-req">(required for booking add-on)</span></label>
               <input type="text" id="min_job_size" placeholder="e.g. $8,000" oninput="checkStep4b()">
             </div>
             <div class="field-group">
-              <label>Typical price ranges <span class="bk-req">(required for Booked)</span></label>
+              <label>Typical price ranges <span class="bk-req">(required for booking add-on)</span></label>
               <textarea id="price_ranges" placeholder="e.g. Re-roofs $15k&ndash;$35k, roof restorations $6k&ndash;$12k" oninput="checkStep4b()"></textarea>
             </div>
             <div class="field-group">
               <label>Available calendar times <span style="color:var(--faint);font-size:.7em;text-transform:none;letter-spacing:0">(optional)</span></label>
-              <div class="av-note"><b>Required for the Booked plan.</b> We only book appointments into these times. You can skip this for now and add or change it any time in QuoteLeadsHQ.</div>
+              <div class="av-note"><b>Required for the booking add-on.</b> We only book appointments into these times. You can skip this for now and add or change it any time in QuoteLeadsHQ.</div>
               <div class="av-grid" id="avGrid"></div>
             </div>
             <div class="field-group">
