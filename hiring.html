@@ -106,23 +106,34 @@ h2 em{font-style:normal;color:#7d7d7d}
 /* ROLES */
 .roles{display:flex;flex-direction:column;gap:14px;margin-top:36px}
 .role{scroll-margin-top:calc(var(--nh) + 20px);overflow:hidden}
-.role-head{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:1fr auto;grid-template-areas:"team cta" "title cta" "sum cta";gap:4px 24px;padding:26px 28px;align-items:center}
+.role-head{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:1fr auto;grid-template-areas:"team cta" "title cta";gap:4px 24px;padding:26px 28px;align-items:center}
 .role-head:focus-visible{outline:2px solid var(--blue);outline-offset:-2px;border-radius:22px}
 .role-team{grid-area:team;font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;color:var(--sky);font-weight:600}
 .role-title{grid-area:title;font-family:var(--display);font-size:1.6rem;font-weight:600;letter-spacing:-.03em}
-.role-sum{grid-area:sum;color:var(--muted);font-weight:300}
 .role-cta{grid-area:cta;display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.92rem;padding:11px 20px;border-radius:999px;background:var(--bdim);border:1px solid rgba(71,151,255,.35);color:var(--sky);white-space:nowrap}
 .role-cta svg{width:12px;height:12px;transition:transform .2s}
 .role.open .role-cta svg{transform:rotate(90deg)}
 .role.open{border-color:rgba(124,185,255,.35)}
 .role-body{padding:0 28px 30px;border-top:1px solid var(--border)}
-.role-detail{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:26px 0}
-.role-detail h4{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-weight:600;margin-bottom:12px}
-.role-detail ul{list-style:none;display:flex;flex-direction:column;gap:10px}
-.role-detail li{display:flex;gap:12px;color:var(--off);font-weight:300;line-height:1.5}
-.role-detail li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--blue);margin-top:9px}
+.role-body .apply{margin-top:24px}
 .apply{background:rgba(0,0,0,.25);border:1px solid var(--border);border-radius:18px;padding:26px}
-.apply h3{font-size:1.25rem;font-weight:600;margin-bottom:18px}
+.sv-progress{margin-bottom:24px}
+.sv-meta{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:10px}
+.sv-label{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);font-weight:700}
+.sv-count{font-size:.8rem;color:var(--muted)}
+.sv-bar{height:4px;border-radius:4px;background:rgba(255,255,255,.08);overflow:hidden}
+.sv-fill{height:100%;width:0;background:var(--blue);border-radius:4px;transition:width .35s ease}
+.sv-q{font-family:var(--display);font-size:1.35rem;font-weight:600;letter-spacing:-.02em;line-height:1.3;margin-bottom:18px}
+.sv-opt{font-size:.95rem;font-weight:400;color:var(--faint)}
+.sv-step .fld textarea{min-height:140px}
+.sv-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:20px}
+.sv-next,.sv-back{font:inherit;font-size:.92rem;font-weight:600;border-radius:100px;padding:13px 24px;cursor:pointer;transition:filter .15s,color .15s,border-color .15s}
+.sv-next{background:var(--blue);color:#fff;border:none;margin-left:auto}
+.sv-next:hover{filter:brightness(1.08)}
+.sv-back{background:transparent;color:var(--muted);border:1px solid var(--border)}
+.sv-back:hover{color:var(--white);border-color:var(--bmid)}
+.sv-back.hide{visibility:hidden}
+.sv-send{margin-left:auto}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
 .fld{margin-bottom:16px}
 .fld label{display:block;font-size:.88rem;font-weight:500;color:var(--off);margin-bottom:7px}
@@ -135,17 +146,19 @@ h2 em{font-style:normal;color:#7d7d7d}
 .ts{margin:4px 0 12px}
 .apply .btn{cursor:pointer;font:inherit;font-weight:600}
 .apply .btn:disabled{opacity:.6;cursor:default;transform:none}
-.form-msg{color:#fb7185;font-size:.9rem;margin-top:12px;min-height:1px}
+.form-msg{color:#fb7185;font-size:.9rem;margin-top:4px;min-height:1px}
 .thanks{text-align:center;padding:30px 10px}
 .thanks .tick{display:inline-flex;width:52px;height:52px;border-radius:50%;align-items:center;justify-content:center;background:rgba(34,197,94,.15);color:var(--green);font-size:1.5rem;margin-bottom:14px}
 .thanks h3{font-size:1.4rem;margin-bottom:8px}
 .thanks p{color:var(--muted);font-weight:300}
 @media(max-width:800px){
-  .steps,.role-detail,.grid2{grid-template-columns:1fr}
-  .role-head{grid-template-columns:1fr;grid-template-areas:"team" "title" "sum" "cta";padding:22px}
+  .steps,.grid2{grid-template-columns:1fr}
+  .role-head{grid-template-columns:1fr;grid-template-areas:"team" "title" "cta";padding:22px}
   .role-cta{justify-self:start;margin-top:10px}
   .role-body{padding:0 18px 22px}
   .apply{padding:20px}
+  .sv-q{font-size:1.15rem}
+  .sv-next,.sv-back{padding:13px 18px}
   section{padding:64px 0}
 }
 </style>
@@ -201,46 +214,53 @@ h2 em{font-style:normal;color:#7d7d7d}
 <section id="roles" style="padding-top:50px">
   <div class="wrap">
     <h2>Open roles</h2>
-    <p class="lede">Click a role to see what it involves and apply.</p>
+    <p class="lede">Click a role to apply.</p>
     <div class="roles">
     <article class="role card" id="sales-team" data-role="Sales Team">
       <button type="button" class="role-head" aria-expanded="false" aria-controls="sales-team-body">
         <span class="role-team">Sales</span>
         <span class="role-title">Sales Team</span>
-        <span class="role-sum">Close Australian trade business owners on our lead and booking plans.</span>
         <span class="role-cta">Apply<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0L6.6 1.4 12.2 7H0v2h12.2l-5.6 5.6L8 16l8-8z"/></svg></span>
       </button>
       <div class="role-body" id="sales-team-body" hidden>
-        <div class="role-detail">
-          <div><h4>What you'll do</h4><ul><li>Run discovery and sales calls with inbound and booked prospects</li><li>Handle objections and follow up until there's a clear yes or no</li><li>Hit monthly targets and keep the CRM up to date</li></ul></div>
-          <div><h4>What we're looking for</h4><ul><li>A proven record closing over the phone or Zoom</li><li>Comfortable talking to tradies and business owners</li><li>Coachable, competitive and organised</li></ul></div>
-        </div>
         <form class="apply" novalidate>
-          <h3>Apply for Sales Team</h3>
-          <div class="grid2">
-            <div class="fld"><label for="sales-team-name">Full name <span class="req">*</span></label>
-              <input type="text" id="sales-team-name" name="name" autocomplete="name" required></div>
-            <div class="fld"><label for="sales-team-phone">Phone <span class="req">*</span></label>
-              <input type="tel" id="sales-team-phone" name="phone" autocomplete="tel" placeholder="04XX XXX XXX" required></div>
-            <div class="fld"><label for="sales-team-email">Email <span class="req">*</span></label>
-              <input type="email" id="sales-team-email" name="email" autocomplete="email" required></div>
-            <div class="fld"><label for="sales-team-location">Where are you based?</label>
-              <input type="text" id="sales-team-location" name="location" placeholder="City and state"></div>
+          <div class="sv-progress"><div class="sv-meta"><span class="sv-label"></span><span class="sv-count"></span></div><div class="sv-bar"><div class="sv-fill"></div></div></div>
+          <div class="sv-step" data-title="About you" hidden>
+            <div class="sv-q">First, your details.</div>
+            <div class="grid2"><div class="fld"><label for="sales-team-name">Full name <span class="req">*</span></label> <input type="text" id="sales-team-name" name="name" autocomplete="name" required></div><div class="fld"><label for="sales-team-phone">Phone <span class="req">*</span></label> <input type="tel" id="sales-team-phone" name="phone" autocomplete="tel" placeholder="04XX XXX XXX" required></div></div><div class="fld"><label for="sales-team-email">Email <span class="req">*</span></label> <input type="email" id="sales-team-email" name="email" autocomplete="email" required></div>
+            <p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="button" class="sv-next">Next</button></div>
           </div>
-          <div class="fld"><label for="sales-team-linkedin">LinkedIn profile</label>
-            <input type="url" id="sales-team-linkedin" name="linkedin" placeholder="https://linkedin.com/in/..."></div>
-          <div class="fld qfld"><label for="sales-team-q1">What have you sold, for how long, and what was your average deal size? <span class="req">*</span></label>
-            <textarea id="sales-team-q1" name="q1" data-q="What have you sold, for how long, and what was your average deal size?" rows="4" required></textarea></div>
-          <div class="fld qfld"><label for="sales-team-q2">What's your best month on record? Give us the numbers: calls, closes and revenue. <span class="req">*</span></label>
-            <textarea id="sales-team-q2" name="q2" data-q="What's your best month on record? Give us the numbers: calls, closes and revenue." rows="3" required></textarea></div>
-          <div class="fld qfld"><label for="sales-team-q3">A tradie tells you “I’ve been burnt by lead companies before.” How do you respond? <span class="req">*</span></label>
-            <textarea id="sales-team-q3" name="q3" data-q="A tradie tells you “I’ve been burnt by lead companies before.” How do you respond?" rows="3" required></textarea></div>
-          <div class="fld"><label for="sales-team-loom">Your Loom video <span class="req">*</span></label>
-            <input type="url" id="sales-team-loom" name="loom" placeholder="https://www.loom.com/share/..." required>
-            <p class="hint">Record a short Loom (2 minutes or less) on why you want this role. Make sure the link is set so anyone can view it.</p></div>
-          <div class="ts"></div>
-          <button type="submit" class="btn">Send application</button>
-          <p class="form-msg" role="alert"></p>
+          <div class="sv-step" data-title="About you" hidden>
+            <div class="sv-q">A bit more about you. <span class="sv-opt">(optional)</span></div>
+            <div class="fld"><label for="sales-team-location">Where are you based?</label> <input type="text" id="sales-team-location" name="location" placeholder="City and state"></div><div class="fld"><label for="sales-team-linkedin">LinkedIn profile</label> <input type="url" id="sales-team-linkedin" name="linkedin" placeholder="https://linkedin.com/in/..."></div>
+            <p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="button" class="sv-next">Next</button></div>
+          </div>
+          <div class="sv-step" data-title="Question 1 of 3" hidden>
+            <div class="sv-q">What have you sold, for how long, and what was your average deal size?</div>
+            <div class="fld qfld"> <textarea id="sales-team-q1" name="q1" data-q="What have you sold, for how long, and what was your average deal size?" rows="4" required></textarea></div>
+            <p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="button" class="sv-next">Next</button></div>
+          </div>
+          <div class="sv-step" data-title="Question 2 of 3" hidden>
+            <div class="sv-q">What's your best month on record? Give us the numbers: calls, closes and revenue.</div>
+            <div class="fld qfld"> <textarea id="sales-team-q2" name="q2" data-q="What's your best month on record? Give us the numbers: calls, closes and revenue." rows="3" required></textarea></div>
+            <p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="button" class="sv-next">Next</button></div>
+          </div>
+          <div class="sv-step" data-title="Question 3 of 3" hidden>
+            <div class="sv-q">A tradie tells you “I’ve been burnt by lead companies before.” How do you respond?</div>
+            <div class="fld qfld"> <textarea id="sales-team-q3" name="q3" data-q="A tradie tells you “I’ve been burnt by lead companies before.” How do you respond?" rows="3" required></textarea></div>
+            <p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="button" class="sv-next">Next</button></div>
+          </div>
+          <div class="sv-step" data-title="Your Loom" hidden>
+            <div class="sv-q">Send us your Loom.</div>
+            <div class="fld"> <input type="url" id="sales-team-loom" name="loom" placeholder="https://www.loom.com/share/..." required> <p class="hint">Record a short Loom (2 minutes or less) on why you want this role. Make sure the link is set so anyone can view it.</p></div>
+            <div class="ts"></div><p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="submit" class="btn sv-send">Send application</button></div>
+          </div>
         </form>
         <div class="thanks" hidden><span class="tick">&#10003;</span><h3>Application sent.</h3><p>Thanks for applying for Sales Team. We watch every Loom and we'll be in touch if it's a fit.</p></div>
       </div>
@@ -249,36 +269,35 @@ h2 em{font-style:normal;color:#7d7d7d}
       <button type="button" class="role-head" aria-expanded="false" aria-controls="csm-team-body">
         <span class="role-team">Client success</span>
         <span class="role-title">CSM Team</span>
-        <span class="role-sum">Keep our clients winning, and staying.</span>
         <span class="role-cta">Apply<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0L6.6 1.4 12.2 7H0v2h12.2l-5.6 5.6L8 16l8-8z"/></svg></span>
       </button>
       <div class="role-body" id="csm-team-body" hidden>
-        <div class="role-detail">
-          <div><h4>What you'll do</h4><ul><li>Onboard new clients and get their campaigns live</li><li>Run regular check-ins on lead quality and bookings</li><li>Spot problems early and fix them before the client has to ask</li></ul></div>
-          <div><h4>What we're looking for</h4><ul><li>Account management or client success experience</li><li>Calm and clear with unhappy clients</li><li>Organised, and comfortable working with numbers</li></ul></div>
-        </div>
         <form class="apply" novalidate>
-          <h3>Apply for CSM Team</h3>
-          <div class="grid2">
-            <div class="fld"><label for="csm-team-name">Full name <span class="req">*</span></label>
-              <input type="text" id="csm-team-name" name="name" autocomplete="name" required></div>
-            <div class="fld"><label for="csm-team-phone">Phone <span class="req">*</span></label>
-              <input type="tel" id="csm-team-phone" name="phone" autocomplete="tel" placeholder="04XX XXX XXX" required></div>
-            <div class="fld"><label for="csm-team-email">Email <span class="req">*</span></label>
-              <input type="email" id="csm-team-email" name="email" autocomplete="email" required></div>
-            <div class="fld"><label for="csm-team-location">Where are you based?</label>
-              <input type="text" id="csm-team-location" name="location" placeholder="City and state"></div>
+          <div class="sv-progress"><div class="sv-meta"><span class="sv-label"></span><span class="sv-count"></span></div><div class="sv-bar"><div class="sv-fill"></div></div></div>
+          <div class="sv-step" data-title="About you" hidden>
+            <div class="sv-q">First, your details.</div>
+            <div class="grid2"><div class="fld"><label for="csm-team-name">Full name <span class="req">*</span></label> <input type="text" id="csm-team-name" name="name" autocomplete="name" required></div><div class="fld"><label for="csm-team-phone">Phone <span class="req">*</span></label> <input type="tel" id="csm-team-phone" name="phone" autocomplete="tel" placeholder="04XX XXX XXX" required></div></div><div class="fld"><label for="csm-team-email">Email <span class="req">*</span></label> <input type="email" id="csm-team-email" name="email" autocomplete="email" required></div>
+            <p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="button" class="sv-next">Next</button></div>
           </div>
-          <div class="fld"><label for="csm-team-linkedin">LinkedIn profile</label>
-            <input type="url" id="csm-team-linkedin" name="linkedin" placeholder="https://linkedin.com/in/..."></div>
-          <div class="fld qfld"><label for="csm-team-q1">Tell us about a client you turned around. What did you do? <span class="req">*</span></label>
-            <textarea id="csm-team-q1" name="q1" data-q="Tell us about a client you turned around. What did you do?" rows="4" required></textarea></div>
-          <div class="fld"><label for="csm-team-loom">Your Loom video <span class="req">*</span></label>
-            <input type="url" id="csm-team-loom" name="loom" placeholder="https://www.loom.com/share/..." required>
-            <p class="hint">Record a short Loom (2 minutes or less) on why you want this role. Make sure the link is set so anyone can view it.</p></div>
-          <div class="ts"></div>
-          <button type="submit" class="btn">Send application</button>
-          <p class="form-msg" role="alert"></p>
+          <div class="sv-step" data-title="About you" hidden>
+            <div class="sv-q">A bit more about you. <span class="sv-opt">(optional)</span></div>
+            <div class="fld"><label for="csm-team-location">Where are you based?</label> <input type="text" id="csm-team-location" name="location" placeholder="City and state"></div><div class="fld"><label for="csm-team-linkedin">LinkedIn profile</label> <input type="url" id="csm-team-linkedin" name="linkedin" placeholder="https://linkedin.com/in/..."></div>
+            <p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="button" class="sv-next">Next</button></div>
+          </div>
+          <div class="sv-step" data-title="Question 1 of 1" hidden>
+            <div class="sv-q">Tell us about a client you turned around. What did you do?</div>
+            <div class="fld qfld"> <textarea id="csm-team-q1" name="q1" data-q="Tell us about a client you turned around. What did you do?" rows="4" required></textarea></div>
+            <p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="button" class="sv-next">Next</button></div>
+          </div>
+          <div class="sv-step" data-title="Your Loom" hidden>
+            <div class="sv-q">Send us your Loom.</div>
+            <div class="fld"> <input type="url" id="csm-team-loom" name="loom" placeholder="https://www.loom.com/share/..." required> <p class="hint">Record a short Loom (2 minutes or less) on why you want this role. Make sure the link is set so anyone can view it.</p></div>
+            <div class="ts"></div><p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="submit" class="btn sv-send">Send application</button></div>
+          </div>
         </form>
         <div class="thanks" hidden><span class="tick">&#10003;</span><h3>Application sent.</h3><p>Thanks for applying for CSM Team. We watch every Loom and we'll be in touch if it's a fit.</p></div>
       </div>
@@ -287,36 +306,35 @@ h2 em{font-style:normal;color:#7d7d7d}
       <button type="button" class="role-head" aria-expanded="false" aria-controls="appointment-setter-body">
         <span class="role-team">Booking team</span>
         <span class="role-title">Appointment Setter</span>
-        <span class="role-sum">Call homeowner leads within 5 minutes and book them in.</span>
         <span class="role-cta">Apply<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0L6.6 1.4 12.2 7H0v2h12.2l-5.6 5.6L8 16l8-8z"/></svg></span>
       </button>
       <div class="role-body" id="appointment-setter-body" hidden>
-        <div class="role-detail">
-          <div><h4>What you'll do</h4><ul><li>Call and text new leads the moment they come in</li><li>Qualify homeowners against each client's criteria</li><li>Book site visits and discovery calls into client calendars, and follow up no-answers</li></ul></div>
-          <div><h4>What we're looking for</h4><ul><li>A clear, friendly phone manner</li><li>Fast, reliable and happy on the phone all day</li><li>Based in Australia</li></ul></div>
-        </div>
         <form class="apply" novalidate>
-          <h3>Apply for Appointment Setter</h3>
-          <div class="grid2">
-            <div class="fld"><label for="appointment-setter-name">Full name <span class="req">*</span></label>
-              <input type="text" id="appointment-setter-name" name="name" autocomplete="name" required></div>
-            <div class="fld"><label for="appointment-setter-phone">Phone <span class="req">*</span></label>
-              <input type="tel" id="appointment-setter-phone" name="phone" autocomplete="tel" placeholder="04XX XXX XXX" required></div>
-            <div class="fld"><label for="appointment-setter-email">Email <span class="req">*</span></label>
-              <input type="email" id="appointment-setter-email" name="email" autocomplete="email" required></div>
-            <div class="fld"><label for="appointment-setter-location">Where are you based?</label>
-              <input type="text" id="appointment-setter-location" name="location" placeholder="City and state"></div>
+          <div class="sv-progress"><div class="sv-meta"><span class="sv-label"></span><span class="sv-count"></span></div><div class="sv-bar"><div class="sv-fill"></div></div></div>
+          <div class="sv-step" data-title="About you" hidden>
+            <div class="sv-q">First, your details.</div>
+            <div class="grid2"><div class="fld"><label for="appointment-setter-name">Full name <span class="req">*</span></label> <input type="text" id="appointment-setter-name" name="name" autocomplete="name" required></div><div class="fld"><label for="appointment-setter-phone">Phone <span class="req">*</span></label> <input type="tel" id="appointment-setter-phone" name="phone" autocomplete="tel" placeholder="04XX XXX XXX" required></div></div><div class="fld"><label for="appointment-setter-email">Email <span class="req">*</span></label> <input type="email" id="appointment-setter-email" name="email" autocomplete="email" required></div>
+            <p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="button" class="sv-next">Next</button></div>
           </div>
-          <div class="fld"><label for="appointment-setter-linkedin">LinkedIn profile</label>
-            <input type="url" id="appointment-setter-linkedin" name="linkedin" placeholder="https://linkedin.com/in/..."></div>
-          <div class="fld qfld"><label for="appointment-setter-q1">How many calls a day have you made in a previous role? <span class="req">*</span></label>
-            <textarea id="appointment-setter-q1" name="q1" data-q="How many calls a day have you made in a previous role?" rows="4" required></textarea></div>
-          <div class="fld"><label for="appointment-setter-loom">Your Loom video <span class="req">*</span></label>
-            <input type="url" id="appointment-setter-loom" name="loom" placeholder="https://www.loom.com/share/..." required>
-            <p class="hint">Record a short Loom (2 minutes or less) on why you want this role. Make sure the link is set so anyone can view it.</p></div>
-          <div class="ts"></div>
-          <button type="submit" class="btn">Send application</button>
-          <p class="form-msg" role="alert"></p>
+          <div class="sv-step" data-title="About you" hidden>
+            <div class="sv-q">A bit more about you. <span class="sv-opt">(optional)</span></div>
+            <div class="fld"><label for="appointment-setter-location">Where are you based?</label> <input type="text" id="appointment-setter-location" name="location" placeholder="City and state"></div><div class="fld"><label for="appointment-setter-linkedin">LinkedIn profile</label> <input type="url" id="appointment-setter-linkedin" name="linkedin" placeholder="https://linkedin.com/in/..."></div>
+            <p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="button" class="sv-next">Next</button></div>
+          </div>
+          <div class="sv-step" data-title="Question 1 of 1" hidden>
+            <div class="sv-q">How many calls a day have you made in a previous role?</div>
+            <div class="fld qfld"> <textarea id="appointment-setter-q1" name="q1" data-q="How many calls a day have you made in a previous role?" rows="4" required></textarea></div>
+            <p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="button" class="sv-next">Next</button></div>
+          </div>
+          <div class="sv-step" data-title="Your Loom" hidden>
+            <div class="sv-q">Send us your Loom.</div>
+            <div class="fld"> <input type="url" id="appointment-setter-loom" name="loom" placeholder="https://www.loom.com/share/..." required> <p class="hint">Record a short Loom (2 minutes or less) on why you want this role. Make sure the link is set so anyone can view it.</p></div>
+            <div class="ts"></div><p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="submit" class="btn sv-send">Send application</button></div>
+          </div>
         </form>
         <div class="thanks" hidden><span class="tick">&#10003;</span><h3>Application sent.</h3><p>Thanks for applying for Appointment Setter. We watch every Loom and we'll be in touch if it's a fit.</p></div>
       </div>
@@ -325,42 +343,53 @@ h2 em{font-style:normal;color:#7d7d7d}
       <button type="button" class="role-head" aria-expanded="false" aria-controls="operations-manager-body">
         <span class="role-team">Operations</span>
         <span class="role-title">Operations Manager</span>
-        <span class="role-sum">Build the systems that keep everything running.</span>
         <span class="role-cta">Apply<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0L6.6 1.4 12.2 7H0v2h12.2l-5.6 5.6L8 16l8-8z"/></svg></span>
       </button>
       <div class="role-body" id="operations-manager-body" hidden>
-        <div class="role-detail">
-          <div><h4>What you'll do</h4><ul><li>Own the processes across sales, booking and client delivery</li><li>Hire, train and set clear KPIs for the team</li><li>Find bottlenecks and fix them with better systems, automation and AI</li></ul></div>
-          <div><h4>What we're looking for</h4><ul><li>Operations experience in an agency or fast-growing business</li><li>A systems thinker who gets things done</li><li>Confident with CRMs, automations and AI tools</li></ul></div>
-        </div>
         <form class="apply" novalidate>
-          <h3>Apply for Operations Manager</h3>
-          <div class="grid2">
-            <div class="fld"><label for="operations-manager-name">Full name <span class="req">*</span></label>
-              <input type="text" id="operations-manager-name" name="name" autocomplete="name" required></div>
-            <div class="fld"><label for="operations-manager-phone">Phone <span class="req">*</span></label>
-              <input type="tel" id="operations-manager-phone" name="phone" autocomplete="tel" placeholder="04XX XXX XXX" required></div>
-            <div class="fld"><label for="operations-manager-email">Email <span class="req">*</span></label>
-              <input type="email" id="operations-manager-email" name="email" autocomplete="email" required></div>
-            <div class="fld"><label for="operations-manager-location">Where are you based?</label>
-              <input type="text" id="operations-manager-location" name="location" placeholder="City and state"></div>
+          <div class="sv-progress"><div class="sv-meta"><span class="sv-label"></span><span class="sv-count"></span></div><div class="sv-bar"><div class="sv-fill"></div></div></div>
+          <div class="sv-step" data-title="About you" hidden>
+            <div class="sv-q">First, your details.</div>
+            <div class="grid2"><div class="fld"><label for="operations-manager-name">Full name <span class="req">*</span></label> <input type="text" id="operations-manager-name" name="name" autocomplete="name" required></div><div class="fld"><label for="operations-manager-phone">Phone <span class="req">*</span></label> <input type="tel" id="operations-manager-phone" name="phone" autocomplete="tel" placeholder="04XX XXX XXX" required></div></div><div class="fld"><label for="operations-manager-email">Email <span class="req">*</span></label> <input type="email" id="operations-manager-email" name="email" autocomplete="email" required></div>
+            <p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="button" class="sv-next">Next</button></div>
           </div>
-          <div class="fld"><label for="operations-manager-linkedin">LinkedIn profile</label>
-            <input type="url" id="operations-manager-linkedin" name="linkedin" placeholder="https://linkedin.com/in/..."></div>
-          <div class="fld qfld"><label for="operations-manager-q1">Tell us about a process you built or fixed, and the result. <span class="req">*</span></label>
-            <textarea id="operations-manager-q1" name="q1" data-q="Tell us about a process you built or fixed, and the result." rows="4" required></textarea></div>
-          <div class="fld qfld"><label for="operations-manager-q2">What's the biggest team you've managed, and how did you track their performance? <span class="req">*</span></label>
-            <textarea id="operations-manager-q2" name="q2" data-q="What's the biggest team you've managed, and how did you track their performance?" rows="3" required></textarea></div>
-          <div class="fld qfld"><label for="operations-manager-q3">Which tools have you used to run operations? (CRM, automation, AI, project management) <span class="req">*</span></label>
-            <textarea id="operations-manager-q3" name="q3" data-q="Which tools have you used to run operations? (CRM, automation, AI, project management)" rows="3" required></textarea></div>
-          <div class="fld qfld"><label for="operations-manager-q4">If you started on Monday, what would you want to understand in your first 30 days? <span class="req">*</span></label>
-            <textarea id="operations-manager-q4" name="q4" data-q="If you started on Monday, what would you want to understand in your first 30 days?" rows="3" required></textarea></div>
-          <div class="fld"><label for="operations-manager-loom">Your Loom video <span class="req">*</span></label>
-            <input type="url" id="operations-manager-loom" name="loom" placeholder="https://www.loom.com/share/..." required>
-            <p class="hint">Record a short Loom (2 minutes or less) on why you want this role. Make sure the link is set so anyone can view it.</p></div>
-          <div class="ts"></div>
-          <button type="submit" class="btn">Send application</button>
-          <p class="form-msg" role="alert"></p>
+          <div class="sv-step" data-title="About you" hidden>
+            <div class="sv-q">A bit more about you. <span class="sv-opt">(optional)</span></div>
+            <div class="fld"><label for="operations-manager-location">Where are you based?</label> <input type="text" id="operations-manager-location" name="location" placeholder="City and state"></div><div class="fld"><label for="operations-manager-linkedin">LinkedIn profile</label> <input type="url" id="operations-manager-linkedin" name="linkedin" placeholder="https://linkedin.com/in/..."></div>
+            <p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="button" class="sv-next">Next</button></div>
+          </div>
+          <div class="sv-step" data-title="Question 1 of 4" hidden>
+            <div class="sv-q">Tell us about a process you built or fixed, and the result.</div>
+            <div class="fld qfld"> <textarea id="operations-manager-q1" name="q1" data-q="Tell us about a process you built or fixed, and the result." rows="4" required></textarea></div>
+            <p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="button" class="sv-next">Next</button></div>
+          </div>
+          <div class="sv-step" data-title="Question 2 of 4" hidden>
+            <div class="sv-q">What's the biggest team you've managed, and how did you track their performance?</div>
+            <div class="fld qfld"> <textarea id="operations-manager-q2" name="q2" data-q="What's the biggest team you've managed, and how did you track their performance?" rows="3" required></textarea></div>
+            <p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="button" class="sv-next">Next</button></div>
+          </div>
+          <div class="sv-step" data-title="Question 3 of 4" hidden>
+            <div class="sv-q">Which tools have you used to run operations? (CRM, automation, AI, project management)</div>
+            <div class="fld qfld"> <textarea id="operations-manager-q3" name="q3" data-q="Which tools have you used to run operations? (CRM, automation, AI, project management)" rows="3" required></textarea></div>
+            <p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="button" class="sv-next">Next</button></div>
+          </div>
+          <div class="sv-step" data-title="Question 4 of 4" hidden>
+            <div class="sv-q">If you started on Monday, what would you want to understand in your first 30 days?</div>
+            <div class="fld qfld"> <textarea id="operations-manager-q4" name="q4" data-q="If you started on Monday, what would you want to understand in your first 30 days?" rows="3" required></textarea></div>
+            <p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="button" class="sv-next">Next</button></div>
+          </div>
+          <div class="sv-step" data-title="Your Loom" hidden>
+            <div class="sv-q">Send us your Loom.</div>
+            <div class="fld"> <input type="url" id="operations-manager-loom" name="loom" placeholder="https://www.loom.com/share/..." required> <p class="hint">Record a short Loom (2 minutes or less) on why you want this role. Make sure the link is set so anyone can view it.</p></div>
+            <div class="ts"></div><p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="submit" class="btn sv-send">Send application</button></div>
+          </div>
         </form>
         <div class="thanks" hidden><span class="tick">&#10003;</span><h3>Application sent.</h3><p>Thanks for applying for Operations Manager. We watch every Loom and we'll be in touch if it's a fit.</p></div>
       </div>
@@ -369,45 +398,59 @@ h2 em{font-style:normal;color:#7d7d7d}
       <button type="button" class="role-head" aria-expanded="false" aria-controls="ai-media-buyer-body">
         <span class="role-team">Media</span>
         <span class="role-title">AI Media Buyer</span>
-        <span class="role-sum">Run Meta campaigns that fill tradies' calendars.</span>
         <span class="role-cta">Apply<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0L6.6 1.4 12.2 7H0v2h12.2l-5.6 5.6L8 16l8-8z"/></svg></span>
       </button>
       <div class="role-body" id="ai-media-buyer-body" hidden>
-        <div class="role-detail">
-          <div><h4>What you'll do</h4><ul><li>Launch and scale Meta lead campaigns for trade clients</li><li>Use AI to produce and test creative and copy at speed</li><li>Watch cost per lead and cost per booking daily, and act on it</li></ul></div>
-          <div><h4>What we're looking for</h4><ul><li>Hands-on Meta Ads experience with real spend</li><li>Lead generation experience, ideally home services</li><li>Fluent with AI tools, and driven by the numbers</li></ul></div>
-        </div>
         <form class="apply" novalidate>
-          <h3>Apply for AI Media Buyer</h3>
-          <div class="grid2">
-            <div class="fld"><label for="ai-media-buyer-name">Full name <span class="req">*</span></label>
-              <input type="text" id="ai-media-buyer-name" name="name" autocomplete="name" required></div>
-            <div class="fld"><label for="ai-media-buyer-phone">Phone <span class="req">*</span></label>
-              <input type="tel" id="ai-media-buyer-phone" name="phone" autocomplete="tel" placeholder="04XX XXX XXX" required></div>
-            <div class="fld"><label for="ai-media-buyer-email">Email <span class="req">*</span></label>
-              <input type="email" id="ai-media-buyer-email" name="email" autocomplete="email" required></div>
-            <div class="fld"><label for="ai-media-buyer-location">Where are you based?</label>
-              <input type="text" id="ai-media-buyer-location" name="location" placeholder="City and state"></div>
+          <div class="sv-progress"><div class="sv-meta"><span class="sv-label"></span><span class="sv-count"></span></div><div class="sv-bar"><div class="sv-fill"></div></div></div>
+          <div class="sv-step" data-title="About you" hidden>
+            <div class="sv-q">First, your details.</div>
+            <div class="grid2"><div class="fld"><label for="ai-media-buyer-name">Full name <span class="req">*</span></label> <input type="text" id="ai-media-buyer-name" name="name" autocomplete="name" required></div><div class="fld"><label for="ai-media-buyer-phone">Phone <span class="req">*</span></label> <input type="tel" id="ai-media-buyer-phone" name="phone" autocomplete="tel" placeholder="04XX XXX XXX" required></div></div><div class="fld"><label for="ai-media-buyer-email">Email <span class="req">*</span></label> <input type="email" id="ai-media-buyer-email" name="email" autocomplete="email" required></div>
+            <p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="button" class="sv-next">Next</button></div>
           </div>
-          <div class="fld"><label for="ai-media-buyer-linkedin">LinkedIn profile</label>
-            <input type="url" id="ai-media-buyer-linkedin" name="linkedin" placeholder="https://linkedin.com/in/..."></div>
-          <div class="fld qfld"><label for="ai-media-buyer-q1">What's the most monthly ad spend you've managed, and the result? <span class="req">*</span></label>
-            <textarea id="ai-media-buyer-q1" name="q1" data-q="What's the most monthly ad spend you've managed, and the result?" rows="4" required></textarea></div>
-          <div class="fld qfld"><label for="ai-media-buyer-q2">Which AI models do you use, and what do you use each one for? <span class="req">*</span></label>
-            <textarea id="ai-media-buyer-q2" name="q2" data-q="Which AI models do you use, and what do you use each one for?" rows="3" required></textarea></div>
-          <div class="fld qfld"><label for="ai-media-buyer-q3">What do you use to make images? <span class="req">*</span></label>
-            <textarea id="ai-media-buyer-q3" name="q3" data-q="What do you use to make images?" rows="3" required></textarea></div>
-          <div class="fld qfld"><label for="ai-media-buyer-q4">What do you use to make videos? <span class="req">*</span></label>
-            <textarea id="ai-media-buyer-q4" name="q4" data-q="What do you use to make videos?" rows="3" required></textarea></div>
-          <div class="fld"><label for="ai-media-buyer-work">Example of your previous work <span class="req">*</span></label>
-            <input type="url" id="ai-media-buyer-work" name="work_example" placeholder="https://" required>
-            <p class="hint">A link to a campaign breakdown, results screenshots or portfolio (Google Drive, Notion, Loom or a website).</p></div>
-          <div class="fld"><label for="ai-media-buyer-loom">Your Loom video <span class="req">*</span></label>
-            <input type="url" id="ai-media-buyer-loom" name="loom" placeholder="https://www.loom.com/share/..." required>
-            <p class="hint">Record a short Loom (2 minutes or less) on why you want this role. Make sure the link is set so anyone can view it.</p></div>
-          <div class="ts"></div>
-          <button type="submit" class="btn">Send application</button>
-          <p class="form-msg" role="alert"></p>
+          <div class="sv-step" data-title="About you" hidden>
+            <div class="sv-q">A bit more about you. <span class="sv-opt">(optional)</span></div>
+            <div class="fld"><label for="ai-media-buyer-location">Where are you based?</label> <input type="text" id="ai-media-buyer-location" name="location" placeholder="City and state"></div><div class="fld"><label for="ai-media-buyer-linkedin">LinkedIn profile</label> <input type="url" id="ai-media-buyer-linkedin" name="linkedin" placeholder="https://linkedin.com/in/..."></div>
+            <p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="button" class="sv-next">Next</button></div>
+          </div>
+          <div class="sv-step" data-title="Question 1 of 4" hidden>
+            <div class="sv-q">What's the most monthly ad spend you've managed, and the result?</div>
+            <div class="fld qfld"> <textarea id="ai-media-buyer-q1" name="q1" data-q="What's the most monthly ad spend you've managed, and the result?" rows="4" required></textarea></div>
+            <p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="button" class="sv-next">Next</button></div>
+          </div>
+          <div class="sv-step" data-title="Question 2 of 4" hidden>
+            <div class="sv-q">Which AI models do you use, and what do you use each one for?</div>
+            <div class="fld qfld"> <textarea id="ai-media-buyer-q2" name="q2" data-q="Which AI models do you use, and what do you use each one for?" rows="3" required></textarea></div>
+            <p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="button" class="sv-next">Next</button></div>
+          </div>
+          <div class="sv-step" data-title="Question 3 of 4" hidden>
+            <div class="sv-q">What do you use to make images?</div>
+            <div class="fld qfld"> <textarea id="ai-media-buyer-q3" name="q3" data-q="What do you use to make images?" rows="3" required></textarea></div>
+            <p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="button" class="sv-next">Next</button></div>
+          </div>
+          <div class="sv-step" data-title="Question 4 of 4" hidden>
+            <div class="sv-q">What do you use to make videos?</div>
+            <div class="fld qfld"> <textarea id="ai-media-buyer-q4" name="q4" data-q="What do you use to make videos?" rows="3" required></textarea></div>
+            <p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="button" class="sv-next">Next</button></div>
+          </div>
+          <div class="sv-step" data-title="Your work" hidden>
+            <div class="sv-q">Share an example of your previous work.</div>
+            <div class="fld"> <input type="url" id="ai-media-buyer-work" name="work_example" placeholder="https://" required> <p class="hint">A link to a campaign breakdown, results screenshots or portfolio (Google Drive, Notion, Loom or a website).</p></div>
+            <p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="button" class="sv-next">Next</button></div>
+          </div>
+          <div class="sv-step" data-title="Your Loom" hidden>
+            <div class="sv-q">Send us your Loom.</div>
+            <div class="fld"> <input type="url" id="ai-media-buyer-loom" name="loom" placeholder="https://www.loom.com/share/..." required> <p class="hint">Record a short Loom (2 minutes or less) on why you want this role. Make sure the link is set so anyone can view it.</p></div>
+            <div class="ts"></div><p class="form-msg" role="alert"></p>
+            <div class="sv-nav"><button type="button" class="sv-back">Back</button><button type="submit" class="btn sv-send">Send application</button></div>
+          </div>
         </form>
         <div class="thanks" hidden><span class="tick">&#10003;</span><h3>Application sent.</h3><p>Thanks for applying for AI Media Buyer. We watch every Loom and we'll be in touch if it's a fit.</p></div>
       </div>
@@ -489,7 +532,8 @@ function phoneOk(v){
 
 function renderTs(role){
   var box=role.querySelector('.ts');
-  if(box.dataset.done||typeof turnstile==='undefined')return;
+  if(box.dataset.done)return;
+  if(typeof turnstile==='undefined'){setTimeout(function(){renderTs(role);},300);return;}
   box.dataset.done='1';
   turnstile.render(box,{sitekey:SITEKEY,theme:'dark',appearance:'interaction-only',
     callback:function(t){role.dataset.token=t;},
@@ -500,7 +544,7 @@ function openRole(role,scroll){
   var open=!role.classList.contains('open');
   role.classList.toggle('open',open);head.setAttribute('aria-expanded',open);body.hidden=!open;
   if(open){
-    var t=setInterval(function(){if(typeof turnstile!=='undefined'){clearInterval(t);renderTs(role);}},200);
+    var f=role.querySelector('form.apply');if(f&&f.show)setTimeout(f.show,0);
     if(scroll)role.scrollIntoView({behavior:'smooth',block:'start'});
   }
 }
@@ -518,21 +562,52 @@ function openFromHash(){var r=location.hash&&document.querySelector('.role'+loca
 openFromHash();window.addEventListener('hashchange',openFromHash);
 
 document.querySelectorAll('form.apply').forEach(function(form){
-  var role=form.closest('.role'),msg=form.querySelector('.form-msg'),btn=form.querySelector('button[type=submit]');
+  var role=form.closest('.role'),steps=[].slice.call(form.querySelectorAll('.sv-step')),cur=0;
+  var fill=form.querySelector('.sv-fill'),lab=form.querySelector('.sv-label'),cnt=form.querySelector('.sv-count');
+  var btn=form.querySelector('.sv-send');
+  var v=function(n){var el=form.elements[n];return el?el.value.trim():'';};
+  steps.forEach(function(st){var ta=st.querySelector('.qfld textarea, .fld input:only-of-type');var q=st.querySelector('.sv-q');if(ta&&!ta.labels.length&&q)ta.setAttribute('aria-label',q.textContent);});
   form.querySelectorAll('input,textarea').forEach(function(el){el.addEventListener('input',function(){el.classList.remove('bad');});});
+  function check(el){
+    var n=el.name,x=el.value.trim();
+    if(n==='name')return x?'':'Add your name.';
+    if(n==='phone')return phoneOk(x)?'':'Add a valid Australian phone number.';
+    if(n==='email')return EMAIL_RE.test(x)?'':'Add a valid email.';
+    if(n==='linkedin')return !x||URL_RE.test(x)?'':'Add a full LinkedIn link, or leave it blank.';
+    if(n==='work_example')return URL_RE.test(x)?'':'Add a link to your previous work.';
+    if(n==='loom')return LOOM_RE.test(x)?'':'Add a Loom link (loom.com/...).';
+    if(el.required)return x?'':'Add an answer to keep going.';
+    return '';
+  }
+  function valid(i){
+    var st=steps[i],msg=st.querySelector('.form-msg'),first='',firstEl=null;
+    st.querySelectorAll('input,textarea').forEach(function(el){var e=check(el);el.classList.toggle('bad',!!e);if(e&&!first){first=e;firstEl=el;}});
+    msg.textContent=first;if(firstEl)firstEl.focus();return !first;
+  }
+  function show(i){
+    cur=i;steps.forEach(function(st,j){st.hidden=j!==i;});
+    steps[i].querySelector('.sv-back').classList.toggle('hide',i===0);
+    fill.style.width=Math.round((i+1)/steps.length*100)+'%';
+    lab.textContent=steps[i].dataset.title;cnt.textContent='Step '+(i+1)+' of '+steps.length;
+    if(i===steps.length-1)renderTs(role);
+  }
+  form.show=function(){show(cur);var el=steps[cur].querySelector('input,textarea');if(el)el.focus({preventScroll:true});};
+  function go(i){show(i);var el=steps[i].querySelector('input,textarea');if(el)el.focus({preventScroll:true});
+    var top=form.getBoundingClientRect().top;if(top<80||top>window.innerHeight*.6)form.scrollIntoView({behavior:'smooth',block:'start'});}
+  form.querySelectorAll('.sv-next').forEach(function(b){b.addEventListener('click',function(){if(valid(cur))go(cur+1);});});
+  form.querySelectorAll('.sv-back').forEach(function(b){b.addEventListener('click',function(){if(cur>0)go(cur-1);});});
+  form.addEventListener('keydown',function(e){
+    if(e.key!=='Enter'||e.target.tagName==='TEXTAREA'&&!(e.metaKey||e.ctrlKey))return;
+    if(e.target.tagName==='BUTTON')return;
+    e.preventDefault();if(cur<steps.length-1){if(valid(cur))go(cur+1);}else form.requestSubmit();
+  });
+  show(0);
   form.addEventListener('submit',function(e){
-    e.preventDefault();msg.textContent='';
-    var v=function(n){var el=form.elements[n];return el?el.value.trim():'';};
-    var checks=[['name',!!v('name'),'your name'],['phone',phoneOk(v('phone')),'a valid Australian phone number'],
-      ['email',EMAIL_RE.test(v('email')),'a valid email'],
-      ['loom',LOOM_RE.test(v('loom')),'a Loom link (loom.com/...)']];
-    var qs=[].slice.call(form.querySelectorAll('.qfld textarea'));
-    qs.forEach(function(t){checks.splice(checks.length-1,0,[t.name,!!t.value.trim(),'an answer to every question']);});
-    if(form.elements.work_example)checks.splice(checks.length-1,0,['work_example',URL_RE.test(v('work_example')),'a link to your previous work']);
-    if(v('linkedin')&&!URL_RE.test(v('linkedin')))checks.push(['linkedin',false,'a full LinkedIn link, or leave it blank']);
-    var bad=checks.filter(function(c){form.elements[c[0]].classList.toggle('bad',!c[1]);return !c[1];}).map(function(c){return c[2];}).filter(function(x,i,a){return a.indexOf(x)===i;});
-    if(bad.length){msg.textContent='Add '+(bad.length>1?bad.slice(0,-1).join(', ')+' and '+bad[bad.length-1]:bad[0])+'.';return;}
+    e.preventDefault();
+    for(var i=0;i<steps.length;i++){if(!valid(i)){go(i);valid(i);return;}}
+    var msg=steps[cur].querySelector('.form-msg');msg.textContent='';
     if(!role.dataset.token){msg.textContent='One moment, the security check is still finishing. Try again in a second.';renderTs(role);return;}
+    var qs=[].slice.call(form.querySelectorAll('.qfld textarea'));
     btn.disabled=true;btn.textContent='Sending...';
     fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({
       role:role.dataset.role,name:v('name'),phone:v('phone'),email:v('email'),location:v('location'),
