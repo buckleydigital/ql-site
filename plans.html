@@ -272,7 +272,21 @@ section.hero-section{background:var(--void);border-top:none;padding:0}
 
 .pc-foot{font-size:.78rem;color:var(--faint);text-align:center;line-height:1.6;margin-top:-4px}
 .pc-foot a{color:var(--muted)}
+.pc-grid{grid-template-columns:repeat(4,1fr);max-width:1320px}
+@media(max-width:1200px) and (min-width:961px){.pc-grid{grid-template-columns:repeat(2,1fr);max-width:900px}.pc:nth-child(n+3){margin-top:18px}}
 @media(max-width:960px){.pc-grid{grid-template-columns:1fr;max-width:480px;margin:0 auto;width:100%}.pc+.pc{margin-top:18px}}
+.pc-new{position:absolute;top:18px;right:18px;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#0b1d3d;background:#6ee7b7;padding:4px 10px;border-radius:100px}
+.pc-kind{font-family:var(--body);font-size:.72rem;font-weight:500;opacity:.75;margin-left:8px;padding-left:8px;border-left:1px solid currentColor}
+.pc-note{font-size:.78rem;color:var(--muted);line-height:1.55;margin-top:14px}
+.cmp{max-width:900px;margin:40px auto 0}
+.cmp-h{font-family:var(--display);font-size:clamp(1.25rem,2.4vw,1.6rem);font-weight:600;color:var(--white);text-align:center;margin-bottom:18px}
+.cmp-wrap{border:1px solid var(--bmid);border-radius:16px;overflow:hidden;background:linear-gradient(160deg,rgba(255,255,255,.045),rgba(255,255,255,.015))}
+.cmp table{width:100%;border-collapse:collapse;font-size:.88rem;line-height:1.55}
+.cmp th,.cmp td{padding:14px 18px;text-align:left;vertical-align:top;border-top:1px solid var(--border)}
+.cmp thead th{border-top:none;font-family:var(--display);font-weight:600;color:var(--white);font-size:.95rem;background:rgba(71,151,255,.06)}
+.cmp tbody th{color:var(--off);font-weight:500;width:22%}
+.cmp td{color:var(--muted)}
+@media(max-width:600px){.cmp th,.cmp td{padding:12px 10px;font-size:.8rem}}
 
 .side-card{background:linear-gradient(145deg,rgba(255,255,255,.05),rgba(255,255,255,.02));
   border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:24px;
@@ -543,14 +557,37 @@ footer{background:var(--void);border-top:1px solid var(--border);padding:48px 5%
   <div class="si">
     <div class="rv"><div class="ey">Plans</div></div>
     <h2 class="stitle rv">Priced by <em>how much you run.</em></h2>
-    <p class="rv" style="color:var(--muted);font-size:.98rem;line-height:1.74;max-width:60ch;margin:-8px 0 36px">Which build you are on comes down to how much there is to run - campaigns, service areas, offerings and enquiry volume. Ad budget scales without limit either way. Nothing else changes: the accounts, funnels and data are yours either way.</p>
+    <p class="rv" style="color:var(--muted);font-size:.98rem;line-height:1.74;max-width:60ch;margin:-8px 0 36px">Two ways to work with us: <b style="color:var(--white);font-weight:500">Booked</b>, where we call your leads and book site visits for you, or a <b style="color:var(--white);font-weight:500">lead plan</b>, where exclusive enquiries go straight to your team. On a lead plan, which build you are on comes down to how much there is to run - campaigns, service areas, offerings and enquiry volume. Ad budget scales without limit either way. Nothing else changes: the accounts, funnels and data are yours either way.</p>
     <div class="pricing-wrap">
 
       <div class="pc-grid">
 
+        <!-- BOOKED -->
+        <div class="pc pc-std rv">
+          <span class="pc-new">New</span>
+          <div class="pc-pill">Booked</div>
+          <div class="pc-price"><span class="pc-cur">$</span>0</div>
+          <div class="pc-per">setup<span class="pc-month">$150 + GST per booked site visit</span></div>
+          <div class="pc-spend"><b>+ ad spend from $50/day</b><span class="pc-direct">Paid by you, directly to Meta. Never through us.</span></div>
+          <p class="pc-for">We run your ads, call every lead and book site visits into your calendar.</p>
+          <a href="/get-started" class="btn-ghost pc-btn">Book a Call <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0L6.6 1.4 12.2 7H0v2h12.2l-5.6 5.6L8 16l8-8z"/></svg></a>
+          <div class="pc-mo">Prepaid in packs of 20 ($3,000 + GST). No monthly fee.</div>
+          <div>
+          <ul class="pc-list">
+            <li><svg class="pc-ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Branded ads, landing page and qualifier funnel built for you</span></li>
+            <li><svg class="pc-ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Onshore Australian team calls every lead within 5 minutes</span></li>
+            <li><svg class="pc-ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Every homeowner qualified on job type, size, budget, timing and postcode</span></li>
+            <li><svg class="pc-ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Site visits booked straight into your calendar (ServiceM8, Google Calendar, or any CRM with an API)</span></li>
+            <li><svg class="pc-ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>SMS confirmation and reminders sent to the homeowner</span></li>
+            <li><svg class="pc-ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Watertight booking criteria: you only pay for bookings that meet them</span></li>
+          </ul>
+          <p class="pc-note">Built for Decks, Pergolas &amp; Patios, Painting, Pools and Landscaping.</p>
+          </div>
+        </div>
+
         <!-- STANDARD -->
         <div class="pc pc-hot rv d1">
-          <div class="pc-pill">Standard</div>
+          <div class="pc-pill">Standard<span class="pc-kind">Lead plan</span></div>
           <div class="pc-price"><span class="pc-cur">$</span>1,250</div>
           <div class="pc-per">one-off build + GST<span class="pc-month">then $600/mo + GST management</span></div>
           <div class="pc-spend"><b>+ ad spend from $50/day</b><span class="pc-direct">Paid by you, direct to Meta. Never through us.</span><span class="pc-est">Typically 25&ndash;50 enquiries a month*</span></div>
@@ -569,7 +606,7 @@ footer{background:var(--void);border-top:1px solid var(--border);padding:48px 5%
 
         <!-- GROWTH -->
         <div class="pc pc-std rv d2">
-          <div class="pc-pill">Growth</div>
+          <div class="pc-pill">Growth<span class="pc-kind">Lead plan</span></div>
           <div class="pc-price"><span class="pc-cur">$</span>2,500</div>
           <div class="pc-per">one-off build + GST<span class="pc-month">then $1,200/mo + GST management</span></div>
           <div class="pc-spend"><b>+ ad spend from $100/day</b><span class="pc-direct">Paid by you, direct to Meta and Google. Never through us.</span></div>
@@ -587,7 +624,7 @@ footer{background:var(--void);border-top:1px solid var(--border);padding:48px 5%
 
         <!-- CUSTOM -->
         <div class="pc pc-std rv d3">
-          <div class="pc-pill">Custom</div>
+          <div class="pc-pill">Custom<span class="pc-kind">Lead plan</span></div>
           <div class="pc-price pc-quote">Let's talk</div>
           <div class="pc-per">built around your business<span class="pc-month">priced on a quick call</span></div>
           <div class="pc-spend"><b>Ad spend set to your goals</b><span class="pc-direct">Paid by you, direct to Meta and Google. Never through us.</span></div>
@@ -603,6 +640,22 @@ footer{background:var(--void);border-top:1px solid var(--border);padding:48px 5%
           </ul>
         </div>
 
+      </div>
+
+      <div class="cmp rv">
+        <h3 class="cmp-h">Leads or booked site visits?</h3>
+        <div class="cmp-wrap">
+          <table>
+            <thead><tr><td></td><th scope="col">Lead plans</th><th scope="col">Booked</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Setup</th><td>From $1,250</td><td>$0</td></tr>
+              <tr><th scope="row">Monthly fee</th><td>From $600 a month</td><td>None, $150 per booked visit</td></tr>
+              <tr><th scope="row">Who calls the lead</th><td>You do</td><td>We do, within 5 minutes</td></tr>
+              <tr><th scope="row">What you get</th><td>Exclusive enquiries</td><td>Site visits in your calendar</td></tr>
+              <tr><th scope="row">Best for</th><td>Businesses with their own sales team who can call leads within 5 minutes</td><td>Busy owners and teams</td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
 
       <div class="gq rv" id="guarantee">
@@ -774,20 +827,25 @@ footer{background:var(--void);border-top:1px solid var(--border);padding:48px 5%
     <div class="rv"><div class="ey">Questions</div></div>
     <h2 class="stitle rv">Answered directly.</h2>
     <div class="faq-list rv">
-      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">I've tried ads or agencies before and got burned. Why is this different?</span><span class="faq-qi">+</span></button><div class="faq-a">Most agencies are set up to win the contract, not to get you results. They take on any industry, learn on your budget, put up an ad with a basic form, send you whatever comes through, then blame your sales team, your pricing or your area when it doesn't work.<br><br>We only work with high-value home improvement trades, and we've spent 7 years and over $20M in ad spend doing it. And it isn't just ads: the Branded Lead Gen System is the ads, a landing page under your brand, and a multi-step survey funnel set to your criteria, so tyre-kickers are filtered out and only high-intent homeowners get through. The AI SMS agent then texts each new enquiry within seconds, so the lead is still warm when you call.<br><br>Everything runs on your own accounts, your ad spend goes straight to Meta or Google, and there's no lock-in. If we stop delivering, you walk away and keep everything, so we have to keep earning your business. If you have someone who can pick up the phone, and a team you know does high-quality work, this is built for you.</div></div>
+      <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">What counts as a booked site visit?</span><span class="faq-qi">+</span></button><div class="faq-a">Before we start, we agree your booking criteria with you: your service area, the jobs you do, your minimum job size and the times you&rsquo;re available. Every booking also passes our standard checks: the homeowner owns the property, has confirmed the job and timing, is comfortable with the typical price range, and has confirmed the booking by SMS.</div></div>
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">What if a booking doesn&rsquo;t meet the criteria?</span><span class="faq-qi">+</span></button><div class="faq-a">You&rsquo;re never charged for a booking that doesn&rsquo;t meet your criteria. If it&rsquo;s outside your area, not a job you do, under your minimum, or the homeowner isn&rsquo;t the owner, let us know within 48 hours and it comes off your pack.<br><br>Everything else counts, including reschedules and quotes you don&rsquo;t win.</div></div>
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">Is there really no setup or monthly fee?</span><span class="faq-qi">+</span></button><div class="faq-a">Yes. On the Booked plan you pay $150 per booked site visit, prepaid in packs of 20, plus your own ad spend paid directly to Meta. That&rsquo;s it.</div></div>
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">How much ad spend will I need?</span><span class="faq-qi">+</span></button><div class="faq-a">On your strategy call we&rsquo;ll estimate your ad spend per booking for your trade and area, so you know what to expect before you start. Once you&rsquo;re live, you&rsquo;ll see your actual cost per booking every week.<br><br>If bookings come in slower than planned, you can lift your daily budget or keep it steady. Your prepaid bookings stay on your account until they&rsquo;re used, so you never lose what you&rsquo;ve paid for.</div></div>
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">Which trades is this for?</span><span class="faq-qi">+</span></button><div class="faq-a">Decks, pergolas &amp; patios, painting, pools and landscaping. Solar and HVAC businesses usually suit our lead plans.</div></div>
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">I've tried ads or agencies before and got burned. Why is this different?</span><span class="faq-qi">+</span></button><div class="faq-a">Most agencies are set up to win the contract, not to get you results. They take on any industry, learn on your budget, put up an ad with a basic form, send you whatever comes through, then blame your sales team, your pricing or your area when it doesn't work.<br><br>We only work with high-value home improvement trades, and we've spent 7 years and over $20M in ad spend doing it. And it isn't just ads: the Branded Lead Gen System is the ads, a landing page under your brand, and a multi-step survey funnel set to your criteria, so tyre-kickers are filtered out and only high-intent homeowners get through. The AI SMS agent then texts each new enquiry within seconds, so the lead is still warm when you call.<br><br>Everything runs on your own accounts, your ad spend goes straight to Meta or Google, and there's no lock-in. If we stop delivering, you walk away and keep everything, so we have to keep earning your business. If you have someone who can pick up the phone, and a team you know does high-quality work, this is built for you.</div></div>
 <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">Are leads exclusive?</span><span class="faq-qi">+</span></button><div class="faq-a">Yes. Every lead is sent to one business only - yours. The homeowner sees your business name on the ad and consent form before submitting. Details are never resold or shared with other businesses.</div></div>
 <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">Is there a guarantee?</span><span class="faq-qi">+</span></button><div class="faq-a">Yes. Backed by a 30 day performance guarantee. Full terms in the agreement.</div></div>
 <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">What happens after I sign up?</span><span class="faq-qi">+</span></button><div class="faq-a">You fill in a short form about your business (about 10 minutes), then connect your Meta ad account, which takes a few minutes and never needs your Facebook login. Within 24&ndash;48 hours we send you previews of your ads, landing page and quiz. Nothing goes live until you approve, and once you do, your campaign goes live the same day. <a href="#how-it-works">See every step</a>.</div></div>
-<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">What does the installation fee cover?</span><span class="faq-qi">+</span></button><div class="faq-a">The build fee covers everything needed to launch: done-for-you Meta campaigns, on your accounts (Google Ads on custom builds), branded landing page and survey funnel, AI tracking setup, CRM pipeline configuration, AI SMS agent setup, and custom integrations. Your first 30 days of management are included. After that, ongoing management is $600/mo plus GST on the Standard build (Growth builds $1,200/mo plus GST; Custom priced on a call), month to month and cancel anytime. We keep running and optimising the campaigns, and if you ever cancel, the system is still yours. Your ad budget is separate either way, paid directly to Meta/Google by you, never through us.</div></div>
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">What does the installation fee cover? (lead plans only)</span><span class="faq-qi">+</span></button><div class="faq-a">The build fee covers everything needed to launch: done-for-you Meta campaigns, on your accounts (Google Ads on custom builds), branded landing page and survey funnel, AI tracking setup, CRM pipeline configuration, AI SMS agent setup, and custom integrations. Your first 30 days of management are included. After that, ongoing management is $600/mo plus GST on the Standard build (Growth builds $1,200/mo plus GST; Custom priced on a call), month to month and cancel anytime. We keep running and optimising the campaigns, and if you ever cancel, the system is still yours. Your ad budget is separate either way, paid directly to Meta/Google by you, never through us.</div></div>
 <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">What does the monthly fee include?</span><span class="faq-qi">+</span></button><div class="faq-a">Everything that keeps your campaigns working: spend, leads and cost per lead checked every day, fresh ads before results fade (you approve them first), budget raised step by step but never past your limit, AI SMS follow-up on every lead, QuoteLeadsHQ, and one account manager with a report every 30 days. It&rsquo;s $600/mo + GST on the Standard build (Growth builds $1,200/mo + GST; Custom priced on a call), month to month. The full list is in <a href="#whats-included">What's included every month</a>.</div></div>
 <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">How does the AI follow-up work?</span><span class="faq-qi">+</span></button><div class="faq-a">The moment a lead submits, an optional AI SMS agent texts them in under 3 seconds from your number, confirms they want a call and books the callback. The survey has already captured the job details, so it never asks twice. It runs through QuoteLeadsHQ and can be switched off any time.</div></div>
-<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">Which build am I on?</span><span class="faq-qi">+</span></button><div class="faq-a"><p style="margin:0 0 10px"><strong>Standard: 1 Meta campaign.</strong> One service, one offer, one service area. $1,250 + GST, then $600/mo + GST.</p><p style="margin:0 0 10px"><strong>Growth: 2 campaigns, or Meta + Google Ads.</strong> For a second service, offer or service area, or if you want Google Ads as well. $2,500 + GST, then $1,200/mo + GST.</p><p style="margin:0 0 10px"><strong>Custom: 3 or more campaigns.</strong> Priced on a quick call.</p><p style="margin:0">Your ad budget doesn't decide your build: every build scales spend as far as the results justify. Not sure which fits? Book a call and we'll work it out with you.</p></div></div>
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">Which build am I on? (lead plans only)</span><span class="faq-qi">+</span></button><div class="faq-a"><p style="margin:0 0 10px"><strong>Standard: 1 Meta campaign.</strong> One service, one offer, one service area. $1,250 + GST, then $600/mo + GST.</p><p style="margin:0 0 10px"><strong>Growth: 2 campaigns, or Meta + Google Ads.</strong> For a second service, offer or service area, or if you want Google Ads as well. $2,500 + GST, then $1,200/mo + GST.</p><p style="margin:0 0 10px"><strong>Custom: 3 or more campaigns.</strong> Priced on a quick call.</p><p style="margin:0">Your ad budget doesn't decide your build: every build scales spend as far as the results justify. Not sure which fits? Book a call and we'll work it out with you.</p></div></div>
 <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">Is there an extra fee if I want to scale?</span><span class="faq-qi">+</span></button><div class="faq-a">Not for more budget. Scaling your ad spend on the same service in the same area has no extra fee and no cap, and we never let your campaigns spend more than the daily budget you agree to, on average. Adding a new campaign or ad channel is different: another service, another area, or Google Ads alongside Meta. That can need new ads, another landing page and more setup, so it moves you up to Growth (2 campaigns) or Custom (3 or more). We will go through it on a quick call.</div></div>
 <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">Is there a lock-in contract?</span><span class="faq-qi">+</span></button><div class="faq-a">No lock-in. The Branded Lead Gen System runs month-to-month from installation - pause or cancel any time, no notice required. Your ad accounts, landing page files, and lead data stay with you regardless.</div></div>
 <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">How much ad spend do I need for the Branded Lead Gen System?</span><span class="faq-qi">+</span></button><div class="faq-a">Most businesses start with $1,500-$3,000/mo in ad spend and scale as return is confirmed. Your ad spend goes directly to Meta and Google - never through us. We recommend a starting budget for your area during onboarding.</div></div>
 <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">How many leads will I get with the Branded Lead Gen System?</span><span class="faq-qi">+</span></button><div class="faq-a">It depends on your ad spend, service area and trade, so we don&#39;t quote one here. Every system is backed by a 30 day performance guarantee. Full terms in the agreement. By month 2, campaigns are optimised and volume scales. These are high-intent enquiries that have completed a 3+ step survey - not cold traffic.</div></div>
 <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">Can I see examples of the ads?</span><span class="faq-qi">+</span></button><div class="faq-a">We don&rsquo;t show sample ads, because an example ad or an ad for another business tells you nothing about how yours will look. Yours are built from your own photos, offer, reviews and service area. <a href="/#how-it-works">How It Works</a> shows the layout and what goes where. You&rsquo;ll see every one of your ads before it goes live, and nothing runs until you approve it.</div></div>
-<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">What trades and locations do you cover?</span><span class="faq-qi">+</span></button><div class="faq-a">Solar, HVAC, and other home improvement trades across Australian metro and regional areas. You set your service area when you sign up.</div></div>
+<div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">What trades and locations do you cover?</span><span class="faq-qi">+</span></button><div class="faq-a">Decks, Pergolas &amp; Patios, Painting, Pools and Landscaping (booked site visits), and Solar and HVAC (leads), across Australian metro and regional areas. You set your service area when you sign up.</div></div>
 <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">What integrations are supported?</span><span class="faq-qi">+</span></button><div class="faq-a">CRM integrations include HubSpot, Salesforce, Pipedrive, GoHighLevel and others. We also support job management software like ServiceM8, Tradify, Simpro, AroFlo, and Jobber. Email platforms, SMS tools, and systems with a webhook or API are supported too. Your account manager can help scope custom integration options for your workflow.</div></div>
 <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span class="faq-qt">Do I have to follow your sales process?</span><span class="faq-qi">+</span></button><div class="faq-a">No. You've been closing jobs for years, so we're not about to hand you a script and tell you how to run your own business. How you quote, how you sell, how you close: that's yours, and it stays yours. No training sessions, no sales "system," no one looking over your shoulder. No guarantee with a catch buried in your sales process. We handle the leads. The rest is yours.</div></div>
     </div>
